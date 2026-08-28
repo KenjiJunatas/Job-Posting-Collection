@@ -1,0 +1,239 @@
+{
+  "collected_utc": "2026-08-25T15:43:24+00:00",
+  "user_agent": "AdamsonU-CS-Thesis-Research/1.0 (academic, non-commercial; ESCO/ISCO occupational classification)",
+  "host_delays_seconds": {
+    "greenhouse": 0.35,
+    "ashby": 0.35
+  },
+  "n_boards_contacted": 36,
+  "n_postings_retained_ph": 186,
+  "drop_reasons": {
+    "non_ph_location": 4759,
+    "supranational_not_ph_evidencing": 27
+  },
+  "per_board": [
+    {
+      "ats": "greenhouse",
+      "board_token": "nice",
+      "n_returned": 230,
+      "n_ph_kept": 19
+    },
+    {
+      "ats": "greenhouse",
+      "board_token": "solarwinds",
+      "n_returned": 69,
+      "n_ph_kept": 17
+    },
+    {
+      "ats": "greenhouse",
+      "board_token": "cteph",
+      "n_returned": 15,
+      "n_ph_kept": 15
+    },
+    {
+      "ats": "ashby",
+      "board_token": "thumbtack",
+      "n_returned": 47,
+      "n_ph_kept": 10
+    },
+    {
+      "ats": "greenhouse",
+      "board_token": "evismart",
+      "n_returned": 21,
+      "n_ph_kept": 10
+    },
+    {
+      "ats": "greenhouse",
+      "board_token": "five9",
+      "n_returned": 138,
+      "n_ph_kept": 10
+    },
+    {
+      "ats": "greenhouse",
+      "board_token": "netskope",
+      "n_returned": 145,
+      "n_ph_kept": 9
+    },
+    {
+      "ats": "greenhouse",
+      "board_token": "speechify",
+      "n_returned": 1291,
+      "n_ph_kept": 9
+    },
+    {
+      "ats": "greenhouse",
+      "board_token": "dialpad",
+      "n_returned": 84,
+      "n_ph_kept": 8
+    },
+    {
+      "ats": "ashby",
+      "board_token": "payscale",
+      "n_returned": 20,
+      "n_ph_kept": 7
+    },
+    {
+      "ats": "greenhouse",
+      "board_token": "anaplan",
+      "n_returned": 160,
+      "n_ph_kept": 7
+    },
+    {
+      "ats": "ashby",
+      "board_token": "delinea",
+      "n_returned": 97,
+      "n_ph_kept": 6
+    },
+    {
+      "ats": "greenhouse",
+      "board_token": "neweratech",
+      "n_returned": 73,
+      "n_ph_kept": 6
+    },
+    {
+      "ats": "greenhouse",
+      "board_token": "workato",
+      "n_returned": 143,
+      "n_ph_kept": 6
+    },
+    {
+      "ats": "greenhouse",
+      "board_token": "payoneer",
+      "n_returned": 119,
+      "n_ph_kept": 5
+    },
+    {
+      "ats": "ashby",
+      "board_token": "clickup",
+      "n_returned": 68,
+      "n_ph_kept": 4
+    },
+    {
+      "ats": "ashby",
+      "board_token": "sophos",
+      "n_returned": 109,
+      "n_ph_kept": 4
+    },
+    {
+      "ats": "greenhouse",
+      "board_token": "thunes",
+      "n_returned": 50,
+      "n_ph_kept": 4
+    },
+    {
+      "ats": "ashby",
+      "board_token": "creatoriq",
+      "n_returned": 23,
+      "n_ph_kept": 3
+    },
+    {
+      "ats": "ashby",
+      "board_token": "instructure",
+      "n_returned": 43,
+      "n_ph_kept": 3
+    },
+    {
+      "ats": "ashby",
+      "board_token": "uipath",
+      "n_returned": 115,
+      "n_ph_kept": 3
+    },
+    {
+      "ats": "greenhouse",
+      "board_token": "xendit",
+      "n_returned": 24,
+      "n_ph_kept": 3
+    },
+    {
+      "ats": "greenhouse",
+      "board_token": "flexport",
+      "n_returned": 160,
+      "n_ph_kept": 2
+    },
+    {
+      "ats": "greenhouse",
+      "board_token": "gitlab",
+      "n_returned": 210,
+      "n_ph_kept": 2
+    },
+    {
+      "ats": "greenhouse",
+      "board_token": "okta",
+      "n_returned": 347,
+      "n_ph_kept": 2
+    },
+    {
+      "ats": "greenhouse",
+      "board_token": "opentable",
+      "n_returned": 90,
+      "n_ph_kept": 2
+    },
+    {
+      "ats": "greenhouse",
+      "board_token": "remotecom",
+      "n_returned": 217,
+      "n_ph_kept": 2
+    },
+    {
+      "ats": "greenhouse",
+      "board_token": "zscaler",
+      "n_returned": 343,
+      "n_ph_kept": 2
+    },
+    {
+      "ats": "ashby",
+      "board_token": "talentpop",
+      "n_returned": 1,
+      "n_ph_kept": 1
+    },
+    {
+      "ats": "greenhouse",
+      "board_token": "connectwise",
+      "n_returned": 46,
+      "n_ph_kept": 1
+    },
+    {
+      "ats": "greenhouse",
+      "board_token": "kasa",
+      "n_returned": 20,
+      "n_ph_kept": 1
+    },
+    {
+      "ats": "greenhouse",
+      "board_token": "riotgames",
+      "n_returned": 162,
+      "n_ph_kept": 1
+    },
+    {
+      "ats": "greenhouse",
+      "board_token": "thoropass",
+      "n_returned": 8,
+      "n_ph_kept": 1
+    },
+    {
+      "ats": "greenhouse",
+      "board_token": "ubiquiti",
+      "n_returned": 168,
+      "n_ph_kept": 1
+    },
+    {
+      "ats": "greenhouse",
+      "board_token": "bitwarden",
+      "n_returned": 26,
+      "n_ph_kept": 0
+    },
+    {
+      "ats": "greenhouse",
+      "board_token": "gusto",
+      "n_returned": 90,
+      "n_ph_kept": 0
+    }
+  ],
+  "sources_excluded_by_policy": [
+    "Lever (jobs.lever.co Content-Signal: ai-train=no -- express reservation under Art. 4, EU Directive 2019/790)",
+    "SmartRecruiters (robots.txt: User-agent:* Disallow:/)",
+    "Workable (Content-Signal: ai-train=no)",
+    "PhilJobNet/DOLE (no public API; TLS hostname could not be validated)",
+    "JobStreet PH, Indeed PH, LinkedIn, Kalibrr, Bossjob/Foundit, Glassdoor (ToS prohibit automated access)"
+  ]
+}

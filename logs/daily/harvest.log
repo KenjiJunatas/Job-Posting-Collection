@@ -1,0 +1,566 @@
+07:11:49 === daily harvest 2026-08-26 ===
+07:11:49 Re-verifying consent for every source before contacting any host
+07:11:55   consent OK      Greenhouse Job Board API
+07:11:55   consent OK      Ashby Job Posting API
+07:11:55   contacting 36 board(s) on ['ashby', 'greenhouse']
+07:11:56   [ 1/36] greenhouse  nice                        16 new    0 re-seen
+07:11:57   [ 2/36] greenhouse  solarwinds                  16 new    0 re-seen
+07:11:57   [ 3/36] greenhouse  cteph                       15 new    0 re-seen
+07:11:57   [ 4/36] greenhouse  bitwarden                    0 new    0 re-seen
+07:11:58   [ 5/36] ashby       thumbtack                    9 new    0 re-seen
+07:11:58   [ 6/36] greenhouse  evismart                    10 new    0 re-seen
+07:11:59   [ 7/36] greenhouse  five9                        9 new    0 re-seen
+07:11:59   [ 8/36] greenhouse  netskope                     9 new    0 re-seen
+07:12:01   [ 9/36] greenhouse  speechify                    9 new    0 re-seen
+07:12:02   [10/36] greenhouse  dialpad                      7 new    0 re-seen
+07:12:02   [11/36] ashby       payscale                     7 new    0 re-seen
+07:12:03   [12/36] greenhouse  anaplan                      7 new    0 re-seen
+07:12:04   [13/36] ashby       delinea                      6 new    0 re-seen
+07:12:04   [14/36] greenhouse  neweratech                   5 new    0 re-seen
+07:12:05   [15/36] greenhouse  workato                      6 new    0 re-seen
+07:12:05   [16/36] greenhouse  payoneer                     5 new    0 re-seen
+07:12:06   [17/36] ashby       clickup                      4 new    0 re-seen
+07:12:06   [18/36] ashby/sophos: FAILED HTTPError
+07:12:06   [19/36] greenhouse  thunes                       4 new    0 re-seen
+07:12:07   [20/36] ashby       creatoriq                    3 new    0 re-seen
+07:12:07   [21/36] ashby       instructure                  4 new    0 re-seen
+07:12:08   [22/36] ashby       uipath                       3 new    0 re-seen
+07:12:08   [23/36] greenhouse  xendit                       3 new    0 re-seen
+07:12:08   [24/36] greenhouse  flexport                     2 new    0 re-seen
+07:12:09   [25/36] greenhouse  gitlab                       2 new    0 re-seen
+07:12:10   [26/36] greenhouse  okta                         2 new    0 re-seen
+07:12:10   [27/36] greenhouse  opentable                    2 new    0 re-seen
+07:12:11   [28/36] greenhouse  remotecom                    2 new    0 re-seen
+07:12:12   [29/36] greenhouse  zscaler                      2 new    0 re-seen
+07:12:12   [30/36] ashby       talentpop                    1 new    0 re-seen
+07:12:13   [31/36] greenhouse  connectwise                  1 new    0 re-seen
+07:12:13   [32/36] greenhouse  gusto                        0 new    0 re-seen
+07:12:13   [33/36] greenhouse  kasa                         1 new    0 re-seen
+07:12:14   [34/36] greenhouse  riotgames                    1 new    0 re-seen
+07:12:14   [35/36] greenhouse  thoropass                    1 new    0 re-seen
+07:12:15   [36/36] greenhouse  ubiquiti                     1 new    0 re-seen
+07:12:15   ledger 0 -> 175 (+175 new, 0 re-seen, 0 revised, 0 closed)
+07:12:15   personal data removed at ingestion: {'named_contact': 120, 'phone': 18, 'personal_url': 4}
+07:12:15   1 board(s) failed; they are simply re-tried tomorrow
+07:14:27 === daily harvest 2026-08-26 ===
+07:14:27 REPROCESS from stored snapshots 2026-08-26 — no host contacted
+07:14:27   contacting 36 board(s) on ['ashby', 'greenhouse']
+07:14:28   [ 1/36] greenhouse  nice                        16 new    0 re-seen
+07:14:28   [ 2/36] greenhouse  solarwinds                  16 new    0 re-seen
+07:14:28   [ 3/36] greenhouse  cteph                       15 new    0 re-seen
+07:14:28   [ 4/36] greenhouse  bitwarden                    0 new    0 re-seen
+07:14:28   [ 5/36] ashby       thumbtack                    9 new    0 re-seen
+07:14:28   [ 6/36] greenhouse  evismart                    10 new    0 re-seen
+07:14:28   [ 7/36] greenhouse  five9                        9 new    0 re-seen
+07:14:28   [ 8/36] greenhouse  netskope                     9 new    0 re-seen
+07:14:29   [ 9/36] greenhouse  speechify                    9 new    0 re-seen
+07:14:29   [10/36] greenhouse  dialpad                      7 new    0 re-seen
+07:14:29   [11/36] ashby       payscale                     7 new    0 re-seen
+07:14:29   [12/36] greenhouse  anaplan                      7 new    0 re-seen
+07:14:29   [13/36] ashby       delinea                      6 new    0 re-seen
+07:14:29   [14/36] greenhouse  neweratech                   5 new    0 re-seen
+07:14:29   [15/36] greenhouse  workato                      6 new    0 re-seen
+07:14:29   [16/36] greenhouse  payoneer                     5 new    0 re-seen
+07:14:29   [17/36] ashby       clickup                      4 new    0 re-seen
+07:14:29   [19/36] greenhouse  thunes                       4 new    0 re-seen
+07:14:29   [20/36] ashby       creatoriq                    3 new    0 re-seen
+07:14:29   [21/36] ashby       instructure                  4 new    0 re-seen
+07:14:29   [22/36] ashby       uipath                       3 new    0 re-seen
+07:14:30   [23/36] greenhouse  xendit                       3 new    0 re-seen
+07:14:30   [24/36] greenhouse  flexport                     2 new    0 re-seen
+07:14:30   [25/36] greenhouse  gitlab                       2 new    0 re-seen
+07:14:30   [26/36] greenhouse  okta                         2 new    0 re-seen
+07:14:30   [27/36] greenhouse  opentable                    2 new    0 re-seen
+07:14:30   [28/36] greenhouse  remotecom                    2 new    0 re-seen
+07:14:31   [29/36] greenhouse  zscaler                      2 new    0 re-seen
+07:14:31   [30/36] ashby       talentpop                    1 new    0 re-seen
+07:14:31   [31/36] greenhouse  connectwise                  1 new    0 re-seen
+07:14:31   [32/36] greenhouse  gusto                        0 new    0 re-seen
+07:14:31   [33/36] greenhouse  kasa                         1 new    0 re-seen
+07:14:31   [34/36] greenhouse  riotgames                    1 new    0 re-seen
+07:14:31   [35/36] greenhouse  thoropass                    1 new    0 re-seen
+07:14:31   [36/36] greenhouse  ubiquiti                     1 new    0 re-seen
+07:14:31   ledger 0 -> 175 (+175 new, 0 re-seen, 0 revised, 0 closed)
+07:14:31   personal data removed at ingestion: {'phone': 18, 'personal_url': 4}
+07:14:31   1 board(s) failed; they are simply re-tried tomorrow
+07:15:33 === daily harvest 2026-08-26 ===
+07:15:33 REPROCESS from stored snapshots 2026-08-26 — no host contacted
+07:15:33   contacting 36 board(s) on ['ashby', 'greenhouse']
+07:15:33   [ 1/36] greenhouse  nice                        16 new    0 re-seen
+07:15:33   [ 2/36] greenhouse  solarwinds                  16 new    0 re-seen
+07:15:33   [ 3/36] greenhouse  cteph                       15 new    0 re-seen
+07:15:33   [ 4/36] greenhouse  bitwarden                    0 new    0 re-seen
+07:15:33   [ 5/36] ashby       thumbtack                    9 new    0 re-seen
+07:15:33   [ 6/36] greenhouse  evismart                    10 new    0 re-seen
+07:15:33   [ 7/36] greenhouse  five9                        9 new    0 re-seen
+07:15:33   [ 8/36] greenhouse  netskope                     9 new    0 re-seen
+07:15:34   [ 9/36] greenhouse  speechify                    9 new    0 re-seen
+07:15:34   [10/36] greenhouse  dialpad                      7 new    0 re-seen
+07:15:34   [11/36] ashby       payscale                     7 new    0 re-seen
+07:15:34   [12/36] greenhouse  anaplan                      7 new    0 re-seen
+07:15:34   [13/36] ashby       delinea                      6 new    0 re-seen
+07:15:34   [14/36] greenhouse  neweratech                   5 new    0 re-seen
+07:15:34   [15/36] greenhouse  workato                      6 new    0 re-seen
+07:15:35   [16/36] greenhouse  payoneer                     5 new    0 re-seen
+07:15:35   [17/36] ashby       clickup                      4 new    0 re-seen
+07:15:35   [19/36] greenhouse  thunes                       4 new    0 re-seen
+07:15:35   [20/36] ashby       creatoriq                    3 new    0 re-seen
+07:15:35   [21/36] ashby       instructure                  4 new    0 re-seen
+07:15:35   [22/36] ashby       uipath                       3 new    0 re-seen
+07:15:35   [23/36] greenhouse  xendit                       3 new    0 re-seen
+07:15:35   [24/36] greenhouse  flexport                     2 new    0 re-seen
+07:15:35   [25/36] greenhouse  gitlab                       2 new    0 re-seen
+07:15:35   [26/36] greenhouse  okta                         2 new    0 re-seen
+07:15:35   [27/36] greenhouse  opentable                    2 new    0 re-seen
+07:15:36   [28/36] greenhouse  remotecom                    2 new    0 re-seen
+07:15:36   [29/36] greenhouse  zscaler                      2 new    0 re-seen
+07:15:36   [30/36] ashby       talentpop                    1 new    0 re-seen
+07:15:36   [31/36] greenhouse  connectwise                  1 new    0 re-seen
+07:15:36   [32/36] greenhouse  gusto                        0 new    0 re-seen
+07:15:36   [33/36] greenhouse  kasa                         1 new    0 re-seen
+07:15:36   [34/36] greenhouse  riotgames                    1 new    0 re-seen
+07:15:36   [35/36] greenhouse  thoropass                    1 new    0 re-seen
+07:15:36   [36/36] greenhouse  ubiquiti                     1 new    0 re-seen
+07:15:36   ledger 0 -> 175 (+175 new, 0 re-seen, 0 revised, 0 closed)
+07:15:36   personal data removed at ingestion: {'personal_url': 4}
+07:15:36   1 board(s) failed; they are simply re-tried tomorrow
+07:17:29 === daily harvest 2026-08-26 ===
+07:17:29 REPROCESS from stored snapshots 2026-08-26 — no host contacted
+07:17:29   contacting 36 board(s) on ['ashby', 'greenhouse']
+07:17:29   [ 1/36] greenhouse  nice                        16 new    0 re-seen
+07:17:29   [ 2/36] greenhouse  solarwinds                  16 new    0 re-seen
+07:17:29   [ 3/36] greenhouse  cteph                       15 new    0 re-seen
+07:17:29   [ 4/36] greenhouse  bitwarden                    0 new    0 re-seen
+07:17:29   [ 5/36] ashby       thumbtack                    9 new    0 re-seen
+07:17:29   [ 6/36] greenhouse  evismart                    10 new    0 re-seen
+07:17:30   [ 7/36] greenhouse  five9                        9 new    0 re-seen
+07:17:30   [ 8/36] greenhouse  netskope                     9 new    0 re-seen
+07:17:30   [ 9/36] greenhouse  speechify                    9 new    0 re-seen
+07:17:31   [10/36] greenhouse  dialpad                      7 new    0 re-seen
+07:17:31   [11/36] ashby       payscale                     7 new    0 re-seen
+07:17:31   [12/36] greenhouse  anaplan                      7 new    0 re-seen
+07:17:31   [13/36] ashby       delinea                      6 new    0 re-seen
+07:17:31   [14/36] greenhouse  neweratech                   5 new    0 re-seen
+07:17:31   [15/36] greenhouse  workato                      6 new    0 re-seen
+07:17:31   [16/36] greenhouse  payoneer                     5 new    0 re-seen
+07:17:31   [17/36] ashby       clickup                      4 new    0 re-seen
+07:17:31   [19/36] greenhouse  thunes                       4 new    0 re-seen
+07:17:31   [20/36] ashby       creatoriq                    3 new    0 re-seen
+07:17:31   [21/36] ashby       instructure                  4 new    0 re-seen
+07:17:31   [22/36] ashby       uipath                       3 new    0 re-seen
+07:17:31   [23/36] greenhouse  xendit                       3 new    0 re-seen
+07:17:31   [24/36] greenhouse  flexport                     2 new    0 re-seen
+07:17:32   [25/36] greenhouse  gitlab                       2 new    0 re-seen
+07:17:32   [26/36] greenhouse  okta                         2 new    0 re-seen
+07:17:32   [27/36] greenhouse  opentable                    2 new    0 re-seen
+07:17:32   [28/36] greenhouse  remotecom                    2 new    0 re-seen
+07:17:33   [29/36] greenhouse  zscaler                      2 new    0 re-seen
+07:17:33   [30/36] ashby       talentpop                    1 new    0 re-seen
+07:17:33   [31/36] greenhouse  connectwise                  1 new    0 re-seen
+07:17:33   [32/36] greenhouse  gusto                        0 new    0 re-seen
+07:17:33   [33/36] greenhouse  kasa                         1 new    0 re-seen
+07:17:33   [34/36] greenhouse  riotgames                    1 new    0 re-seen
+07:17:33   [35/36] greenhouse  thoropass                    1 new    0 re-seen
+07:17:33   [36/36] greenhouse  ubiquiti                     1 new    0 re-seen
+07:17:33   ledger 0 -> 175 (+175 new, 0 re-seen, 0 revised, 0 closed)
+07:17:33   personal data removed at ingestion: none found
+07:17:33   1 board(s) failed; they are simply re-tried tomorrow
+07:20:50 === daily harvest 2026-08-25 ===
+07:20:50 REPROCESS from stored snapshots 2026-08-25 — no host contacted
+07:20:50   contacting 36 board(s) on ['ashby', 'greenhouse']
+07:20:50   [ 1/36] greenhouse  nice                        19 new    0 re-seen
+07:20:50   [ 2/36] greenhouse  solarwinds                  17 new    0 re-seen
+07:20:50   [ 3/36] greenhouse  cteph                       15 new    0 re-seen
+07:20:50   [ 4/36] greenhouse  bitwarden                    0 new    0 re-seen
+07:20:50   [ 5/36] ashby       thumbtack                   10 new    0 re-seen
+07:20:50   [ 6/36] greenhouse  evismart                    10 new    0 re-seen
+07:20:51   [ 7/36] greenhouse  five9                       10 new    0 re-seen
+07:20:51   [ 8/36] greenhouse  netskope                     9 new    0 re-seen
+07:20:51   [ 9/36] greenhouse  speechify                    9 new    0 re-seen
+07:20:52   [10/36] greenhouse  dialpad                      8 new    0 re-seen
+07:20:52   [11/36] ashby       payscale                     7 new    0 re-seen
+07:20:52   [12/36] greenhouse  anaplan                      7 new    0 re-seen
+07:20:52   [13/36] ashby       delinea                      6 new    0 re-seen
+07:20:52   [14/36] greenhouse  neweratech                   6 new    0 re-seen
+07:20:52   [15/36] greenhouse  workato                      6 new    0 re-seen
+07:20:52   [16/36] greenhouse  payoneer                     5 new    0 re-seen
+07:20:52   [17/36] ashby       clickup                      4 new    0 re-seen
+07:20:52   [18/36] ashby       sophos                       4 new    0 re-seen
+07:20:52   [19/36] greenhouse  thunes                       4 new    0 re-seen
+07:20:52   [20/36] ashby       creatoriq                    3 new    0 re-seen
+07:20:53   [21/36] ashby       instructure                  3 new    0 re-seen
+07:20:53   [22/36] ashby       uipath                       3 new    0 re-seen
+07:20:53   [23/36] greenhouse  xendit                       3 new    0 re-seen
+07:20:53   [24/36] greenhouse  flexport                     2 new    0 re-seen
+07:20:53   [25/36] greenhouse  gitlab                       2 new    0 re-seen
+07:20:53   [26/36] greenhouse  okta                         2 new    0 re-seen
+07:20:53   [27/36] greenhouse  opentable                    2 new    0 re-seen
+07:20:54   [28/36] greenhouse  remotecom                    2 new    0 re-seen
+07:20:54   [29/36] greenhouse  zscaler                      2 new    0 re-seen
+07:20:54   [30/36] ashby       talentpop                    1 new    0 re-seen
+07:20:54   [31/36] greenhouse  connectwise                  1 new    0 re-seen
+07:20:54   [32/36] greenhouse  gusto                        0 new    0 re-seen
+07:20:54   [33/36] greenhouse  kasa                         1 new    0 re-seen
+07:20:54   [34/36] greenhouse  riotgames                    1 new    0 re-seen
+07:20:54   [35/36] greenhouse  thoropass                    1 new    0 re-seen
+07:20:55   [36/36] greenhouse  ubiquiti                     1 new    0 re-seen
+07:20:55   ledger 0 -> 186 (+186 new, 0 re-seen, 0 revised, 0 closed)
+07:20:55   personal data removed at ingestion: none found
+07:20:55 === daily harvest 2026-08-26 ===
+07:20:55 REPROCESS from stored snapshots 2026-08-26 — no host contacted
+07:20:55   contacting 36 board(s) on ['ashby', 'greenhouse']
+07:20:55   [ 1/36] greenhouse  nice                         0 new   16 re-seen
+07:20:55   [ 2/36] greenhouse  solarwinds                   0 new   16 re-seen
+07:20:55   [ 3/36] greenhouse  cteph                        2 new   13 re-seen
+07:20:55   [ 4/36] greenhouse  bitwarden                    0 new    0 re-seen
+07:20:55   [ 5/36] ashby       thumbtack                    0 new    9 re-seen
+07:20:55   [ 6/36] greenhouse  evismart                     0 new   10 re-seen
+07:20:56   [ 7/36] greenhouse  five9                        0 new    9 re-seen
+07:20:56   [ 8/36] greenhouse  netskope                     0 new    9 re-seen
+07:20:56   [ 9/36] greenhouse  speechify                    0 new    9 re-seen
+07:20:56   [10/36] greenhouse  dialpad                      0 new    7 re-seen
+07:20:56   [11/36] ashby       payscale                     0 new    7 re-seen
+07:20:57   [12/36] greenhouse  anaplan                      0 new    7 re-seen
+07:20:57   [13/36] ashby       delinea                      0 new    6 re-seen
+07:20:57   [14/36] greenhouse  neweratech                   0 new    5 re-seen
+07:20:57   [15/36] greenhouse  workato                      0 new    6 re-seen
+07:20:57   [16/36] greenhouse  payoneer                     0 new    5 re-seen
+07:20:57   [17/36] ashby       clickup                      0 new    4 re-seen
+07:20:57   [19/36] greenhouse  thunes                       0 new    4 re-seen
+07:20:57   [20/36] ashby       creatoriq                    0 new    3 re-seen
+07:20:57   [21/36] ashby       instructure                  1 new    3 re-seen
+07:20:57   [22/36] ashby       uipath                       0 new    3 re-seen
+07:20:57   [23/36] greenhouse  xendit                       0 new    3 re-seen
+07:20:57   [24/36] greenhouse  flexport                     0 new    2 re-seen
+07:20:58   [25/36] greenhouse  gitlab                       0 new    2 re-seen
+07:20:58   [26/36] greenhouse  okta                         0 new    2 re-seen
+07:20:58   [27/36] greenhouse  opentable                    0 new    2 re-seen
+07:20:58   [28/36] greenhouse  remotecom                    0 new    2 re-seen
+07:20:59   [29/36] greenhouse  zscaler                      0 new    2 re-seen
+07:20:59   [30/36] ashby       talentpop                    0 new    1 re-seen
+07:20:59   [31/36] greenhouse  connectwise                  0 new    1 re-seen
+07:20:59   [32/36] greenhouse  gusto                        0 new    0 re-seen
+07:20:59   [33/36] greenhouse  kasa                         0 new    1 re-seen
+07:20:59   [34/36] greenhouse  riotgames                    0 new    1 re-seen
+07:20:59   [35/36] greenhouse  thoropass                    0 new    1 re-seen
+07:20:59   [36/36] greenhouse  ubiquiti                     0 new    1 re-seen
+07:20:59   ledger 186 -> 189 (+3 new, 172 re-seen, 1 revised, 0 closed)
+07:20:59   personal data removed at ingestion: none found
+07:20:59   1 board(s) failed; they are simply re-tried tomorrow
+07:30:37 === daily harvest 2026-08-25 ===
+07:30:37 REPROCESS from stored snapshots 2026-08-25 — no host contacted
+07:30:37   contacting 36 board(s) on ['ashby', 'greenhouse']
+07:30:37   [ 1/36] greenhouse  nice                        19 new    0 re-seen
+07:30:37   [ 2/36] greenhouse  solarwinds                  17 new    0 re-seen
+07:30:37   [ 3/36] greenhouse  cteph                       15 new    0 re-seen
+07:30:37   [ 4/36] greenhouse  bitwarden                    0 new    0 re-seen
+07:30:37   [ 5/36] ashby       thumbtack                   10 new    0 re-seen
+07:30:37   [ 6/36] greenhouse  evismart                    10 new    0 re-seen
+07:30:38   [ 7/36] greenhouse  five9                       10 new    0 re-seen
+07:30:38   [ 8/36] greenhouse  netskope                     9 new    0 re-seen
+07:30:38   [ 9/36] greenhouse  speechify                    9 new    0 re-seen
+07:30:39   [10/36] greenhouse  dialpad                      8 new    0 re-seen
+07:30:39   [11/36] ashby       payscale                     7 new    0 re-seen
+07:30:39   [12/36] greenhouse  anaplan                      7 new    0 re-seen
+07:30:39   [13/36] ashby       delinea                      6 new    0 re-seen
+07:30:39   [14/36] greenhouse  neweratech                   6 new    0 re-seen
+07:30:39   [15/36] greenhouse  workato                      6 new    0 re-seen
+07:30:39   [16/36] greenhouse  payoneer                     5 new    0 re-seen
+07:30:39   [17/36] ashby       clickup                      4 new    0 re-seen
+07:30:39   [18/36] ashby       sophos                       4 new    0 re-seen
+07:30:39   [19/36] greenhouse  thunes                       4 new    0 re-seen
+07:30:39   [20/36] ashby       creatoriq                    3 new    0 re-seen
+07:30:39   [21/36] ashby       instructure                  3 new    0 re-seen
+07:30:39   [22/36] ashby       uipath                       3 new    0 re-seen
+07:30:39   [23/36] greenhouse  xendit                       3 new    0 re-seen
+07:30:40   [24/36] greenhouse  flexport                     2 new    0 re-seen
+07:30:40   [25/36] greenhouse  gitlab                       2 new    0 re-seen
+07:30:40   [26/36] greenhouse  okta                         2 new    0 re-seen
+07:30:40   [27/36] greenhouse  opentable                    2 new    0 re-seen
+07:30:41   [28/36] greenhouse  remotecom                    2 new    0 re-seen
+07:30:41   [29/36] greenhouse  zscaler                      2 new    0 re-seen
+07:30:41   [30/36] ashby       talentpop                    1 new    0 re-seen
+07:30:41   [31/36] greenhouse  connectwise                  1 new    0 re-seen
+07:30:41   [32/36] greenhouse  gusto                        0 new    0 re-seen
+07:30:41   [33/36] greenhouse  kasa                         1 new    0 re-seen
+07:30:41   [34/36] greenhouse  riotgames                    1 new    0 re-seen
+07:30:41   [35/36] greenhouse  thoropass                    1 new    0 re-seen
+07:30:41   [36/36] greenhouse  ubiquiti                     1 new    0 re-seen
+07:30:41   ledger 0 -> 186 (+186 new, 0 re-seen, 0 revised, 0 closed)
+07:30:41   content duplicates flagged: 11 -> 175 unique postings for analysis
+07:30:41   personal data removed at ingestion: none found
+07:30:41 === daily harvest 2026-08-26 ===
+07:30:41 REPROCESS from stored snapshots 2026-08-26 — no host contacted
+07:30:41   contacting 36 board(s) on ['ashby', 'greenhouse']
+07:30:42   [ 1/36] greenhouse  nice                         0 new   16 re-seen
+07:30:42   [ 2/36] greenhouse  solarwinds                   0 new   16 re-seen
+07:30:42   [ 3/36] greenhouse  cteph                        2 new   13 re-seen
+07:30:42   [ 4/36] greenhouse  bitwarden                    0 new    0 re-seen
+07:30:42   [ 5/36] ashby       thumbtack                    0 new    9 re-seen
+07:30:42   [ 6/36] greenhouse  evismart                     0 new   10 re-seen
+07:30:42   [ 7/36] greenhouse  five9                        0 new    9 re-seen
+07:30:42   [ 8/36] greenhouse  netskope                     0 new    9 re-seen
+07:30:43   [ 9/36] greenhouse  speechify                    0 new    9 re-seen
+07:30:43   [10/36] greenhouse  dialpad                      0 new    7 re-seen
+07:30:43   [11/36] ashby       payscale                     0 new    7 re-seen
+07:30:43   [12/36] greenhouse  anaplan                      0 new    7 re-seen
+07:30:43   [13/36] ashby       delinea                      0 new    6 re-seen
+07:30:44   [14/36] greenhouse  neweratech                   0 new    5 re-seen
+07:30:44   [15/36] greenhouse  workato                      0 new    6 re-seen
+07:30:44   [16/36] greenhouse  payoneer                     0 new    5 re-seen
+07:30:44   [17/36] ashby       clickup                      0 new    4 re-seen
+07:30:44   [19/36] greenhouse  thunes                       0 new    4 re-seen
+07:30:44   [20/36] ashby       creatoriq                    0 new    3 re-seen
+07:30:44   [21/36] ashby       instructure                  1 new    3 re-seen
+07:30:44   [22/36] ashby       uipath                       0 new    3 re-seen
+07:30:44   [23/36] greenhouse  xendit                       0 new    3 re-seen
+07:30:44   [24/36] greenhouse  flexport                     0 new    2 re-seen
+07:30:44   [25/36] greenhouse  gitlab                       0 new    2 re-seen
+07:30:45   [26/36] greenhouse  okta                         0 new    2 re-seen
+07:30:45   [27/36] greenhouse  opentable                    0 new    2 re-seen
+07:30:45   [28/36] greenhouse  remotecom                    0 new    2 re-seen
+07:30:45   [29/36] greenhouse  zscaler                      0 new    2 re-seen
+07:30:45   [30/36] ashby       talentpop                    0 new    1 re-seen
+07:30:45   [31/36] greenhouse  connectwise                  0 new    1 re-seen
+07:30:46   [32/36] greenhouse  gusto                        0 new    0 re-seen
+07:30:46   [33/36] greenhouse  kasa                         0 new    1 re-seen
+07:30:46   [34/36] greenhouse  riotgames                    0 new    1 re-seen
+07:30:46   [35/36] greenhouse  thoropass                    0 new    1 re-seen
+07:30:46   [36/36] greenhouse  ubiquiti                     0 new    1 re-seen
+07:30:46   ledger 186 -> 189 (+3 new, 172 re-seen, 1 revised, 0 closed)
+07:30:46   content duplicates flagged: 12 -> 177 unique postings for analysis
+07:30:46   personal data removed at ingestion: none found
+07:30:46   1 board(s) failed; they are simply re-tried tomorrow
+10:26:28 === daily harvest 2026-08-26 ===
+10:26:28 REPROCESS from stored snapshots 2026-08-26 — no host contacted
+10:26:28   contacting 36 board(s) on ['ashby', 'greenhouse']
+10:26:29   [ 1/36] greenhouse  nice                         0 new   16 re-seen
+10:26:29   [ 2/36] greenhouse  solarwinds                   0 new   16 re-seen
+10:26:29   [ 3/36] greenhouse  cteph                        0 new   15 re-seen
+10:26:29   [ 4/36] greenhouse  bitwarden                    0 new    0 re-seen
+10:26:29   [ 5/36] ashby       thumbtack                    0 new    9 re-seen
+10:26:29   [ 6/36] greenhouse  evismart                     0 new   10 re-seen
+10:26:29   [ 7/36] greenhouse  five9                        0 new    9 re-seen
+10:26:29   [ 8/36] greenhouse  netskope                     0 new    9 re-seen
+10:26:30   [ 9/36] greenhouse  speechify                    0 new    9 re-seen
+10:26:30   [10/36] greenhouse  dialpad                      0 new    7 re-seen
+10:26:30   [11/36] ashby       payscale                     0 new    7 re-seen
+10:26:30   [12/36] greenhouse  anaplan                      0 new    7 re-seen
+10:26:30   [13/36] ashby       delinea                      0 new    6 re-seen
+10:26:30   [14/36] greenhouse  neweratech                   0 new    5 re-seen
+10:26:31   [15/36] greenhouse  workato                      0 new    6 re-seen
+10:26:31   [16/36] greenhouse  payoneer                     5 new    0 re-seen
+10:26:31   [17/36] ashby       clickup                      0 new    4 re-seen
+10:26:31   [19/36] greenhouse  thunes                       4 new    0 re-seen
+10:26:31   [20/36] ashby       creatoriq                    0 new    3 re-seen
+10:26:31   [21/36] ashby       instructure                  0 new    4 re-seen
+10:26:31   [22/36] ashby       uipath                       0 new    3 re-seen
+10:26:31   [23/36] greenhouse  xendit                       0 new    3 re-seen
+10:26:31   [24/36] greenhouse  flexport                     0 new    2 re-seen
+10:26:31   [25/36] greenhouse  gitlab                       0 new    2 re-seen
+10:26:31   [26/36] greenhouse  okta                         0 new    2 re-seen
+10:26:32   [27/36] greenhouse  opentable                    0 new    2 re-seen
+10:26:32   [28/36] greenhouse  remotecom                    0 new    2 re-seen
+10:26:32   [29/36] greenhouse  zscaler                      0 new    2 re-seen
+10:26:32   [30/36] ashby       talentpop                    0 new    1 re-seen
+10:26:32   [31/36] greenhouse  connectwise                  0 new    1 re-seen
+10:26:32   [32/36] greenhouse  gusto                        0 new    0 re-seen
+10:26:32   [33/36] greenhouse  kasa                         0 new    1 re-seen
+10:26:33   [34/36] greenhouse  riotgames                    0 new    1 re-seen
+10:26:33   [35/36] greenhouse  thoropass                    0 new    1 re-seen
+10:26:33   [36/36] greenhouse  ubiquiti                     0 new    1 re-seen
+10:26:33   ledger 180 -> 189 (+9 new, 166 re-seen, 0 revised, 0 closed)
+10:26:33   content duplicates flagged: 12 -> 177 unique postings for analysis
+10:26:33   personal data removed at ingestion: none found
+10:26:33   1 board(s) failed; they are simply re-tried tomorrow
+10:26:33   EMPLOYER CONSENT: 2 host(s) now blocked, 9 posting(s) affected
+10:26:33     www.payoneer.com: Content-Signal declines ai-train: search=yes,ai-train=no,use=reference
+10:26:33     www.thunes.com: robots.txt refused (HTTP 302) — policy cannot be established
+10:26:33     -> run: python src/employer_consent.py --purge
+10:26:55 === daily harvest 2026-08-25 ===
+10:26:55 REPROCESS from stored snapshots 2026-08-25 — no host contacted
+10:26:55   contacting 36 board(s) on ['ashby', 'greenhouse']
+10:26:55   employer consent: 2 host(s) on the block list
+10:26:55   [ 1/36] greenhouse  nice                        19 new    0 re-seen
+10:26:55   [ 2/36] greenhouse  solarwinds                  17 new    0 re-seen
+10:26:55   [ 3/36] greenhouse  cteph                       15 new    0 re-seen
+10:26:55   [ 4/36] greenhouse  bitwarden                    0 new    0 re-seen
+10:26:55   [ 5/36] ashby       thumbtack                   10 new    0 re-seen
+10:26:56   [ 6/36] greenhouse  evismart                    10 new    0 re-seen
+10:26:56   [ 7/36] greenhouse  five9                       10 new    0 re-seen
+10:26:56   [ 8/36] greenhouse  netskope                     9 new    0 re-seen
+10:26:57   [ 9/36] greenhouse  speechify                    9 new    0 re-seen
+10:26:57   [10/36] greenhouse  dialpad                      8 new    0 re-seen
+10:26:57   [11/36] ashby       payscale                     7 new    0 re-seen
+10:26:57   [12/36] greenhouse  anaplan                      7 new    0 re-seen
+10:26:57   [13/36] ashby       delinea                      6 new    0 re-seen
+10:26:57   [14/36] greenhouse  neweratech                   6 new    0 re-seen
+10:26:57   [15/36] greenhouse  workato                      6 new    0 re-seen
+10:26:57   [16/36] greenhouse  payoneer                     0 new    0 re-seen
+10:26:57   [17/36] ashby       clickup                      4 new    0 re-seen
+10:26:57   [18/36] ashby       sophos                       4 new    0 re-seen
+10:26:57   [19/36] greenhouse  thunes                       0 new    0 re-seen
+10:26:57   [20/36] ashby       creatoriq                    3 new    0 re-seen
+10:26:57   [21/36] ashby       instructure                  3 new    0 re-seen
+10:26:57   [22/36] ashby       uipath                       3 new    0 re-seen
+10:26:57   [23/36] greenhouse  xendit                       3 new    0 re-seen
+10:26:58   [24/36] greenhouse  flexport                     2 new    0 re-seen
+10:26:58   [25/36] greenhouse  gitlab                       2 new    0 re-seen
+10:26:58   [26/36] greenhouse  okta                         2 new    0 re-seen
+10:26:58   [27/36] greenhouse  opentable                    2 new    0 re-seen
+10:26:59   [28/36] greenhouse  remotecom                    2 new    0 re-seen
+10:26:59   [29/36] greenhouse  zscaler                      2 new    0 re-seen
+10:26:59   [30/36] ashby       talentpop                    1 new    0 re-seen
+10:26:59   [31/36] greenhouse  connectwise                  1 new    0 re-seen
+10:26:59   [32/36] greenhouse  gusto                        0 new    0 re-seen
+10:26:59   [33/36] greenhouse  kasa                         1 new    0 re-seen
+10:26:59   [34/36] greenhouse  riotgames                    1 new    0 re-seen
+10:26:59   [35/36] greenhouse  thoropass                    1 new    0 re-seen
+10:26:59   [36/36] greenhouse  ubiquiti                     1 new    0 re-seen
+10:26:59   ledger 0 -> 177 (+177 new, 0 re-seen, 0 revised, 0 closed)
+10:26:59   content duplicates flagged: 10 -> 167 unique postings for analysis
+10:26:59   9 posting(s) not ingested: the employer's own host declines ai-train or its policy cannot be established
+10:26:59   personal data removed at ingestion: none found
+10:26:59   employer consent: 6 host(s) checked, none declining
+10:27:00 === daily harvest 2026-08-26 ===
+10:27:00 REPROCESS from stored snapshots 2026-08-26 — no host contacted
+10:27:00   contacting 36 board(s) on ['ashby', 'greenhouse']
+10:27:00   employer consent: 2 host(s) on the block list
+10:27:00   [ 1/36] greenhouse  nice                         0 new   16 re-seen
+10:27:00   [ 2/36] greenhouse  solarwinds                   0 new   16 re-seen
+10:27:00   [ 3/36] greenhouse  cteph                        2 new   13 re-seen
+10:27:00   [ 4/36] greenhouse  bitwarden                    0 new    0 re-seen
+10:27:00   [ 5/36] ashby       thumbtack                    0 new    9 re-seen
+10:27:00   [ 6/36] greenhouse  evismart                     0 new   10 re-seen
+10:27:00   [ 7/36] greenhouse  five9                        0 new    9 re-seen
+10:27:00   [ 8/36] greenhouse  netskope                     0 new    9 re-seen
+10:27:01   [ 9/36] greenhouse  speechify                    0 new    9 re-seen
+10:27:01   [10/36] greenhouse  dialpad                      0 new    7 re-seen
+10:27:01   [11/36] ashby       payscale                     0 new    7 re-seen
+10:27:01   [12/36] greenhouse  anaplan                      0 new    7 re-seen
+10:27:02   [13/36] ashby       delinea                      0 new    6 re-seen
+10:27:02   [14/36] greenhouse  neweratech                   0 new    5 re-seen
+10:27:02   [15/36] greenhouse  workato                      0 new    6 re-seen
+10:27:02   [16/36] greenhouse  payoneer                     0 new    0 re-seen
+10:27:02   [17/36] ashby       clickup                      0 new    4 re-seen
+10:27:02   [19/36] greenhouse  thunes                       0 new    0 re-seen
+10:27:02   [20/36] ashby       creatoriq                    0 new    3 re-seen
+10:27:02   [21/36] ashby       instructure                  1 new    3 re-seen
+10:27:02   [22/36] ashby       uipath                       0 new    3 re-seen
+10:27:02   [23/36] greenhouse  xendit                       0 new    3 re-seen
+10:27:02   [24/36] greenhouse  flexport                     0 new    2 re-seen
+10:27:02   [25/36] greenhouse  gitlab                       0 new    2 re-seen
+10:27:03   [26/36] greenhouse  okta                         0 new    2 re-seen
+10:27:03   [27/36] greenhouse  opentable                    0 new    2 re-seen
+10:27:03   [28/36] greenhouse  remotecom                    0 new    2 re-seen
+10:27:03   [29/36] greenhouse  zscaler                      0 new    2 re-seen
+10:27:03   [30/36] ashby       talentpop                    0 new    1 re-seen
+10:27:03   [31/36] greenhouse  connectwise                  0 new    1 re-seen
+10:27:04   [32/36] greenhouse  gusto                        0 new    0 re-seen
+10:27:04   [33/36] greenhouse  kasa                         0 new    1 re-seen
+10:27:04   [34/36] greenhouse  riotgames                    0 new    1 re-seen
+10:27:04   [35/36] greenhouse  thoropass                    0 new    1 re-seen
+10:27:04   [36/36] greenhouse  ubiquiti                     0 new    1 re-seen
+10:27:04   ledger 177 -> 180 (+3 new, 163 re-seen, 1 revised, 0 closed)
+10:27:04   content duplicates flagged: 11 -> 169 unique postings for analysis
+10:27:04   9 posting(s) not ingested: the employer's own host declines ai-train or its policy cannot be established
+10:27:04   personal data removed at ingestion: none found
+10:27:04   1 board(s) failed; they are simply re-tried tomorrow
+10:27:04   employer consent: 6 host(s) checked, none declining
+05:14:16 === daily harvest 2026-08-27 ===
+05:14:16 Re-verifying consent for every source before contacting any host
+05:14:24   consent OK      Greenhouse Job Board API
+05:14:24   consent OK      Ashby Job Posting API
+05:14:24   contacting 36 board(s) on ['ashby', 'greenhouse']
+05:14:24   employer consent: 2 host(s) on the block list
+05:14:26   [ 1/36] greenhouse  nice                         0 new   12 re-seen
+05:14:27   [ 2/36] greenhouse  solarwinds                   0 new   16 re-seen
+05:14:28   [ 3/36] greenhouse  cteph                        0 new   15 re-seen
+05:14:28   [ 4/36] greenhouse  bitwarden                    0 new    0 re-seen
+05:14:28   [ 5/36] ashby       thumbtack                    0 new    9 re-seen
+05:14:29   [ 6/36] greenhouse  evismart                     0 new   10 re-seen
+05:14:30   [ 7/36] greenhouse  five9                        1 new    9 re-seen
+05:14:30   [ 8/36] greenhouse  netskope                     0 new    8 re-seen
+05:14:32   [ 9/36] greenhouse  speechify                    0 new    9 re-seen
+05:14:33   [10/36] greenhouse  dialpad                      1 new    7 re-seen
+05:14:33   [11/36] ashby       payscale                     0 new    7 re-seen
+05:14:34   [12/36] greenhouse  anaplan                      0 new    7 re-seen
+05:14:35   [13/36] ashby       delinea                      0 new    6 re-seen
+05:14:35   [14/36] greenhouse  neweratech                   0 new    4 re-seen
+05:14:36   [15/36] greenhouse  workato                      0 new    6 re-seen
+05:14:36   [16/36] greenhouse  payoneer                     0 new    0 re-seen
+05:14:37   [17/36] ashby       clickup                      0 new    4 re-seen
+05:14:37   [18/36] ashby/sophos: FAILED HTTPError
+05:14:38   [19/36] greenhouse  thunes                       0 new    0 re-seen
+05:14:38   [20/36] ashby       creatoriq                    0 new    3 re-seen
+05:14:39   [21/36] ashby       instructure                  0 new    4 re-seen
+05:14:39   [22/36] ashby       uipath                       0 new    3 re-seen
+05:14:40   [23/36] greenhouse  xendit                       0 new    3 re-seen
+05:14:40   [24/36] greenhouse  flexport                     0 new    2 re-seen
+05:14:41   [25/36] greenhouse  gitlab                       0 new    2 re-seen
+05:14:43   [26/36] greenhouse  okta                         0 new    2 re-seen
+05:14:44   [27/36] greenhouse  opentable                    0 new    2 re-seen
+05:14:45   [28/36] greenhouse  remotecom                    0 new    2 re-seen
+05:14:46   [29/36] greenhouse  zscaler                      0 new    2 re-seen
+05:14:47   [30/36] ashby       talentpop                    0 new    1 re-seen
+05:14:47   [31/36] greenhouse  connectwise                  0 new    1 re-seen
+05:14:48   [32/36] greenhouse  gusto                        0 new    0 re-seen
+05:14:48   [33/36] greenhouse  kasa                         0 new    1 re-seen
+05:14:49   [34/36] greenhouse  riotgames                    0 new    1 re-seen
+05:14:49   [35/36] greenhouse  thoropass                    0 new    1 re-seen
+05:14:49   [36/36] greenhouse  ubiquiti                     0 new    1 re-seen
+05:14:49   ledger 180 -> 182 (+2 new, 160 re-seen, 0 revised, 16 closed)
+05:14:49   content duplicates flagged: 11 -> 171 unique postings for analysis
+05:14:49   9 posting(s) not ingested: the employer's own host declines ai-train or its policy cannot be established
+05:14:49   personal data removed at ingestion: none found
+05:14:49   1 board(s) failed; they are simply re-tried tomorrow
+05:14:49   employer consent: 6 host(s) checked, none declining
+06:31:11 === daily harvest 2026-08-28 ===
+06:31:11 Re-verifying consent for every source before contacting any host
+06:31:21   consent OK      Greenhouse Job Board API
+06:31:21   consent OK      Ashby Job Posting API
+06:31:22   contacting 36 board(s) on ['ashby', 'greenhouse']
+06:31:22   employer consent: 2 host(s) on the block list
+06:31:25   [ 1/36] greenhouse  nice                         0 new   11 re-seen
+06:31:25   [ 2/36] greenhouse  solarwinds                   0 new   14 re-seen
+06:31:26   [ 3/36] greenhouse  cteph                        0 new   15 re-seen
+06:31:26   [ 4/36] greenhouse  bitwarden                    0 new    0 re-seen
+06:31:27   [ 5/36] ashby       thumbtack                    1 new    8 re-seen
+06:31:28   [ 6/36] greenhouse  evismart                     0 new   10 re-seen
+06:31:33   [ 7/36] greenhouse  five9                        0 new   10 re-seen
+06:31:35   [ 8/36] greenhouse  netskope                     0 new    8 re-seen
+06:31:42   [ 9/36] greenhouse  speechify                    1 new    7 re-seen
+06:31:42   [10/36] greenhouse  dialpad                      0 new    8 re-seen
+06:31:43   [11/36] ashby       payscale                     0 new    7 re-seen
+06:31:45   [12/36] greenhouse  anaplan                      0 new    7 re-seen
+06:31:46   [13/36] ashby       delinea                      0 new    5 re-seen
+06:31:48   [14/36] greenhouse  neweratech                   0 new    4 re-seen
+06:31:49   [15/36] greenhouse  workato                      0 new    6 re-seen
+06:31:52   [16/36] greenhouse  payoneer                     0 new    0 re-seen
+06:31:53   [17/36] ashby       clickup                      0 new    4 re-seen
+06:31:53   [18/36] ashby/sophos: FAILED HTTPError
+06:31:54   [19/36] greenhouse  thunes                       0 new    0 re-seen
+06:31:54   [20/36] ashby       creatoriq                    0 new    3 re-seen
+06:31:55   [21/36] ashby       instructure                  1 new    3 re-seen
+06:31:55   [22/36] ashby       uipath                       0 new    3 re-seen
+06:31:56   [23/36] greenhouse  xendit                       0 new    3 re-seen
+06:31:57   [24/36] greenhouse  flexport                     0 new    2 re-seen
+06:31:59   [25/36] greenhouse  gitlab                       0 new    2 re-seen
+06:32:01   [26/36] greenhouse  okta                         0 new    2 re-seen
+06:32:03   [27/36] greenhouse  opentable                    0 new    2 re-seen
+06:32:04   [28/36] greenhouse  remotecom                    1 new    2 re-seen
+06:32:08   [29/36] greenhouse  zscaler                      0 new    2 re-seen
+06:32:09   [30/36] ashby       talentpop                    0 new    1 re-seen
+06:32:09   [31/36] greenhouse  connectwise                  0 new    1 re-seen
+06:32:13   [32/36] greenhouse  gusto                        0 new    0 re-seen
+06:32:13   [33/36] greenhouse  kasa                         0 new    1 re-seen
+06:32:15   [34/36] greenhouse  riotgames                    0 new    1 re-seen
+06:32:15   [35/36] greenhouse  thoropass                    0 new    1 re-seen
+06:32:16   [36/36] greenhouse  ubiquiti                     0 new    1 re-seen
+06:32:16   ledger 182 -> 186 (+4 new, 154 re-seen, 3 revised, 8 closed)
+06:32:16   content duplicates flagged: 11 -> 175 unique postings for analysis
+06:32:16   analysis pipeline is 4 posting(s) behind the ledger; rebuild with ledger_to_interim.py + build_dataset.py
+06:32:16   9 posting(s) not ingested: the employer's own host declines ai-train or its policy cannot be established
+06:32:16   personal data removed at ingestion: none found
+06:32:16   1 board(s) failed; they are simply re-tried tomorrow
+06:32:16   employer consent: 6 host(s) checked, none declining

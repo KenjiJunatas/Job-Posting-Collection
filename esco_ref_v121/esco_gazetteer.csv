@@ -1,0 +1,543 @@
+label,group,ambiguous,esco_codes
+accessibility designer,251,0,2513.3
+accessibility test specialist,251,0,2519.7.2
+accessibility testers,251,0,2519.7.2
+ai system designer,251,0,2511.11
+analyst of software,251,0,2512.2
+app coder,251,0,2514.2.2
+app configurator,251,0,2514.1
+app developer,251,0,2514.2.2
+app programmer,251,0,2514.2.2
+app software developer,251,0,2514.2
+application analyst,251,0,2512.2
+application architect,251,0,2512.3
+application configurators,251,0,2514.1
+application designer,251,0,2514.2
+application developer,251,0,2512.4|2514.2
+application integration consultant,251,0,2511.16
+application lifecycle manager,251,0,2519.3
+application programmer,251,0,2512.4
+application software configurator,251,0,2514.1
+application software developer,251,0,2512.4
+application software developers,251,0,2514.2
+application software engineer,251,0,2514.2
+application software tester,251,0,2519.7
+application tester,251,0,2519.7
+applications engineer,251,0,2512.4
+artificial intelligence designer,251,0,2511.11
+artificial intelligence engineer,251,0,2511.11
+aws cloud architect,251,0,2512.6
+battery controls engineer,251,0,2511.5
+battery data analyst,251,0,2511.3
+battery materials data analyst,251,0,2511.3
+battery module performance data analyst,251,0,2511.3
+battery software developer,251,0,2512.4
+blockchain architect,251,0,2511.14.1
+blockchain developer,251,0,2512.4.1
+blockchain development engineer,251,0,2512.4.1
+blockchain engineer,251,0,2512.4.1
+blockchain technology specialist,251,0,2511.14.1
+business continuity analyst,251,0,2519.4
+business continuity strategist,251,0,2519.4
+business data analyst,251,0,2511.3
+business process specialist,251,0,2511.9
+cell phone app developer,251,0,2514.2.2
+chief ict security officer,252,0,2529.1
+chief ict security officers,252,0,2529.1
+chief ict system developer,251,0,2511.15
+chief information security officer,252,0,2529.1
+ciso,252,0,2529.1|2529.6
+cloud administrator,251,0,2512.8
+cloud and infrastructure specialist,251,0,2512.8
+cloud architect,251,0,2512.6
+cloud automation engineer,251,0,2512.7
+cloud computing engineer,251,0,2512.1
+cloud consultant,251,0,2512.8
+cloud deployment specialist,251,0,2512.8
+cloud developer,251,0,2512.1
+cloud devops,251,0,2512.7
+cloud devops engineer,251,0,2512.7
+cloud devops solution specialist,251,0,2512.7
+cloud engineer,251,0,2512.1
+cloud identity access manager,251,0,2514.5
+cloud identity engineer,251,0,2514.5
+cloud identity manager,251,0,2514.5
+cloud identity risk manager,251,0,2514.5
+cloud infrastructure devops engineer,251,0,2512.7
+cloud infrastructure engineer,251,0,2512.1
+cloud infrastructure it specialist,251,0,2512.8
+cloud network engineer,251,0,2512.1
+cloud security engineer,251,0,2512.1
+cloud software developer,251,0,2512.8
+cloud software engineer,251,0,2512.1
+cloud solution engineer,251,0,2512.1
+cloud solutions consultant,251,0,2512.6
+cloud solutions specialist,251,0,2512.8
+cloud technical specialist,251,0,2512.8
+cloud-native engineer,251,0,2512.1
+compatibility tester,251,0,2519.7.3
+component developer,251,0,2511.15
+computer forensics consultant,252,0,2529.2
+computer forensics expert,252,0,2529.2
+computer forensics investigator,252,0,2529.2
+computer games developer,251,0,2513.1
+computer games tester,251,0,2519.7.1
+computer scientist,251,0,2511.1
+computer vision applied scientist,251,0,2511.2
+computer vision engineer,251,0,2511.2
+computer vision expert,251,0,2511.2
+computer vision project engineer,251,0,2511.2
+computer vision specialist,251,0,2511.2
+computers scientist,251,0,2511.1
+configuration manager,251,0,2519.3
+consultant in ict security activities,252,0,2529.7
+content curator,251,0,2513.4
+content specialist,251,0,2513.4
+cyber crisis expert,252,0,2529.7
+cyber defender,252,0,2529.7
+cyber fighter,252,0,2529.7
+cyber forensics expert,252,0,2529.2
+cyber incident handler,252,0,2529.7
+cyber incident responder,252,0,2529.7
+cyber risk manager,252,0,2529.8
+cyber security engineer,252,0,2529.3
+cybersecurity analyst,252,0,2529.2
+cybersecurity and forensic specialist,252,0,2529.2
+cybersecurity engineer,252,0,2529.3
+cybersecurity impact analyst,252,0,2529.8
+cybersecurity programme director,252,0,2529.1
+cybersecurity risk assessor,252,0,2529.8
+cybersecurity risk assurance consultant,252,0,2529.8
+cybersecurity risk manager,252,0,2529.8
+cybersecurity siem manager,252,0,2529.7
+cybersecurity specialist,252,0,2529.4|2529.8
+cybersecurity tester,252,0,2529.4
+data administrator,252,0,2521.1
+data analyst,251,0,2511.3
+data architect,252,0,2521.2
+data base administrator,252,0,2521.1
+data base administrators,252,0,2521.1
+data base designer,252,0,2521.2
+data base designers,252,0,2521.2
+data base developer,252,0,2521.3
+data base developers,252,0,2521.3
+data base integrator,252,0,2521.4
+data base integrators,252,0,2521.4
+data engineer,251,0,2511.20
+data engineer expert,251,0,2511.20
+data expert,251,0,2511.4
+data integrator,252,0,2521.4
+data integrity officer,251,0,2519.1
+data integrity specialist,251,0,2519.1
+data manager,252,0,2521.1
+data model designer,252,0,2521.2
+data quality expert,251,0,2519.1
+data quality officer,251,0,2519.1
+data quality specialist,251,0,2519.1
+data quality specialists,251,0,2519.1
+data research scientist,251,0,2511.4
+data scientist,251,0,2511.4
+data storage analyst,251,0,2511.3
+data warehouse analyst,251,0,2511.3
+data warehouse architect,252,0,2521.5
+data warehouse designer,252,0,2521.5
+data warehouse developer,252,0,2521.5
+data warehousing analyst,251,0,2511.3
+database administrator,252,0,2521.1
+database administrators,252,0,2521.1
+database architect,252,0,2521.2
+database coder,252,0,2521.3
+database configurator,252,0,2521.1
+database design engineer,252,0,2521.2
+database design specialist,252,0,2521.3
+database designer,252,0,2521.2
+database designers,252,0,2521.2
+database developer,252,0,2521.3
+database developers,252,0,2521.3
+database development engineer,252,0,2521.3
+database development specialist,252,0,2521.4
+database integrator,252,0,2521.4
+database integrators,252,0,2521.4
+database manager,252,0,2521.1
+database programmer,252,0,2521.3
+dba,252,0,2521.1
+decentralized ledger technology specialist,251,0,2511.14.1|2512.4.1
+designer of intelligent systems,251,0,2511.11
+developer of software,251,0,2512.4
+devops,251,0,2512.7
+devops administrator,251,0,2512.7
+devops analyst,251,0,2512.7
+devops architect,251,0,2512.7
+devops consultant,251,0,2512.7
+devops consultant engineer,251,0,2512.7
+devops engineer,251,0,2512.7
+devops specialist,251,0,2512.7
+digital content,251,0,2513.4
+digital forensic expert,252,0,2529.2
+digital forensics analyst,252,0,2529.2
+digital forensics expert,252,0,2529.2
+digital forensics experts,252,0,2529.2
+digital forensics specialist,252,0,2529.2
+digital game developer,251,0,2513.1
+digital game tester,251,0,2519.7.1
+digital games developer,251,0,2513.1
+digital games developers,251,0,2513.1
+digital games tester,251,0,2519.7.1
+digital games testers,251,0,2519.7.1
+disaster recovery manager,252,0,2529.5
+disaster recovery officer,251,0,2519.4
+dlt architect,251,0,2511.14.1
+dlt engineer,251,0,2512.4.1
+dlt specialist,251,0,2511.14.1|2512.4.1
+electric vehicle software development engineer,251,0,2512.4
+electromobility data scientist,251,0,2511.4
+embedded software developer,251,0,2511.5
+embedded software developerl embedded systems engineer,251,0,2514.2.1
+embedded software programmer,251,0,2514.2.1
+embedded system designer,251,0,2511.5
+embedded system developer,251,0,2511.5
+embedded system programmer,251,0,2511.5
+embedded system software developer,251,0,2514.2.1
+embedded system software programmer,251,0,2514.2.1
+embedded systems designer,251,0,2514.2.1
+embedded systems designers,251,0,2511.5
+embedded systems developer,251,0,2511.5
+embedded systems engineer,251,0,2511.5
+embedded systems programmer,251,0,2511.5
+embedded systems security engineer,252,0,2529.3
+embedded systems security expert,252,0,2529.3
+embedded systems software developer,251,0,2514.2.1
+embedded systems software developers,251,0,2514.2.1
+enterprise administrator,252,0,2522.1
+enterprise architect,251,0,2511.6
+enterprise architects,251,0,2511.6
+enterprise architecture manager,251,0,2511.6
+enterprise designer,251,0,2511.6
+enterprise developer,251,0,2511.6
+ethical hacker,252,0,2529.4
+front end developer,251,0,2512.5
+full stack cloud software engineer,251,0,2512.8
+games programmer,251,0,2513.1
+green ict consultant,251,0,2511.7
+green ict consultants,251,0,2511.7
+green it consultant,251,0,2511.7
+growth hacker,251,0,2513.2
+handheld programmer,251,0,2514.3
+handheld software developer,251,0,2514.3
+head it security officer,252,0,2529.1
+head of information security,252,0,2529.1
+head of it security,252,0,2529.1
+hybrid cloud engineer,251,0,2512.1
+ict accessibility tester,251,0,2519.7.2
+ict advisor,251,0,2511.10
+ict application configurator,251,0,2514.1
+ict application developer,251,0,2514.2
+ict audit manager,251,0,2519.2
+ict auditor,251,0,2511.18
+ict auditor manager,251,0,2519.2
+ict auditor managers,251,0,2519.2
+ict business analysis manager,251,0,2511.8
+ict business analysis managers,251,0,2511.8
+ict business analyst,251,0,2511.9
+ict business analysts,251,0,2511.9
+ict capability manager,252,0,2523.1
+ict capacity planner,252,0,2523.1
+ict capacity planners,252,0,2523.1
+ict change and configuration manager,251,0,2519.3
+ict commercial analysis manager,251,0,2511.8
+ict compatibility tester,251,0,2519.7.3
+ict consultant,251,0,2511.10
+ict disaster recovery analyst,251,0,2519.4
+ict environmental consultant,251,0,2511.7
+ict erp consultant,251,0,2511.10
+ict forensics expert,252,0,2529.2
+ict integration engineers,251,0,2511.17
+ict integration tester,251,0,2519.7.3
+ict intelligent systems designer,251,0,2511.11
+ict network administrator,252,0,2522.1.1
+ict network architect,252,0,2523.2
+ict network engineer,252,0,2523.3
+ict performance manager,252,0,2523.1
+ict principal testing manager,251,0,2519.5
+ict quality assurance manager,251,0,2519.5
+ict quality assurance managers,251,0,2519.5
+ict quality manager,251,0,2519.5
+ict research advisor,251,0,2511.12
+ict research consultant,251,0,2511.12
+ict research consultants,251,0,2511.12
+ict research scientist,251,0,2511.1
+ict research specialist,251,0,2511.12
+ict researcher,251,0,2511.1
+ict resilience analysts,251,0,2519.4
+ict resilience manager,252,0,2529.5
+ict science researcher,251,0,2511.1
+ict scientist,251,0,2511.1
+ict security administrator,252,0,2529.6
+ict security administrators,252,0,2529.6
+ict security advisor,252,0,2529.7
+ict security architect,252,0,2529.7
+ict security chief,252,0,2529.8
+ict security consultant,252,0,2529.7
+ict security engineer,252,0,2529.7
+ict security manager,252,0,2529.8
+ict security officer,252,0,2529.1
+ict security tester,252,0,2529.4
+ict sustainability systems consultant,251,0,2511.7
+ict sysadmin,252,0,2522.1
+ict sysadmins,252,0,2522.1
+ict system administrator,252,0,2522.1
+ict system analyst,251,0,2511.13
+ict system analysts,251,0,2511.13
+ict system architect,251,0,2511.14
+ict system architects,251,0,2511.14
+ict system configurator,252,0,2522.1.2
+ict system developer,251,0,2511.15
+ict system developers,251,0,2511.15
+ict system integration consultant,251,0,2511.16
+ict system tester,251,0,2519.7.4
+ict systems analyst,251,0,2511.13
+ict systems analysts,251,0,2511.13
+ict systems architect,251,0,2511.14
+ict systems architects,251,0,2511.14
+ict systems developer,251,0,2511.15
+ict systems developers,251,0,2511.15
+ict systems test engineer,251,0,2519.7.4
+ict systems tester,251,0,2519.7.4
+ict systems testers,251,0,2519.7.4
+ict technical security expert,252,0,2529.8
+ict test analyst,251,0,2519.6
+ict test manager,251,0,2519.5
+ict usability tester,251,0,2519.7.5
+inbound marketer,251,0,2513.2
+incident response engineer,252,0,2529.7
+industrial mobile devices software coder,251,0,2514.3
+industrial mobile devices software developer,251,0,2514.3
+industrial mobile devices software programmer,251,0,2514.3
+information communications technology security consultant,252,0,2529.7
+information engineer,252,0,2529.9
+information forensics expert,252,0,2529.2
+information security administrator,252,0,2529.1|2529.6
+information security manager,252,0,2529.1|2529.8
+information security officer,252,0,2529.1
+information security risk analyst,252,0,2529.8
+information systems architect,251,0,2511.14
+information technology audit manager,251,0,2519.2
+information technology auditor,251,0,2511.18
+information technology security consultant,252,0,2529.7
+integration engineer,251,0,2511.17
+integration testers,251,0,2519.7.3
+intelligent system designer,251,0,2511.11
+intelligent systems designers,251,0,2511.11
+intelligent systems developer,251,0,2511.11
+intelligent systems engineer,251,0,2511.11
+internet of thing security engineer,252,0,2529.3
+iot developer,251,0,2512.9
+iot security engineer,252,0,2529.3
+iot software developer,251,0,2512.9
+iso,252,0,2529.1
+it advisor,251,0,2511.10
+it audit manager,251,0,2519.2
+it auditor,251,0,2511.18
+it business analysis director,251,0,2511.8
+it business analysis manager,251,0,2511.8
+it business analyst,251,0,2511.9
+it capability planner,252,0,2523.1
+it capacity planner,252,0,2523.1
+it commercial analysis manager,251,0,2511.8
+it compatibility tester,251,0,2519.7.3
+it compliance consultant,251,0,2511.10
+it consultant,251,0,2511.10
+it disaster recovery analyst,251,0,2519.4
+it environmental consultant,251,0,2511.7
+it integration engineer,251,0,2511.17
+it quality appraiser,251,0,2511.18
+it quality assurance manager,251,0,2519.5
+it research advisor,251,0,2511.12
+it research consultant,251,0,2511.12
+it research scientist,251,0,2511.1
+it research specialist,251,0,2511.12
+it researcher,251,0,2511.1
+it resilience analyst,251,0,2519.4
+it resilience manager,252,0,2529.5
+it science researcher,251,0,2511.1
+it scientist,251,0,2511.1
+it security administrator,252,0,2529.6
+it security advisor,252,0,2529.7
+it security chief,252,0,2529.8
+it security consultant,252,0,2529.7
+it security expert,252,0,2529.7
+it security manager,252,0,2529.8
+it security officer,252,0,2529.1
+it system administrator,252,0,2522.1
+it system analyst,251,0,2511.13
+it system architect,251,0,2511.14
+it system configurator,252,0,2522.1.2
+it system developer,251,0,2511.15
+it system tester,251,0,2519.7.4
+it systems administrator,252,0,2522.1
+it systems analyst,251,0,2511.13
+it systems architect,251,0,2511.14
+it test analyst,251,0,2519.6
+knowledge engineer,252,0,2529.9
+knowledge engineers,252,0,2529.9
+knowledge officer,252,0,2529.9
+lead it business analyst,251,0,2511.8
+linked data engineer,251|252,1,2511.11|2529.9
+machine learning engineer,251,0,2511.11
+machine learning systems designer,251,0,2511.11
+manager for disaster recovery,252,0,2529.5
+manager for it resilience,252,0,2529.5
+manager for vulnerability,252,0,2529.5
+mine electrification data analyst,251,0,2511.3
+mobile app developer,251,0,2514.2.2
+mobile app specialist,251,0,2514.2.2
+mobile application developer,251,0,2514.2.2
+module compatibility tester,251,0,2519.7.3
+module integration tester,251,0,2519.7.3
+module tester,251,0,2519.7
+network administrator,252,0,2522.1
+network administrators,252,0,2522.1.1
+network analyst,251,0,2511.13
+network architects,252,0,2523.2
+network configurator,252,0,2523.3
+network designer,252,0,2523.2
+network developer,252,0,2523.3
+network engineers,252,0,2523.3
+network integration consultant,251,0,2511.16
+network manager,252,0,2522.1.1
+network security administrator,252,0,2529.6
+network security tester,252,0,2529.4
+network specialist,252,0,2522.1.1
+network support,252,0,2522.1.1
+networks administrator,252,0,2522.1.1
+networks designer,252,0,2523.3
+networks developer,252,0,2523.3
+networks engineer,252,0,2523.3
+numerical process control operator,251,0,2514.4
+numerical process control programmer,251,0,2514.4
+numerical process control set up operator,251,0,2514.4
+numerical process control supervisor,251,0,2514.4
+numerical process control tool setting operator,251,0,2514.4
+numerical tool and process control programer,251,0,2514.4
+numerical tool and process control programmer,251,0,2514.4
+numerical tool l programme setter,251,0,2514.4
+numerical tool machine operator,251,0,2514.4
+numerical tool machine set up operator,251,0,2514.4
+numerical tool maker,251,0,2514.4
+numerical tool programmer,251,0,2514.4
+numerical tool setter,251,0,2514.4
+numerical tool setting operator,251,0,2514.4
+offensive cybersecurity expert,252,0,2529.4
+penetration tester,252,0,2529.4
+pentester,252,0,2529.4
+principal test manager,251,0,2519.5
+programmer,251,0,2512.4
+programmer analyst,251,0,2512.2
+programming analyst,251,0,2512.2
+red team expert,252,0,2529.4
+requirement engineer,251,0,2511.9
+research data engineer,251,0,2511.20
+research data scientist,251,0,2511.4
+search engine marketing specialist,251,0,2513.2
+search engine optimisation consultant,251,0,2513.2
+search engine optimisation expert,251,0,2513.2
+search engine optimisation experts,251,0,2513.2
+search engine optimisation specialist,251,0,2513.2
+search engine optimiser,251,0,2513.2
+search engine optimization expert,251,0,2513.2
+secure could-edge computing system architect,252,0,2521.2
+security architect,252,0,2529.7
+security coordinator,252,0,2529.8
+security operation analyst,252,0,2529.7
+security operations center analyst,252,0,2529.7
+semantic technologies engineer,251,0,2511.11
+seo expert,251,0,2513.2
+seo experts,251,0,2513.2
+seo specialist,251,0,2513.2
+server administrator,252,0,2522.1
+site reliability devops engineer,251,0,2512.7
+smart technics computer vision engineer,251,0,2511.2
+soc analyst,252,0,2529.7
+soft developer,251,0,2512.4
+soft tester,251,0,2519.7
+software analyst,251,0,2512.2
+software analysts,251,0,2512.2
+software application configurator,251,0,2514.1
+software application tester,251,0,2519.7
+software architect,251,0,2512.3
+software architects,251,0,2512.3
+software change and configuration manager,251,0,2519.3
+software designer,251,0,2512.3
+software developer,251,0,2512.4
+software developers,251,0,2512.4
+software engineer,251,0,2512.4
+software integration engineer,251,0,2511.17
+software programmer,251,0,2514.2
+software requirement analyst,251,0,2512.2
+software requirements analyst,251,0,2512.2
+software specialist,251,0,2512.4
+software tester,251,0,2519.7
+software testers,251,0,2519.7
+software testing specialist,251,0,2519.7
+solution architect,251,0,2511.14
+solutions developer,251,0,2512.4
+sysadmin,252,0,2522.1
+system analyst,251,0,2511.13
+system and network administrator,252,0,2522.1
+system and networks administrator,252,0,2522.1
+system configuration professional,252,0,2522.1.2
+system configurator,252,0,2522.1.2
+system configurators,252,0,2522.1.2
+system developer,251,0,2511.15
+system integration consultants,251,0,2511.16
+system integration engineer,251,0,2511.17
+system security administrator,252,0,2529.6
+system security tester,252,0,2529.4
+system setup professional,252,0,2522.1.2
+system software developer,251,0,2511.15
+systems analyst,251,0,2511.13
+systems architect,251,0,2511.14
+systems configurator,252,0,2522.1.2
+systems developer,251,0,2511.15
+systems integration consultant,251,0,2511.16
+systems integration consultants,251,0,2511.16
+systems programmer,251,0,2511.15
+systems tester,251,0,2519.7.4
+taxonomist,252,0,2529.9
+test designer,251,0,2519.6
+tester,251,0,2519.7
+ui designer,251,0,2513.3
+ui developer,251,0,2512.5
+ui developers,251,0,2512.5
+ui programmer,251,0,2512.5
+unit tester,251,0,2519.7
+usability analyst,251,0,2511.19
+usability developer,251,0,2519.7.5
+usability specialist,251,0,2519.7.5
+usability tester,251,0,2519.7.2
+usability testers,251,0,2519.7.5
+user experience analyst,251,0,2511.19
+user experience analysts,251,0,2511.19
+user experience officer,251,0,2511.19
+user interface designer,251,0,2513.3
+user interface designers,251,0,2513.3
+user interface developer,251,0,2512.5
+user interface developers,251,0,2512.5
+user interface engineer,251,0,2512.5
+user-friendliness tester,251,0,2519.7.5
+video games developer,251,0,2513.1
+video games tester,251,0,2519.7.1
+virtual games developer,251,0,2513.1
+virtual games tester,251,0,2519.7.1
+vulnerability analyst,252,0,2529.4
+vulnerability manager,252,0,2529.5
+web application developer,251,0,2513.5
+web content administrators,251,0,2513.4
+web content curatorspecialist,251,0,2513.4
+web content manager,251,0,2513.4
+web content specialist,251,0,2513.4
+web developer,251,0,2513.5
+web developers,251,0,2513.5
+web engineer,251,0,2513.5
+web programmer,251,0,2513.5
+web specialist,251,0,2513.5

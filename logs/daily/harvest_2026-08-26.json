@@ -1,0 +1,82 @@
+{
+  "day": "2026-08-26",
+  "started_utc": "2026-08-26T07:11:49+00:00",
+  "cleared_ats": [
+    "ashby",
+    "greenhouse"
+  ],
+  "consent_gate_output": "Evaluating ALLOWLIST candidates\n======================================================================\n[PASS] Greenhouse Job Board API                   robots=True  probe=200       tos=no\n[BLOCK] Lever Postings API                         robots=True  probe=200       tos=no\n        -> Content-Signal declines model training: https://jobs.lever.co/robots.txt: search=yes,ai-train=no,use=reference\n[PASS] Ashby Job Posting API                      robots=True  probe=200       tos=no\n[BLOCK] SmartRecruiters Posting API                robots=False probe=200       tos=no\n        -> robots.txt disallows target path\n[BLOCK] Workable Job Board API (accounts widget)   robots=True  probe=HTTP 404  tos=unknown\n        -> Content-Signal declines model training: search=yes, ai-input=yes, ai-train=no\n[BLOCK] Recruitee Careers API                      robots=True  probe=HTTP 404  tos=unknown\n        -> ToS position = unknown\n[BLOCK] PhilJobNet (DOLE / Bureau of Local Employment) robots=False probe=error: URLError tos=unknown\n        -> host identity/reachability not established (unreachable: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED])\n[BLOCK] Breezy HR public board JSON                robots=True  probe=200       tos=unknown\n        -> no documented public API — retrieval would require scraping\n\nCandidates considered and REJECTED (no request issued)\n======================================================================\n[EXCL] JobStreet Philippines (SEEK)               Terms of Use prohibit automated extraction / use of robots o\n[EXCL] Indeed Philippines                         Terms of Service prohibit scraping and automated data collec\n[EXCL] LinkedIn Jobs                              User Agreement expressly forbids scraping, crawling, and aut\n[EXCL] Kalibrr                                    Terms of Use restrict automated access and bulk copying of l\n[EXCL] Bossjob / Foundit (Monster) PH             Terms restrict automated retrieval; portions of listings are\n[EXCL] Glassdoor                                  Terms of Use prohibit scrapers/crawlers; listings partly gat\n\n2 source(s) cleared for collection -> K:\\Users\\User\\Downloads\\CSRP Proj\\docs\\source_compliance_log.csv\n",
+  "stats": {
+    "boards_ok": 35,
+    "boards_failed": 1,
+    "postings_seen": 175,
+    "new": 175,
+    "reseen": 0,
+    "revised": 0,
+    "dropped_non_ph": 4687,
+    "closed": 0,
+    "ledger_before": 0,
+    "ledger_after": 175,
+    "redactions": {
+      "named_contact": 120,
+      "phone": 18,
+      "personal_url": 4
+    },
+    "failures": [
+      {
+        "ats": "ashby",
+        "token": "sophos",
+        "error": "HTTPError: HTTP Error 404: Not Found"
+      }
+    ]
+  },
+  "result": "ok",
+  "retention_removed": [],
+  "finished_utc": "2026-08-26T07:12:15+00:00",
+  "log": [
+    "07:11:49 === daily harvest 2026-08-26 ===",
+    "07:11:49 Re-verifying consent for every source before contacting any host",
+    "07:11:55   consent OK      Greenhouse Job Board API",
+    "07:11:55   consent OK      Ashby Job Posting API",
+    "07:11:55   contacting 36 board(s) on ['ashby', 'greenhouse']",
+    "07:11:56   [ 1/36] greenhouse  nice                        16 new    0 re-seen",
+    "07:11:57   [ 2/36] greenhouse  solarwinds                  16 new    0 re-seen",
+    "07:11:57   [ 3/36] greenhouse  cteph                       15 new    0 re-seen",
+    "07:11:57   [ 4/36] greenhouse  bitwarden                    0 new    0 re-seen",
+    "07:11:58   [ 5/36] ashby       thumbtack                    9 new    0 re-seen",
+    "07:11:58   [ 6/36] greenhouse  evismart                    10 new    0 re-seen",
+    "07:11:59   [ 7/36] greenhouse  five9                        9 new    0 re-seen",
+    "07:11:59   [ 8/36] greenhouse  netskope                     9 new    0 re-seen",
+    "07:12:01   [ 9/36] greenhouse  speechify                    9 new    0 re-seen",
+    "07:12:02   [10/36] greenhouse  dialpad                      7 new    0 re-seen",
+    "07:12:02   [11/36] ashby       payscale                     7 new    0 re-seen",
+    "07:12:03   [12/36] greenhouse  anaplan                      7 new    0 re-seen",
+    "07:12:04   [13/36] ashby       delinea                      6 new    0 re-seen",
+    "07:12:04   [14/36] greenhouse  neweratech                   5 new    0 re-seen",
+    "07:12:05   [15/36] greenhouse  workato                      6 new    0 re-seen",
+    "07:12:05   [16/36] greenhouse  payoneer                     5 new    0 re-seen",
+    "07:12:06   [17/36] ashby       clickup                      4 new    0 re-seen",
+    "07:12:06   [18/36] ashby/sophos: FAILED HTTPError",
+    "07:12:06   [19/36] greenhouse  thunes                       4 new    0 re-seen",
+    "07:12:07   [20/36] ashby       creatoriq                    3 new    0 re-seen",
+    "07:12:07   [21/36] ashby       instructure                  4 new    0 re-seen",
+    "07:12:08   [22/36] ashby       uipath                       3 new    0 re-seen",
+    "07:12:08   [23/36] greenhouse  xendit                       3 new    0 re-seen",
+    "07:12:08   [24/36] greenhouse  flexport                     2 new    0 re-seen",
+    "07:12:09   [25/36] greenhouse  gitlab                       2 new    0 re-seen",
+    "07:12:10   [26/36] greenhouse  okta                         2 new    0 re-seen",
+    "07:12:10   [27/36] greenhouse  opentable                    2 new    0 re-seen",
+    "07:12:11   [28/36] greenhouse  remotecom                    2 new    0 re-seen",
+    "07:12:12   [29/36] greenhouse  zscaler                      2 new    0 re-seen",
+    "07:12:12   [30/36] ashby       talentpop                    1 new    0 re-seen",
+    "07:12:13   [31/36] greenhouse  connectwise                  1 new    0 re-seen",
+    "07:12:13   [32/36] greenhouse  gusto                        0 new    0 re-seen",
+    "07:12:13   [33/36] greenhouse  kasa                         1 new    0 re-seen",
+    "07:12:14   [34/36] greenhouse  riotgames                    1 new    0 re-seen",
+    "07:12:14   [35/36] greenhouse  thoropass                    1 new    0 re-seen",
+    "07:12:15   [36/36] greenhouse  ubiquiti                     1 new    0 re-seen",
+    "07:12:15   ledger 0 -> 175 (+175 new, 0 re-seen, 0 revised, 0 closed)",
+    "07:12:15   personal data removed at ingestion: {'named_contact': 120, 'phone': 18, 'personal_url': 4}",
+    "07:12:15   1 board(s) failed; they are simply re-tried tomorrow"
+  ]
+}

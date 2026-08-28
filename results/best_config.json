@@ -1,0 +1,257 @@
+{
+  "headline_view": "body+esco",
+  "headline_rationale": "body text with the job title masked, plus ESCO skill features; chosen because the labels are title-derived, so any view containing the title is contaminated",
+  "model": "xgboost",
+  "seed": 20260517,
+  "n_repeats": 5,
+  "n_splits": 5,
+  "n_labelled": 47,
+  "n_employers": 22,
+  "class_balance": {
+    "252": 24,
+    "251": 23
+  },
+  "majority_class_rate": 0.5106382978723404,
+  "headline_metrics": {
+    "accuracy": 0.6170212765957447,
+    "balanced_accuracy": 0.6172101449275362,
+    "macro_f1": 0.6170143415906129,
+    "mcc": 0.2343863232838799,
+    "precision_251": 0.6050420168067226,
+    "recall_251": 0.6260869565217392,
+    "f1_251": 0.6153846153846154,
+    "precision_252": 0.6293103448275862,
+    "recall_252": 0.6083333333333333,
+    "f1_252": 0.6186440677966102,
+    "pr_auc_252": 0.6346512057963062,
+    "accuracy_ci_lo": 0.5191489361702127,
+    "accuracy_ci_hi": 0.7149999999999994,
+    "accuracy_ci_lo_naive": 0.5574468085106383,
+    "accuracy_ci_hi_naive": 0.676595744680851,
+    "balanced_accuracy_ci_lo": 0.5161681818181818,
+    "balanced_accuracy_ci_hi": 0.7179558823529412,
+    "balanced_accuracy_ci_lo_naive": 0.5570482854853152,
+    "balanced_accuracy_ci_hi_naive": 0.6792406314706619,
+    "macro_f1_ci_lo": 0.5141656877505202,
+    "macro_f1_ci_hi": 0.7108153446720237,
+    "macro_f1_ci_lo_naive": 0.5567967503264181,
+    "macro_f1_ci_hi_naive": 0.6765898884542952,
+    "mcc_ci_lo": 0.03229371918210531,
+    "mcc_ci_hi": 0.43085180121976435,
+    "mcc_ci_lo_naive": 0.11431107954379575,
+    "mcc_ci_hi_naive": 0.3580184760742569,
+    "view": "body+esco",
+    "model": "xgboost",
+    "n_oof": 235.0
+  },
+  "confusion_matrix_labels": [
+    "251",
+    "252"
+  ],
+  "confusion_matrix": [
+    [
+      72,
+      43
+    ],
+    [
+      47,
+      73
+    ]
+  ],
+  "gazetteer_rule_baseline": {
+    "accuracy": 1.0,
+    "balanced_accuracy": 1.0,
+    "macro_f1": 1.0,
+    "mcc": 1.0,
+    "precision_251": 1.0,
+    "recall_251": 1.0,
+    "f1_251": 1.0,
+    "precision_252": 1.0,
+    "recall_252": 1.0,
+    "f1_252": 1.0,
+    "model": "esco_gazetteer_rule",
+    "view": "title(rule)"
+  },
+  "exploratory_best_leakage_free": {
+    "note": "Exploratory grid over leakage-free views. Does NOT set the headline, which stays pre-registered as body+esco/xgboost. Selecting a headline post hoc would reintroduce the optimistic bias this design exists to avoid.",
+    "best_view": "body",
+    "best_model": "logreg",
+    "best_mcc": 0.4049522390579555,
+    "best_mcc_ci": [
+      0.1743697152638594,
+      0.6063737116231667
+    ],
+    "best_accuracy": 0.6978723404255319,
+    "mcc_interval_excludes_zero": true,
+    "all": [
+      {
+        "view": "body",
+        "model": "logreg",
+        "accuracy": 0.6978723404255319,
+        "mcc": 0.4049522390579555,
+        "mcc_ci_lo": 0.1743697152638594,
+        "mcc_ci_hi": 0.6063737116231667
+      },
+      {
+        "view": "body_svd",
+        "model": "logreg",
+        "accuracy": 0.6851063829787234,
+        "mcc": 0.3777195361442356,
+        "mcc_ci_lo": 0.14283757404478717,
+        "mcc_ci_hi": 0.5874096633973104
+      },
+      {
+        "view": "body",
+        "model": "linsvm",
+        "accuracy": 0.6595744680851063,
+        "mcc": 0.3204226484896312,
+        "mcc_ci_lo": 0.081015957776063,
+        "mcc_ci_hi": 0.541654959589507
+      },
+      {
+        "view": "body_svd",
+        "model": "linsvm",
+        "accuracy": 0.6595744680851063,
+        "mcc": 0.3204226484896312,
+        "mcc_ci_lo": 0.081015957776063,
+        "mcc_ci_hi": 0.541654959589507
+      },
+      {
+        "view": "body",
+        "model": "xgboost",
+        "accuracy": 0.625531914893617,
+        "mcc": 0.2514128413585976,
+        "mcc_ci_lo": 0.0478723353683916,
+        "mcc_ci_hi": 0.4527340508204416
+      },
+      {
+        "view": "body+esco",
+        "model": "xgboost",
+        "accuracy": 0.6170212765957447,
+        "mcc": 0.2343863232838799,
+        "mcc_ci_lo": 0.03229371918210531,
+        "mcc_ci_hi": 0.43085180121976435
+      },
+      {
+        "view": "svd+esco",
+        "model": "xgboost",
+        "accuracy": 0.6042553191489362,
+        "mcc": 0.21005677471379341,
+        "mcc_ci_lo": -0.0011629088268177749,
+        "mcc_ci_hi": 0.4042599530388501
+      },
+      {
+        "view": "body_svd",
+        "model": "xgboost",
+        "accuracy": 0.5957446808510638,
+        "mcc": 0.19300553393391726,
+        "mcc_ci_lo": -0.019587062603888025,
+        "mcc_ci_hi": 0.3853020781865119
+      },
+      {
+        "view": "spans+esco",
+        "model": "linsvm",
+        "accuracy": 0.5531914893617021,
+        "mcc": 0.10440190828766628,
+        "mcc_ci_lo": -0.15607200765875526,
+        "mcc_ci_hi": 0.37100636832751677
+      },
+      {
+        "view": "esco",
+        "model": "xgboost",
+        "accuracy": 0.5361702127659574,
+        "mcc": 0.07037776207008539,
+        "mcc_ci_lo": -0.18596032751091657,
+        "mcc_ci_hi": 0.32383724329137553
+      },
+      {
+        "view": "svd+esco",
+        "model": "linsvm",
+        "accuracy": 0.5361702127659574,
+        "mcc": 0.0699675946769974,
+        "mcc_ci_lo": -0.18370823952263016,
+        "mcc_ci_hi": 0.3288355866302914
+      },
+      {
+        "view": "body+esco",
+        "model": "linsvm",
+        "accuracy": 0.5361702127659574,
+        "mcc": 0.0699675946769974,
+        "mcc_ci_lo": -0.18370823952263016,
+        "mcc_ci_hi": 0.3288355866302914
+      },
+      {
+        "view": "spans",
+        "model": "logreg",
+        "accuracy": 0.5319148936170213,
+        "mcc": 0.06025134487764977,
+        "mcc_ci_lo": -0.19006247525146502,
+        "mcc_ci_hi": 0.31076114494848334
+      },
+      {
+        "view": "spans",
+        "model": "linsvm",
+        "accuracy": 0.5319148936170213,
+        "mcc": 0.06019787397449144,
+        "mcc_ci_lo": -0.19026119130432537,
+        "mcc_ci_hi": 0.31028959847887805
+      },
+      {
+        "view": "body+esco",
+        "model": "logreg",
+        "accuracy": 0.5276595744680851,
+        "mcc": 0.05350569481543822,
+        "mcc_ci_lo": -0.20340123078326175,
+        "mcc_ci_hi": 0.3140608581808545
+      },
+      {
+        "view": "spans+esco",
+        "model": "logreg",
+        "accuracy": 0.5276595744680851,
+        "mcc": 0.05350569481543822,
+        "mcc_ci_lo": -0.20673154560393087,
+        "mcc_ci_hi": 0.3194255885617698
+      },
+      {
+        "view": "svd+esco",
+        "model": "logreg",
+        "accuracy": 0.5276595744680851,
+        "mcc": 0.05350569481543822,
+        "mcc_ci_lo": -0.20340123078326175,
+        "mcc_ci_hi": 0.3140608581808545
+      },
+      {
+        "view": "esco",
+        "model": "logreg",
+        "accuracy": 0.5234042553191489,
+        "mcc": 0.04509779131537514,
+        "mcc_ci_lo": -0.21604761117812193,
+        "mcc_ci_hi": 0.31434188862458917
+      },
+      {
+        "view": "esco",
+        "model": "linsvm",
+        "accuracy": 0.5148936170212766,
+        "mcc": 0.02866059620447268,
+        "mcc_ci_lo": -0.22135740167486545,
+        "mcc_ci_hi": 0.2871522487494056
+      },
+      {
+        "view": "spans+esco",
+        "model": "xgboost",
+        "accuracy": 0.46808510638297873,
+        "mcc": -0.06723917524991924,
+        "mcc_ci_lo": -0.29049768298366146,
+        "mcc_ci_hi": 0.16231202953587195
+      },
+      {
+        "view": "spans",
+        "model": "xgboost",
+        "accuracy": 0.46808510638297873,
+        "mcc": -0.06890155938857997,
+        "mcc_ci_lo": -0.2844645281607454,
+        "mcc_ci_hi": 0.14093407343636832
+      }
+    ]
+  }
+}

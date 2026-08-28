@@ -1,0 +1,21 @@
+# Verbatim third-party API snapshots (204 MB, 180-day retention).
+# Regenerate with: python src/daily_harvest.py --reprocess YYYY-MM-DD
+data/raw/snapshots/
+
+# Backups and supersedable copies
+*.bak-*
+*.bak
+esco_ref.bak-v1.2.0/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / editor
+Thumbs.db
+.DS_Store
+*.tmp
+~$*.docx

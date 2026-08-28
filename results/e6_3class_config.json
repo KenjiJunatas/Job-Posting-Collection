@@ -1,0 +1,90 @@
+{
+  "task": "three-class 251/252/out-of-scope",
+  "rationale": "binary 251-vs-252 needs n=276 for 0.65 accuracy and is reported at 44-61% with 8,511 labels in comparable work; the three-class task needs n=98 for 0.80 and the rows already exist",
+  "n": 124,
+  "employers": 30,
+  "class_balance": {
+    "OOS": 77,
+    "252": 24,
+    "251": 23
+  },
+  "majority_class_rate": 0.6209677419354839,
+  "seed": 20260517,
+  "n_repeats": 5,
+  "n_splits": 5,
+  "best": {
+    "view": "esco",
+    "model": "xgboost",
+    "n_oof": 620.0,
+    "accuracy": 0.5693548387096774,
+    "balanced_accuracy": 0.3882254219210741,
+    "macro_f1": 0.39029770556769355,
+    "mcc": 0.09814429186076103,
+    "accuracy_ci_lo": 0.49032258064516127,
+    "accuracy_ci_hi": 0.6516129032258065,
+    "accuracy_ci_lo_naive": 0.5306451612903226,
+    "accuracy_ci_hi_naive": 0.6096774193548387,
+    "macro_f1_ci_lo": 0.3063603717084448,
+    "macro_f1_ci_hi": 0.47393834108066435,
+    "macro_f1_ci_lo_naive": 0.3488545517763607,
+    "macro_f1_ci_hi_naive": 0.4319636784729628,
+    "mcc_ci_lo": -0.025898373682808912,
+    "mcc_ci_hi": 0.2263435491806097,
+    "mcc_ci_lo_naive": 0.03476121932548882,
+    "mcc_ci_hi_naive": 0.162747923311811
+  },
+  "confusion_matrix_labels": [
+    "251",
+    "252",
+    "OOS"
+  ],
+  "confusion_matrix": [
+    [
+      19,
+      14,
+      82
+    ],
+    [
+      7,
+      23,
+      90
+    ],
+    [
+      53,
+      21,
+      311
+    ]
+  ],
+  "error_decomposition": {
+    "ict_as_out_of_scope": 172,
+    "out_of_scope_as_ict": 74,
+    "confusion_251_252": 21
+  },
+  "power": [
+    {
+      "target_accuracy": 0.7,
+      "n_required": 563,
+      "achievable_now": false
+    },
+    {
+      "target_accuracy": 0.75,
+      "n_required": 203,
+      "achievable_now": false
+    },
+    {
+      "target_accuracy": 0.8,
+      "n_required": 100,
+      "achievable_now": true
+    },
+    {
+      "target_accuracy": 0.85,
+      "n_required": 58,
+      "achievable_now": true
+    },
+    {
+      "target_accuracy": 0.9,
+      "n_required": 36,
+      "achievable_now": true
+    }
+  ]
+}

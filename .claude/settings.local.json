@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -)",
+      "WebSearch",
+      "WebFetch(domain:esco.ec.europa.eu)",
+      "Bash(python esco_build.py --version v1.2.0 --out ./esco_ref)",
+      "PowerShell($userPath = [Environment]::GetEnvironmentVariable\\('Path','User'\\); \"BEFORE \\(User scope\\): $userPath\"; $target = \"$env:USERPROFILE\\\\.local\\\\bin\"; if \\($userPath -split ';' -contains $target\\) { \"already present - nothing to do\" } else { $new = if \\([string]::IsNullOrWhiteSpace\\($userPath\\)\\) { $target } else { $userPath.TrimEnd\\(';'\\) + ';' + $target }; [Environment]::SetEnvironmentVariable\\('Path', $new, 'User'\\); \"AFTER  \\(User scope\\): $new\" })",
+      "PowerShell($env:PATH = \"$env:PATH;$env:USERPROFILE\\\\.local\\\\bin\"; & \"$env:USERPROFILE\\\\.local\\\\bin\\\\claude.exe\" --version)",
+      "PowerShell(Start-Process powershell -ArgumentList '-NoExit','-NoProfile','-Command','Write-Host \"Fresh terminal - claude is now on PATH\" -ForegroundColor Green; claude --version; Set-Location \"K:\\\\Users\\\\User\\\\Downloads\\\\CSRP Proj\"' -WorkingDirectory \"K:\\\\Users\\\\User\\\\Downloads\\\\CSRP Proj\"; Start-Sleep -Milliseconds 1500; \"launched: $\\(\\(Get-Process powershell -ErrorAction SilentlyContinue | Measure-Object\\).Count\\) powershell process\\(es\\) running\")",
+      "PowerShell($persisted = \\(Get-ItemProperty -Path 'HKCU:\\\\Environment' -Name Path\\).Path; \"Persisted in registry: $\\($persisted -split ';' -contains \"$env:USERPROFILE\\\\.local\\\\bin\"\\)\"; \"claude.exe present: $\\(Test-Path \"$env:USERPROFILE\\\\.local\\\\bin\\\\claude.exe\"\\)\")"
+    ]
+  }
+}

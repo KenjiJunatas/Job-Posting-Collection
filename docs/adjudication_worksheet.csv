@@ -1,0 +1,2 @@
+board_token,job_title,job_location,source_url,labelA_title,labelA_score,labelA_evidence,labelB_body,labelB_score,labelB_evidence,human_label_251_or_252_or_out,coder_initials,note
+delinea,Site Reliability Engineer,Home Office (Philippines),https://jobs.ashbyhq.com/delinea/3e728e5b-4600-40e3-9dda-fe6eba7a44e9,251,1.541,engineer(+0.43); reliability(+0.31); site(+0.31); site reliability(+0.31),252,-1.158,sql(-1.94); dns(-1.53); devops(+1.36); disaster recovery(-0.71); cloud security(-0.49); python(+0.15); troubleshooting(-0.15); powershell(+0.04),,,

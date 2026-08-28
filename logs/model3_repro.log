@@ -1,0 +1,44 @@
+==============================================================================
+E6  Three-class task: 251 / 252 / out-of-scope
+==============================================================================
+  n = 119   employers = 30
+  balance: {'OOS': 75, '251': 24, '252': 20}
+  majority-class rate = 0.630
+  labels are title-derived; the model reads the body with the title masked out
+  repeat 1/5 done
+  repeat 2/5 done
+  repeat 3/5 done
+  repeat 4/5 done
+  repeat 5/5 done
+
+  pooled out-of-fold (majority baseline = 0.630)
+  view        model         acc  bal.acc  macroF1    MCC        acc 95% CI
+  esco        xgboost     0.593    0.435    0.438  0.188  [0.553, 0.632]
+  body+esco   logreg      0.570    0.404    0.405  0.145  [0.529, 0.610]
+  body+esco   linsvm      0.568    0.383    0.381  0.111  [0.528, 0.607]
+  body        linsvm      0.635    0.355    0.306  0.102  [0.595, 0.672]
+  esco        logreg      0.503    0.401    0.397  0.100  [0.462, 0.541]
+  body        logreg      0.625    0.361    0.323  0.087  [0.585, 0.662]
+  body+esco   xgboost     0.618    0.350    0.312  0.077  [0.582, 0.657]
+  body        xgboost     0.618    0.350    0.311  0.072  [0.580, 0.657]
+  esco        linsvm      0.506    0.358    0.357  0.046  [0.467, 0.546]
+  * = accuracy confidence interval lies entirely above the majority rate
+
+  confusion matrix — esco/xgboost (rows=true, cols=pred; order ['251', '252', 'OOS']):
+   [[ 41  15  64]
+    [ 20  18  62]
+    [ 55  26 294]]
+
+  error decomposition:
+    ICT posting misread as out-of-scope : 126
+    out-of-scope misread as ICT         : 81
+    251<->252 confusion (the hard part) : 35  (15.9% of ICT postings)
+
+  power (n available = 119):
+    accuracy 0.70 -> n = 718
+    accuracy 0.75 -> n = 233
+    accuracy 0.80 -> n = 110   ACHIEVABLE NOW
+    accuracy 0.85 -> n = 62   ACHIEVABLE NOW
+    accuracy 0.90 -> n = 38   ACHIEVABLE NOW
+
+results -> K:\Users\User\Downloads\CSRP Proj\results

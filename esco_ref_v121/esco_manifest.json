@@ -1,0 +1,22 @@
+{
+  "esco_api": "https://ec.europa.eu/esco/api",
+  "esco_version_requested": "v1.2.1",
+  "retrieved": "2026-08-26",
+  "isco_groups": [
+    "251",
+    "252"
+  ],
+  "n_occupations": {
+    "251": 55,
+    "252": 20
+  },
+  "n_gazetteer_labels": 542,
+  "n_ambiguous_labels": 1,
+  "n_skills": {
+    "251": 734,
+    "252": 481,
+    "shared": 334
+  },
+  "skill_jaccard": 0.3791,
+  "licence": "Commission Decision 2011/833/EU (CC BY 4.0)"
+}

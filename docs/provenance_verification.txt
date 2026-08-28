@@ -1,0 +1,37 @@
+==========================================================================
+PROVENANCE VERIFICATION
+run 2026-08-26T09:37:22+00:00
+==========================================================================
+
+Archive: 71 verbatim API responses over 2 day(s) (109 MB)
+         days: 2026-08-25, 2026-08-26
+         distinct postings captured: 5024
+
+[1] Traceability: every row has a stored raw capture behind it
+    ledger  : 189/189 traceable
+    dataset : 50/50 traceable
+
+[3] Containment: no analysed word is absent from the raw capture
+    rows at 100% containment : 50/50
+    lowest containment       : 100.0%  (clickup/c54c451f-a46d-)
+
+[4] Title drift is explained by a recorded revision
+    EXPLAINED neweratech/8741974002: 'Senior Network Engineer' -> 'Lead Network Engineer' (content_revisions=1, later snapshot confirms)
+    explained: 1   unexplained: 0
+
+[2] Archive vs live host: re-fetching cleared API endpoints
+    greenhouse/nice: stored 225, live 222, common 222, byte-identical text 222/222
+        3 stored posting(s) no longer live — expected: vacancies close
+    greenhouse/solarwinds: stored 69, live 69, common 69, byte-identical text 69/69
+    greenhouse/cteph: stored 15, live 15, common 15, byte-identical text 15/15
+
+==========================================================================
+RESULT: PASS — no unexplained discrepancies
+==========================================================================
+
+What this does and does not show.
+  Shows : every analysed posting has verbatim raw bytes behind it, the
+          archive matches the origin server, and no text in the corpus
+          lacks an origin.
+  Not   : that the sampling frame is representative. It is a convenience
+          frame of ATS-published boards and the thesis says so.

@@ -1,0 +1,6 @@
+ISCO 251: 55 ESCO occupations
+ISCO 252: 20 ESCO occupations
+gazetteer: 542 labels (1 ambiguous across groups)
+skills: |251|=734 |252|=481 shared=334 Jaccard=0.379
+
+wrote 4 artifacts to K:\Users\User\Downloads\CSRP Proj\esco_ref_v121

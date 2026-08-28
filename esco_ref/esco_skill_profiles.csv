@@ -1,0 +1,882 @@
+skill,skill_type,prevalence_251,prevalence_252,log_odds_251_over_252
+ethical hacking principles,knowledge,0.0,0.6,-2.565
+ICT safety,,0.0,0.55,-2.485
+ICT network security risks,knowledge,0.0364,0.95,-2.449
+internet governance,knowledge,0.0,0.5,-2.398
+network standards,knowledge,0.0,0.5,-2.398
+cyber attack counter-measures,knowledge,0.0364,0.8,-2.287
+communicate with stakeholders,skill,0.0,0.4,-2.197
+implement ICT network diagnostic tools,skill,0.0,0.4,-2.197
+engage with stakeholders,skill,0.0,0.4,-2.197
+remove computer virus or malware from a computer,skill,0.0,0.4,-2.197
+create database diagrams,skill,0.0,0.4,-2.197
+security engineering,knowledge,0.0727,0.95,-2.098
+lead disaster recovery exercises,skill,0.0,0.35,-2.079
+computer forensics,knowledge,0.0,0.35,-2.079
+write database documentation,skill,0.0,0.35,-2.079
+implement a virtual private network,skill,0.0545,0.75,-2.035
+Oracle Relational Database,knowledge,0.0,0.3,-1.946
+SQL Server,knowledge,0.0,0.3,-1.946
+operate relational database management system,skill,0.0,0.3,-1.946
+ObjectStore,knowledge,0.0,0.3,-1.946
+network engineering,knowledge,0.0,0.3,-1.946
+security threats,knowledge,0.0,0.3,-1.946
+MySQL,knowledge,0.0,0.3,-1.946
+OpenEdge Database,knowledge,0.0,0.3,-1.946
+IBM Informix,knowledge,0.0,0.3,-1.946
+implement spam protection,skill,0.0,0.3,-1.946
+Filemaker (database management systems),knowledge,0.0,0.3,-1.946
+establish an ICT security prevention plan,skill,0.0,0.3,-1.946
+Microsoft Access,knowledge,0.0,0.3,-1.946
+PostgreSQL,knowledge,0.0,0.3,-1.946
+risk management,knowledge,0.0,0.3,-1.946
+balance database resources,skill,0.0,0.3,-1.946
+database management systems,knowledge,0.0364,0.55,-1.938
+operating systems,knowledge,0.0364,0.55,-1.938
+provide software testing documentation,skill,0.2909,0.0,1.92
+implement a firewall,skill,0.0545,0.65,-1.901
+manage system security,skill,0.0364,0.5,-1.851
+implement ICT risk management,skill,0.0364,0.5,-1.851
+identify ICT security risks,skill,0.0545,0.6,-1.827
+information security strategy,knowledge,0.0727,0.7,-1.81
+object-oriented modelling,knowledge,0.2545,0.0,1.807
+application usability,knowledge,0.2545,0.0,1.807
+MarkLogic,knowledge,0.0,0.25,-1.792
+TripleStore,knowledge,0.0,0.25,-1.792
+adjust ICT system capacity,skill,0.0,0.25,-1.792
+CA Datacom/DB,knowledge,0.0,0.25,-1.792
+define database physical structure,skill,0.0,0.25,-1.792
+design computer network,skill,0.0182,0.35,-1.769
+perform backups,skill,0.0364,0.45,-1.756
+ICT security standards,knowledge,0.0909,0.75,-1.736
+integrated development environment software,knowledge,0.4909,0.05,1.688
+use data processing techniques,skill,0.2182,0.0,1.68
+apply statistical analysis techniques,skill,0.2182,0.0,1.68
+design information system,skill,0.2182,0.0,1.68
+assess ICT knowledge,skill,0.0545,0.5,-1.66
+tools for software configuration management,knowledge,0.4727,0.05,1.654
+forecast future ICT network needs,skill,0.0182,0.3,-1.636
+DB2,knowledge,0.0182,0.3,-1.636
+ICT network routing,knowledge,0.0182,0.3,-1.636
+protect personal data and privacy,skill,0.0182,0.3,-1.636
+web application security threats,knowledge,0.0182,0.3,-1.636
+Teradata Database,knowledge,0.0182,0.3,-1.636
+perform ICT troubleshooting,skill,0.0182,0.3,-1.636
+design database backup specifications,skill,0.0,0.2,-1.609
+GDPR,knowledge,0.0,0.2,-1.609
+maintain database security,skill,0.0,0.2,-1.609
+assessment of risks and threats,knowledge,0.0,0.2,-1.609
+penetration testing tool,knowledge,0.0,0.2,-1.609
+advice on security risk management,skill,0.0,0.2,-1.609
+establish data processes,skill,0.2,0.0,1.609
+establish an Information Security Management System,skill,0.0,0.2,-1.609
+maintain internet protocol configuration,skill,0.0,0.2,-1.609
+"data extraction, transformation and loading tools",knowledge,0.0,0.2,-1.609
+building systems monitoring technology,knowledge,0.0,0.2,-1.609
+translate requirements into visual design,skill,0.2,0.0,1.609
+ICT infrastructure,knowledge,0.0909,0.65,-1.603
+conduct research interview,skill,0.1818,0.0,1.534
+define software architecture,skill,0.1818,0.0,1.534
+statistics,knowledge,0.1818,0.0,1.534
+execute ICT user research activities,skill,0.1818,0.0,1.534
+measure software usability,skill,0.1818,0.0,1.534
+deploy cloud resource,skill,0.1818,0.0,1.534
+ICT encryption,knowledge,0.0364,0.35,-1.533
+quality assurance methodologies,knowledge,0.0364,0.35,-1.533
+domain name service,knowledge,0.0364,0.35,-1.533
+database development tools,knowledge,0.0909,0.6,-1.529
+execute ICT audits,skill,0.0909,0.6,-1.529
+use back-up and recovery tools,skill,0.0909,0.6,-1.529
+implement anti-virus software,skill,0.0727,0.5,-1.5
+cyber security,knowledge,0.1091,0.65,-1.482
+develop information security strategy,skill,0.0545,0.4,-1.46
+develop ICT test suite,skill,0.1636,0.0,1.452
+manage IT security compliances,skill,0.1091,0.6,-1.407
+manage database,skill,0.0727,0.45,-1.405
+utilise decision support system,skill,0.0,0.15,-1.386
+analyse network configuration and performance,skill,0.0,0.15,-1.386
+organisational policies,knowledge,0.0,0.15,-1.386
+mobile device management,knowledge,0.0,0.15,-1.386
+apply system organisational policies,skill,0.0,0.15,-1.386
+support ICT system users,skill,0.0,0.15,-1.386
+install electronic communication equipment,skill,0.0,0.15,-1.386
+collect cyber defence data,skill,0.0,0.15,-1.386
+safety engineering,knowledge,0.0,0.15,-1.386
+estimate duration of work,skill,0.0,0.15,-1.386
+normalise data,skill,0.1455,0.0,1.363
+web services,knowledge,0.1455,0.0,1.363
+develop digital content,skill,0.1455,0.0,1.363
+conduct quantitative research,skill,0.1455,0.0,1.363
+DevOps,knowledge,0.1455,0.0,1.363
+align software with system architectures,skill,0.1455,0.0,1.363
+manage research data,skill,0.1455,0.0,1.363
+implement data quality processes,skill,0.1455,0.0,1.363
+SPARK,knowledge,0.1455,0.0,1.363
+manage schedule of tasks,skill,0.1455,0.0,1.363
+behavioural science,knowledge,0.1455,0.0,1.363
+develop automated software tests,skill,0.1455,0.0,1.363
+assess users' interaction with ICT applications,skill,0.1455,0.0,1.363
+handle data samples,skill,0.1455,0.0,1.363
+organisational resilience,knowledge,0.0909,0.5,-1.362
+information confidentiality,knowledge,0.0545,0.35,-1.342
+World Wide Web Consortium standards,knowledge,0.3273,0.05,1.328
+attack vectors,knowledge,0.1091,0.55,-1.327
+implement ICT security policies,skill,0.1636,0.75,-1.32
+educate on data confidentiality,skill,0.0182,0.2,-1.299
+ethics,knowledge,0.0182,0.2,-1.299
+screen reader,knowledge,0.1273,0.0,1.266
+conduct qualitative research,skill,0.1273,0.0,1.266
+quality standards,knowledge,0.1273,0.0,1.266
+perform dimensionality reduction,skill,0.1273,0.0,1.266
+deliver visual presentation of data,skill,0.1273,0.0,1.266
+software frameworks,knowledge,0.1273,0.0,1.266
+perform resource planning,skill,0.0364,0.25,-1.245
+administer ICT system,skill,0.0364,0.25,-1.245
+define security policies,skill,0.0364,0.25,-1.245
+manage keys for data protection,skill,0.0364,0.25,-1.245
+execute analytical mathematical calculations,skill,0.2909,0.05,1.226
+Jenkins (tools for software configuration management),knowledge,0.2909,0.05,1.226
+data storage,knowledge,0.0545,0.3,-1.208
+create solutions to problems,skill,0.0545,0.3,-1.208
+use software libraries,skill,0.4364,0.1,1.176
+develop data processing applications,skill,0.1091,0.0,1.157
+augmented reality,knowledge,0.1091,0.0,1.157
+use experience map,skill,0.1091,0.0,1.157
+create business process models,skill,0.1091,0.0,1.157
+promote open innovation in research,skill,0.1091,0.0,1.157
+develop professional network with researchers and scientists,skill,0.1091,0.0,1.157
+promote the transfer of knowledge,skill,0.1091,0.0,1.157
+computer simulation,knowledge,0.1091,0.0,1.157
+manage intellectual property rights,skill,0.1091,0.0,1.157
+manage open publications,skill,0.1091,0.0,1.157
+interact professionally in research and professional environments,skill,0.1091,0.0,1.157
+analyse big data,skill,0.1091,0.0,1.157
+draft scientific or academic papers and technical documentation,skill,0.1091,0.0,1.157
+implement strategic planning,skill,0.1091,0.0,1.157
+interactive media,knowledge,0.1091,0.0,1.157
+use methodologies for user-centered design,skill,0.1091,0.0,1.157
+perform software recovery testing,skill,0.1091,0.0,1.157
+integrate gender dimension in research,skill,0.1091,0.0,1.157
+apply for research funding,skill,0.1091,0.0,1.157
+evaluate research activities,skill,0.1091,0.0,1.157
+write scientific publications,skill,0.1091,0.0,1.157
+image recognition,knowledge,0.1091,0.0,1.157
+manage findable accessible interoperable and reusable data,skill,0.1091,0.0,1.157
+conduct literature research,skill,0.1091,0.0,1.157
+smart contract,knowledge,0.1091,0.0,1.157
+blockchain openness,knowledge,0.1091,0.0,1.157
+publish academic research,skill,0.1091,0.0,1.157
+trading software,knowledge,0.1091,0.0,1.157
+communicate with a non-scientific audience,skill,0.1091,0.0,1.157
+increase the impact of science on policy and society,skill,0.1091,0.0,1.157
+blockchain platforms,knowledge,0.1091,0.0,1.157
+manage ICT project,skill,0.1091,0.0,1.157
+web based collaborative platforms,knowledge,0.1091,0.0,1.157
+software interaction design,knowledge,0.1091,0.0,1.157
+execute feasibility study,skill,0.1091,0.0,1.157
+propose ICT solutions to business problems,skill,0.1091,0.0,1.157
+operate open source software,skill,0.1091,0.0,1.157
+interpret current data,skill,0.1091,0.0,1.157
+synthesise information,skill,0.1091,0.0,1.157
+apply research ethics and scientific integrity principles in research activities,skill,0.1091,0.0,1.157
+manage personal professional development,skill,0.1091,0.0,1.157
+think abstractly,skill,0.1091,0.0,1.157
+ICT market,knowledge,0.1091,0.0,1.157
+interpret technical requirements,skill,0.1091,0.0,1.157
+data ethics,knowledge,0.1091,0.0,1.157
+conduct research across disciplines,skill,0.1091,0.0,1.157
+speak different languages,skill,0.1091,0.0,1.157
+disseminate results to the scientific community,skill,0.1091,0.0,1.157
+demonstrate disciplinary expertise,skill,0.1091,0.0,1.157
+style sheet languages,knowledge,0.1091,0.0,1.157
+mentor individuals,skill,0.1091,0.0,1.157
+promote the participation of citizens in scientific and research activities,skill,0.1091,0.0,1.157
+debug software,skill,0.5818,0.15,1.15
+use databases,skill,0.1091,0.45,-1.145
+visual presentation techniques,knowledge,0.2545,0.05,1.114
+STAF,knowledge,0.2545,0.05,1.114
+Apache Maven,knowledge,0.2545,0.05,1.114
+Puppet (tools for software configuration management),knowledge,0.2545,0.05,1.114
+Salt (tools for software configuration management),knowledge,0.2545,0.05,1.114
+design cloud architecture,skill,0.2545,0.05,1.114
+define firewall rules,skill,0.0,0.1,-1.099
+Aircrack (penetration testing tool),knowledge,0.0,0.1,-1.099
+create semantic trees,skill,0.0,0.1,-1.099
+crowdsourcing strategy,knowledge,0.0,0.1,-1.099
+present evidence,skill,0.0,0.1,-1.099
+identify software for warehouse management,skill,0.0,0.1,-1.099
+configure ICT system,skill,0.0,0.1,-1.099
+Wireshark,knowledge,0.0,0.1,-1.099
+handle cybersecurity incidents,skill,0.0,0.1,-1.099
+Cain and Abel (penetration testing tool),knowledge,0.0,0.1,-1.099
+manage email hosting service,skill,0.0,0.1,-1.099
+OWASP ZAP,knowledge,0.0,0.1,-1.099
+install signal repeaters,skill,0.0,0.1,-1.099
+perform forensic preservations of digital devices,skill,0.0,0.1,-1.099
+plan ICT capacity,skill,0.0,0.1,-1.099
+Maltego,knowledge,0.0,0.1,-1.099
+ensure cross-department cooperation,skill,0.0,0.1,-1.099
+Informatica PowerCenter,knowledge,0.0,0.1,-1.099
+maintain database performance,skill,0.0,0.1,-1.099
+WhiteHat Sentinel,knowledge,0.0,0.1,-1.099
+Oracle Data Integrator,knowledge,0.0,0.1,-1.099
+use technology for forensics,skill,0.0,0.1,-1.099
+Backbox (penetration testing tool),knowledge,0.0,0.1,-1.099
+insourcing strategy,knowledge,0.0,0.1,-1.099
+secure sensitive customer's information,skill,0.0,0.1,-1.099
+John The Ripper (penetration testing tool),knowledge,0.0,0.1,-1.099
+use interface description language,skill,0.0,0.1,-1.099
+forecast workload,skill,0.0,0.1,-1.099
+forecast organisational risks,skill,0.0,0.1,-1.099
+Kali Linux,knowledge,0.0,0.1,-1.099
+maintain ICT server,skill,0.0,0.1,-1.099
+outsourcing strategy,knowledge,0.0,0.1,-1.099
+test ICT queries,skill,0.0,0.1,-1.099
+ICT capacity planning strategies,knowledge,0.0,0.1,-1.099
+Oracle Warehouse Builder,knowledge,0.0,0.1,-1.099
+SAP Data Services,knowledge,0.0,0.1,-1.099
+design ICT hardware placement,skill,0.0,0.1,-1.099
+develop financial statistics reports,skill,0.0,0.1,-1.099
+Metasploit,knowledge,0.0,0.1,-1.099
+incidents and accidents recording,knowledge,0.0,0.1,-1.099
+manage data for legal matters,skill,0.0,0.1,-1.099
+Nessus,knowledge,0.0,0.1,-1.099
+carry out statistical forecasts,skill,0.0,0.1,-1.099
+Samurai Web Testing Framework,knowledge,0.0,0.1,-1.099
+SQL Server Integration Services,knowledge,0.0,0.1,-1.099
+proxy servers,knowledge,0.0,0.1,-1.099
+develop contingency plans for emergencies,skill,0.0,0.1,-1.099
+define ICT network design policies,skill,0.0,0.1,-1.099
+QlikView Expressor,knowledge,0.0,0.1,-1.099
+identify suppliers,skill,0.0,0.1,-1.099
+monitor developments in field of expertise,skill,0.0,0.1,-1.099
+maintain ICT system,skill,0.0,0.1,-1.099
+Pentaho Data Integration,knowledge,0.0,0.1,-1.099
+use software for data preservation,skill,0.0,0.1,-1.099
+ICT networking hardware,knowledge,0.0,0.1,-1.099
+Parrot Security OS,knowledge,0.0,0.1,-1.099
+manage digital documents,skill,0.0,0.1,-1.099
+check methods,knowledge,0.0,0.1,-1.099
+execute social engineering tests,skill,0.0,0.1,-1.099
+IBM InfoSphere Information Server,knowledge,0.0,0.1,-1.099
+Nexpose,knowledge,0.0,0.1,-1.099
+create incident reports,skill,0.0,0.1,-1.099
+statistical analysis system software,knowledge,0.0,0.1,-1.099
+IBM InfoSphere DataStage,knowledge,0.0,0.1,-1.099
+forensic intelligence,knowledge,0.0,0.1,-1.099
+operational tactics for emergency responses,knowledge,0.0,0.1,-1.099
+data protection,knowledge,0.0,0.1,-1.099
+maintain information network hardware,skill,0.0,0.1,-1.099
+provide ICT system training,skill,0.0,0.1,-1.099
+BlackArch,knowledge,0.0,0.1,-1.099
+develop code exploits,skill,0.0,0.1,-1.099
+use ICT ticketing system,skill,0.0,0.1,-1.099
+develop software prototype,skill,0.5455,0.15,1.091
+solution deployment,knowledge,0.0182,0.15,-1.076
+manage ICT semantic integration,skill,0.0182,0.15,-1.076
+apply technical communication skills,skill,0.0182,0.15,-1.076
+analyse network bandwidth requirements,skill,0.0364,0.2,-1.063
+network management system tools,knowledge,0.0364,0.2,-1.063
+database,knowledge,0.0545,0.25,-1.054
+store digital data and systems,skill,0.0545,0.25,-1.054
+ICT recovery techniques,knowledge,0.0545,0.25,-1.054
+Ansible,knowledge,0.2364,0.05,1.052
+ensure adherence to organisational ICT standards,skill,0.0727,0.3,-1.048
+system backup best practice,knowledge,0.0727,0.3,-1.048
+apply company policies,skill,0.0727,0.3,-1.048
+perform ICT security testing,skill,0.1091,0.4,-1.04
+ICT system user requirements,knowledge,0.1091,0.4,-1.04
+web analytics,knowledge,0.0909,0.0,1.036
+emergent technologies,knowledge,0.0909,0.0,1.036
+Agile development,knowledge,0.0909,0.0,1.036
+unified modelling language,knowledge,0.0909,0.0,1.036
+develop ICT workflow,skill,0.0909,0.0,1.036
+create website wireframe,skill,0.0909,0.0,1.036
+identify processes for re-engineering,skill,0.0909,0.0,1.036
+manage data collection systems,skill,0.0909,0.0,1.036
+software metrics,knowledge,0.0909,0.0,1.036
+business processes,knowledge,0.0909,0.0,1.036
+identify ICT user needs,skill,0.0909,0.0,1.036
+test system accessibility for users with special needs,skill,0.0909,0.0,1.036
+business requirements techniques,knowledge,0.0909,0.0,1.036
+perform quality audits,skill,0.0909,0.0,1.036
+perform online data analysis,skill,0.0909,0.0,1.036
+process data,skill,0.0909,0.0,1.036
+provide written content,skill,0.0909,0.0,1.036
+NoSQL,knowledge,0.0909,0.0,1.036
+decentralized application frameworks,knowledge,0.0909,0.0,1.036
+create prototype of user experience solutions,skill,0.0909,0.0,1.036
+conduct scholarly research,skill,0.0909,0.0,1.036
+Eclipse (integrated development environment software),knowledge,0.2182,0.05,0.986
+ICT security legislation,knowledge,0.3091,0.9,-0.973
+identify ICT system weaknesses,skill,0.1273,0.4,-0.932
+use object-oriented programming,skill,0.2,0.05,0.916
+interact with users to gather requirements,skill,0.2,0.05,0.916
+KDevelop,knowledge,0.2,0.05,0.916
+internal risk management policy,knowledge,0.0909,0.3,-0.91
+blockchain applications,knowledge,0.0727,0.0,0.898
+distributed ledger technologies vulnerabilities,knowledge,0.0727,0.0,0.898
+manage standard enterprise resource planning system,skill,0.0727,0.0,0.898
+design graphics,skill,0.0727,0.0,0.898
+scientific computing,knowledge,0.0727,0.0,0.898
+integrate content into output media,skill,0.0727,0.0,0.898
+collect ICT data,skill,0.0727,0.0,0.898
+computer engineering,knowledge,0.0727,0.0,0.898
+design enterprise architecture,skill,0.0727,0.0,0.898
+blockchain design patterns,knowledge,0.0727,0.0,0.898
+hardware components suppliers,knowledge,0.0727,0.0,0.898
+explain distributed ledger technologies principles,skill,0.0727,0.0,0.898
+keywords in digital content,knowledge,0.0727,0.0,0.898
+scientific research methodology,knowledge,0.0727,0.0,0.898
+blockchain-based services regulation,knowledge,0.0727,0.0,0.898
+design process for blockchain-based systems,skill,0.0727,0.0,0.898
+graphics editor software,knowledge,0.0727,0.0,0.898
+blockchain architecture,knowledge,0.0727,0.0,0.898
+business strategy concepts,knowledge,0.0727,0.0,0.898
+test for behavioural patterns,skill,0.0727,0.0,0.898
+game theory,knowledge,0.0727,0.0,0.898
+computer science,knowledge,0.0727,0.0,0.898
+software components suppliers,knowledge,0.0727,0.0,0.898
+decentralised identifiers,knowledge,0.0727,0.0,0.898
+develop blockchain innovative architectures,skill,0.0727,0.0,0.898
+distributed ledger technology,knowledge,0.0727,0.0,0.898
+prepare financial auditing reports,skill,0.0727,0.0,0.898
+software UI design patterns,knowledge,0.0727,0.0,0.898
+machine learning,knowledge,0.0727,0.0,0.898
+blockchain components,knowledge,0.0727,0.0,0.898
+blockchain consensus mechanisms,knowledge,0.0727,0.0,0.898
+conduct search engine optimisation,skill,0.0727,0.0,0.898
+recognise blockchain application areas,skill,0.0727,0.0,0.898
+digital game genres,knowledge,0.0727,0.0,0.898
+blockchain history,knowledge,0.0727,0.0,0.898
+evaluate blockchain architectures,skill,0.0727,0.0,0.898
+test for emotional patterns,skill,0.0727,0.0,0.898
+explain blockchain implications,skill,0.0727,0.0,0.898
+identify blockchain innovation opportunities,skill,0.0727,0.0,0.898
+distributed ledger technologies consensus protocols,knowledge,0.0727,0.0,0.898
+develop audit plan,skill,0.0727,0.0,0.898
+digital identity management,knowledge,0.0727,0.0,0.898
+innovation processes,knowledge,0.0727,0.0,0.898
+manage online content,skill,0.0727,0.0,0.898
+data analytics,knowledge,0.0727,0.0,0.898
+draw design sketches,skill,0.0727,0.0,0.898
+content development processes,knowledge,0.0727,0.0,0.898
+product usage risks analysis,knowledge,0.0727,0.0,0.898
+business analytics,knowledge,0.0727,0.0,0.898
+recognise blockchain risks,skill,0.0727,0.0,0.898
+Joomla,knowledge,0.0727,0.0,0.898
+utilise machine learning,skill,0.0727,0.0,0.898
+blockchain terminology,knowledge,0.0727,0.0,0.898
+software design methodologies,knowledge,0.0727,0.0,0.898
+blockchain-based business models,knowledge,0.0727,0.0,0.898
+blockchain mining principles,knowledge,0.0727,0.0,0.898
+algorithms,knowledge,0.0727,0.0,0.898
+outline blockchain-based identity management,skill,0.0727,0.0,0.898
+set quality assurance objectives,skill,0.0727,0.0,0.898
+blockchain applications security principles,knowledge,0.0727,0.0,0.898
+blockchain application areas,knowledge,0.0727,0.0,0.898
+manage disaster recovery plans,skill,0.0727,0.25,-0.894
+utilise computer-aided software engineering tools,skill,0.4364,0.15,0.889
+manage standards for data exchange,skill,0.0545,0.2,-0.872
+analyse software specifications,skill,0.5455,0.2,0.868
+information structure,knowledge,0.1818,0.5,-0.864
+use functional programming,skill,0.1818,0.05,0.841
+human-computer interaction,knowledge,0.1818,0.05,0.841
+Xcode,knowledge,0.1818,0.05,0.841
+use concurrent programming,skill,0.1818,0.05,0.841
+manage ICT virtualisation environments,skill,0.0364,0.15,-0.84
+procurement of ICT network equipment,knowledge,0.0364,0.15,-0.84
+design database scheme,skill,0.1455,0.4,-0.834
+ICT performance analysis methods,knowledge,0.1455,0.4,-0.834
+design user interface,skill,0.2909,0.1,0.821
+implement corporate governance,skill,0.0182,0.1,-0.788
+distributed computing,knowledge,0.0182,0.1,-0.788
+natural language processing,knowledge,0.0182,0.1,-0.788
+gather data for forensic purposes,skill,0.0182,0.1,-0.788
+ensure information privacy,skill,0.0182,0.1,-0.788
+Cisco,knowledge,0.0182,0.1,-0.788
+provide technical training,skill,0.0182,0.1,-0.788
+SAS Data Management,knowledge,0.0182,0.1,-0.788
+use access control software,skill,0.0182,0.1,-0.788
+migrate existing data,skill,0.2,0.5,-0.788
+identify customer requirements,skill,0.2727,0.1,0.766
+do cloud refactoring,skill,0.1636,0.05,0.759
+plan migration to cloud,skill,0.1636,0.05,0.759
+data mining,knowledge,0.1636,0.05,0.759
+adapt to changes in technological development plans,skill,0.1636,0.05,0.759
+information categorisation,knowledge,0.1636,0.05,0.759
+manage cloud data and storage,skill,0.2364,0.55,-0.74
+identify technological needs,skill,0.0545,0.0,0.738
+signal processing,knowledge,0.0545,0.0,0.738
+use word processing software,skill,0.0545,0.0,0.738
+ICT sales methodologies,knowledge,0.0545,0.0,0.738
+Sass,knowledge,0.0545,0.0,0.738
+innovate in ICT,skill,0.0545,0.0,0.738
+apply blended learning,skill,0.0545,0.0,0.738
+plan software testing,skill,0.0545,0.0,0.738
+Waterfall development,knowledge,0.0545,0.0,0.738
+use content management system software,skill,0.0545,0.0,0.738
+build recommender systems,skill,0.0545,0.0,0.738
+statistical modeling techniques,knowledge,0.0545,0.0,0.738
+Spiral development,knowledge,0.0545,0.0,0.738
+Rapid application development,knowledge,0.0545,0.0,0.738
+use presentation software,skill,0.0545,0.0,0.738
+LESS,knowledge,0.0545,0.0,0.738
+conduct content quality assurance,skill,0.0545,0.0,0.738
+model based system engineering,knowledge,0.0545,0.0,0.738
+manage quantitative data,skill,0.0545,0.0,0.738
+create content title,skill,0.0545,0.0,0.738
+provide multimedia content,skill,0.0545,0.0,0.738
+apply change management,skill,0.0545,0.0,0.738
+computer graphics,knowledge,0.0545,0.0,0.738
+incremental development,knowledge,0.0545,0.0,0.738
+use e-services,skill,0.0545,0.0,0.738
+teach in academic or vocational contexts,skill,0.0545,0.0,0.738
+manage content development projects,skill,0.0545,0.0,0.738
+perform software unit testing,skill,0.0545,0.0,0.738
+healthcare analytics,knowledge,0.0545,0.0,0.738
+CSS,knowledge,0.0545,0.0,0.738
+mathematical modelling,knowledge,0.0545,0.0,0.738
+state estimation,knowledge,0.0545,0.0,0.738
+JSSS,knowledge,0.0545,0.0,0.738
+write work-related reports,skill,0.0545,0.0,0.738
+ensure compliance with company regulations,skill,0.0545,0.0,0.738
+implement front-end website design,skill,0.0545,0.0,0.738
+Prototyping development,knowledge,0.0545,0.0,0.738
+develop documentation in accordance with legal requirements,skill,0.0545,0.0,0.738
+apply systemic design thinking,skill,0.0545,0.0,0.738
+documentation types,knowledge,0.0545,0.0,0.738
+engineering principles,knowledge,0.0545,0.0,0.738
+iterative development,knowledge,0.0545,0.0,0.738
+develop computer vision system,skill,0.0545,0.0,0.738
+Drupal,knowledge,0.0545,0.0,0.738
+content marketing strategy,knowledge,0.0545,0.0,0.738
+business process modelling,knowledge,0.2182,0.5,-0.718
+systems theory,knowledge,0.1455,0.35,-0.716
+ICT debugging tools,knowledge,0.5636,0.25,0.716
+execute integration testing,skill,0.0727,0.2,-0.711
+apply ICT system usage policies,skill,0.0727,0.2,-0.711
+comply with legal regulations,skill,0.0727,0.2,-0.711
+implement ICT recovery system,skill,0.0727,0.2,-0.711
+create data sets,skill,0.0727,0.2,-0.711
+analyse the context of an organisation,skill,0.0727,0.2,-0.711
+report test findings,skill,0.2545,0.1,0.708
+replicate customer software issues,skill,0.2545,0.1,0.708
+ensure information security,skill,0.0,0.05,-0.693
+provide information,skill,0.0,0.05,-0.693
+use personal organization software,skill,0.0,0.05,-0.693
+advise on strengthening security,skill,0.0,0.05,-0.693
+develop reporting software,skill,0.0,0.05,-0.693
+prepare licence agreements,skill,0.0,0.05,-0.693
+perform procurement processes,skill,0.0,0.05,-0.693
+product data management,knowledge,0.0,0.05,-0.693
+provide ICT support,skill,0.0,0.05,-0.693
+THC Hydra,knowledge,0.0,0.05,-0.693
+telecom regulations,knowledge,0.0,0.05,-0.693
+use ICT hardware,skill,0.0,0.05,-0.693
+investment analysis,knowledge,0.0,0.05,-0.693
+monitor communication channels' performance,skill,0.0,0.05,-0.693
+respond to customers' inquiries,skill,0.0,0.05,-0.693
+manage a team,skill,0.0,0.05,-0.693
+manage budgets,skill,0.0,0.05,-0.693
+define quality standards,skill,0.0,0.05,-0.693
+set up cybersecurity training programmes,skill,0.0,0.05,-0.693
+implement a management system,skill,0.0,0.05,-0.693
+leadership principles,knowledge,0.0,0.05,-0.693
+labour legislation,knowledge,0.0,0.05,-0.693
+Agile project management,knowledge,0.3455,0.15,0.682
+perform scientific research,skill,0.1455,0.05,0.67
+engineering processes,knowledge,0.1455,0.05,0.67
+ensure proper document management,skill,0.0545,0.15,-0.649
+Open source model,knowledge,0.0545,0.15,-0.649
+hybrid model,knowledge,0.0545,0.15,-0.649
+hardware architectures,knowledge,0.0545,0.15,-0.649
+perform data analysis,skill,0.0545,0.15,-0.649
+manage business knowledge,skill,0.0545,0.15,-0.649
+Outsourcing model,knowledge,0.0545,0.15,-0.649
+perform risk analysis,skill,0.0545,0.15,-0.649
+report analysis results,skill,0.2364,0.1,0.647
+business intelligence,knowledge,0.1091,0.25,-0.634
+audit techniques,knowledge,0.1091,0.25,-0.634
+apply ICT systems theory,skill,0.1636,0.35,-0.627
+Internet of Things,knowledge,0.2182,0.45,-0.623
+resource description framework query language,knowledge,0.3818,0.75,-0.617
+interpret technical texts,skill,0.3636,0.7,-0.595
+software architecture models,knowledge,0.1273,0.05,0.573
+apply information security policies,skill,0.0909,0.2,-0.573
+data quality assessment,knowledge,0.0909,0.2,-0.573
+inter-organisational middleware system,knowledge,0.1273,0.05,0.573
+ICT project management,knowledge,0.0909,0.2,-0.573
+define data quality criteria,skill,0.1273,0.05,0.573
+identify legal requirements,skill,0.1273,0.05,0.573
+query languages,knowledge,0.3455,0.65,-0.571
+analyse business requirements,skill,0.2909,0.55,-0.565
+ICT power consumption,knowledge,0.0364,0.1,-0.552
+perform business analysis,skill,0.0364,0.1,-0.552
+manage digital identity,skill,0.0364,0.1,-0.552
+acquire system component,skill,0.0364,0.1,-0.552
+data warehouse,knowledge,0.0364,0.1,-0.552
+maintain plan for continuity of operations,skill,0.0364,0.1,-0.552
+interfacing techniques,knowledge,0.0364,0.1,-0.552
+maintain ICT identity management,skill,0.0364,0.1,-0.552
+develop ICT device driver,skill,0.0364,0.1,-0.552
+creatively use digital technologies,skill,0.0364,0.0,0.547
+3D texturing,knowledge,0.0364,0.0,0.547
+Adobe Photoshop,knowledge,0.0364,0.0,0.547
+implement cryptographic constructs,skill,0.0364,0.0,0.547
+deep learning,knowledge,0.0364,0.0,0.547
+ensure compliance with environmental legislation,skill,0.0364,0.0,0.547
+manage localisation,skill,0.0364,0.0,0.547
+information governance compliance,knowledge,0.0364,0.0,0.547
+product life-cycle,knowledge,0.0364,0.0,0.547
+adhere to organisational guidelines,skill,0.0364,0.0,0.547
+implement smart contracts,skill,0.0364,0.0,0.547
+quantitative analysis,knowledge,0.0364,0.0,0.547
+blockchain concept application,knowledge,0.0364,0.0,0.547
+follow work procedures,skill,0.0364,0.0,0.547
+ICT environmental policies,knowledge,0.0364,0.0,0.547
+develop blockchain technology,skill,0.0364,0.0,0.547
+apply tools for content development,skill,0.0364,0.0,0.547
+hardware testing methods,knowledge,0.0364,0.0,0.547
+provide connected car solutions,skill,0.0364,0.0,0.547
+define roadmap for blockchain in applications,skill,0.0364,0.0,0.547
+green building standards,knowledge,0.0364,0.0,0.547
+oversee quality control,skill,0.0364,0.0,0.547
+blockchain,knowledge,0.0364,0.0,0.547
+blockchain signature schemes,knowledge,0.0364,0.0,0.547
+sustainability consulting,knowledge,0.0364,0.0,0.547
+communicate with customers,skill,0.0364,0.0,0.547
+oversee development of software,skill,0.0364,0.0,0.547
+develop statistical software,skill,0.0364,0.0,0.547
+project configuration management,knowledge,0.0364,0.0,0.547
+operational research,knowledge,0.0364,0.0,0.547
+engineering control theory,knowledge,0.0364,0.0,0.547
+statistical process control,knowledge,0.0364,0.0,0.547
+perform contract compliance audits,skill,0.0364,0.0,0.547
+follow company standards,skill,0.0364,0.0,0.547
+translate requirement concepts into content,skill,0.0364,0.0,0.547
+Synfig,knowledge,0.0364,0.0,0.547
+apply 3D imaging techniques,skill,0.0364,0.0,0.547
+use measurement instruments,skill,0.0364,0.0,0.547
+design component interfaces,skill,0.0364,0.0,0.547
+social media marketing techniques,knowledge,0.0364,0.0,0.547
+use technical drawing software,skill,0.0364,0.0,0.547
+Hadoop,knowledge,0.0364,0.0,0.547
+marketing analytics,knowledge,0.0364,0.0,0.547
+manage software releases,skill,0.0364,0.0,0.547
+empirical analysis,knowledge,0.0364,0.0,0.547
+resource-efficient technologies,knowledge,0.0364,0.0,0.547
+design interaction model,skill,0.0364,0.0,0.547
+computational biology,knowledge,0.0364,0.0,0.547
+quantum computing,knowledge,0.0364,0.0,0.547
+quality and cycle time optimisation,knowledge,0.0364,0.0,0.547
+artificial neural networks,knowledge,0.0364,0.0,0.547
+apply business acumen,skill,0.0364,0.0,0.547
+write research proposals,skill,0.0364,0.0,0.547
+technical drawings,knowledge,0.0364,0.0,0.547
+apply control process statistical methods,skill,0.0364,0.0,0.547
+use CAD software,skill,0.0364,0.0,0.547
+SketchBook Pro,knowledge,0.0364,0.0,0.547
+synthesise research publications,skill,0.0364,0.0,0.547
+research design,knowledge,0.0364,0.0,0.547
+attend to detail in preparation for audits,skill,0.0364,0.0,0.547
+3D lighting,knowledge,0.0364,0.0,0.547
+manage content metadata,skill,0.0364,0.0,0.547
+computer technology,knowledge,0.0364,0.0,0.547
+digital communication and collaboration,,0.0364,0.0,0.547
+WildFly,knowledge,0.0364,0.0,0.547
+real-time computing,knowledge,0.0364,0.0,0.547
+liaise with managers,skill,0.0364,0.0,0.547
+manage ICT data classification,skill,0.0364,0.0,0.547
+industrial software,knowledge,0.0364,0.0,0.547
+interpret electronic design specifications,skill,0.0364,0.0,0.547
+GIMP (graphics editor software),knowledge,0.0364,0.0,0.547
+scientific literature,knowledge,0.0364,0.0,0.547
+multidisciplinary research,knowledge,0.0364,0.0,0.547
+sustainable technologies,knowledge,0.0364,0.0,0.547
+adapt to changing situations,skill,0.0364,0.0,0.547
+make data-driven decisions,skill,0.0364,0.0,0.547
+ensure equipment availability,skill,0.0364,0.0,0.547
+blueprints,knowledge,0.0364,0.0,0.547
+analyse blockchain use cases,skill,0.0364,0.0,0.547
+smart contract programming languages,knowledge,0.0364,0.0,0.547
+cryptocurrency,knowledge,0.0364,0.0,0.547
+plan research process,skill,0.0364,0.0,0.547
+Adobe Illustrator,knowledge,0.0364,0.0,0.547
+utilise content types,skill,0.0364,0.0,0.547
+sales strategies,knowledge,0.0364,0.0,0.547
+ICT software specifications,knowledge,0.0364,0.0,0.547
+apply social media marketing,skill,0.0364,0.0,0.547
+render 3D images,skill,0.0364,0.0,0.547
+mechatronics,knowledge,0.0364,0.0,0.547
+read standard blueprints,skill,0.0364,0.0,0.547
+make strategic business decisions,skill,0.0364,0.0,0.547
+program a CNC controller,skill,0.0364,0.0,0.547
+publishing strategy,knowledge,0.0364,0.0,0.547
+manage contracts,skill,0.0364,0.0,0.547
+social network analysis,knowledge,0.0364,0.0,0.547
+enhance website visibility,skill,0.0364,0.0,0.547
+compile content,skill,0.0364,0.0,0.547
+analyse decentralised applications,skill,0.0364,0.0,0.547
+utilise regular expressions,skill,0.0364,0.0,0.547
+use customer relationship management software,skill,0.0364,0.0,0.547
+manage environmental impact of operations,skill,0.0364,0.0,0.547
+review development process of an organisation,skill,0.0364,0.0,0.547
+cognitive computing,knowledge,0.0364,0.0,0.547
+CAD software,knowledge,0.0364,0.0,0.547
+manage engineering project,skill,0.0364,0.0,0.547
+digital content creation,,0.0364,0.0,0.547
+perform market research,skill,0.0364,0.0,0.547
+measure customer feedback,skill,0.0364,0.0,0.547
+collaborate with engineers,skill,0.0364,0.0,0.547
+report on environmental issues,skill,0.0364,0.0,0.547
+digital twin technology,knowledge,0.0364,0.0,0.547
+set up the controller of a machine,skill,0.0364,0.0,0.547
+authoring software,knowledge,0.0364,0.0,0.547
+data security principles,knowledge,0.0364,0.0,0.547
+digital image processing,knowledge,0.0364,0.0,0.547
+promote environmental awareness,skill,0.0364,0.0,0.547
+Microsoft Visio,knowledge,0.0364,0.0,0.547
+design thinking,knowledge,0.0364,0.0,0.547
+monitor system performance,skill,0.1818,0.35,-0.546
+cloud technologies,knowledge,0.3273,0.6,-0.544
+use different communication channels,skill,0.1273,0.25,-0.526
+cloud monitoring and reporting,knowledge,0.1273,0.25,-0.526
+levels of software testing,knowledge,0.3636,0.2,0.504
+use scripting programming,skill,0.2545,0.45,-0.496
+cloud security and compliance,knowledge,0.1636,0.3,-0.494
+data engineering,knowledge,0.1636,0.3,-0.494
+use spreadsheets software,skill,0.0727,0.15,-0.488
+coordinate technological activities,skill,0.0727,0.15,-0.488
+train employees,skill,0.0727,0.15,-0.488
+JavaScript Framework,knowledge,0.1091,0.05,0.464
+consult with business clients,skill,0.1091,0.05,0.464
+create project specifications,skill,0.1091,0.05,0.464
+develop automated migration methods,skill,0.2364,0.4,-0.452
+decision support systems,knowledge,0.1091,0.2,-0.452
+digital data processing,,0.1818,0.1,0.435
+task algorithmisation,knowledge,0.1818,0.1,0.435
+information extraction,knowledge,0.1818,0.1,0.435
+use logic programming,skill,0.1818,0.1,0.435
+use automatic programming,skill,0.1818,0.1,0.435
+JavaScript,knowledge,0.5636,0.35,0.428
+design database in the cloud,skill,0.2545,0.15,0.421
+Process-based management,knowledge,0.3273,0.2,0.412
+lean project management,knowledge,0.3273,0.2,0.412
+create flowchart diagram,skill,0.4,0.25,0.405
+use software design patterns,skill,0.4,0.25,0.405
+Oracle WebLogic,knowledge,0.0182,0.05,-0.383
+apply operations for an ITIL-based environment,skill,0.0182,0.05,-0.383
+Oracle Application Development Framework,knowledge,0.0182,0.05,-0.383
+BlackBerry,knowledge,0.0545,0.1,-0.361
+implement data warehousing techniques,skill,0.0545,0.1,-0.361
+core banking software,knowledge,0.0545,0.1,-0.361
+design application interfaces,skill,0.0545,0.1,-0.361
+Apache Tomcat,knowledge,0.0545,0.1,-0.361
+respond to incidents in cloud,skill,0.0545,0.1,-0.361
+ICT problem management techniques,knowledge,0.0545,0.1,-0.361
+iOS,knowledge,0.0545,0.1,-0.361
+Android (mobile operating systems),knowledge,0.0545,0.1,-0.361
+manage system testing,skill,0.1636,0.1,0.354
+design cloud networks,skill,0.1636,0.1,0.354
+analyse ICT system,skill,0.1636,0.1,0.354
+hardware components,knowledge,0.0909,0.15,-0.35
+verify formal ICT specifications,skill,0.0909,0.15,-0.35
+mobile operating systems,knowledge,0.0909,0.15,-0.35
+create software design,skill,0.1273,0.2,-0.344
+track key performance indicators,skill,0.0909,0.05,0.343
+data visualisation software,knowledge,0.0909,0.05,0.343
+ICT communications protocols,knowledge,0.0909,0.05,0.343
+ICT quality policy,knowledge,0.0909,0.05,0.343
+online analytical processing,knowledge,0.0909,0.05,0.343
+tools for ICT test automation,knowledge,0.1636,0.25,-0.34
+ICT process quality models,knowledge,0.2,0.3,-0.336
+solve ICT system problems,skill,0.2,0.3,-0.336
+digital curation,knowledge,0.0182,0.0,0.31
+business ICT systems,knowledge,0.0182,0.0,0.31
+consultation methods,knowledge,0.0182,0.0,0.31
+coach employees,skill,0.0182,0.0,0.31
+use technical documentation,skill,0.0182,0.0,0.31
+digital marketing techniques,knowledge,0.0182,0.0,0.31
+develop information standards,skill,0.0182,0.0,0.31
+image formation,knowledge,0.0182,0.0,0.31
+digitization,knowledge,0.0182,0.0,0.31
+build predictive models,skill,0.0182,0.0,0.31
+manufacturing processes,knowledge,0.0182,0.0,0.31
+analyse pipeline database information,skill,0.0182,0.0,0.31
+usability engineering,knowledge,0.0182,0.0,0.31
+database quality standards,knowledge,0.0182,0.0,0.31
+inform on workplace safety standards,skill,0.0182,0.0,0.31
+coordinate engineering teams,skill,0.0182,0.0,0.31
+3D modelling,knowledge,0.0182,0.0,0.31
+Chef (tools for software configuration management),knowledge,0.0182,0.0,0.31
+communicate analytical insights,skill,0.0182,0.0,0.31
+apply risk management processes,skill,0.0182,0.0,0.31
+electrical engineering,knowledge,0.0182,0.0,0.31
+compose description for web elements,skill,0.0182,0.0,0.31
+provide guidelines for content development,skill,0.0182,0.0,0.31
+compose digital game story,skill,0.0182,0.0,0.31
+keep task records,skill,0.0182,0.0,0.31
+provide training on technological business developments,skill,0.0182,0.0,0.31
+develop strategy to solve problems,skill,0.0182,0.0,0.31
+Vyper,knowledge,0.0182,0.0,0.31
+plan digital marketing,skill,0.0182,0.0,0.31
+principles of animation,knowledge,0.0182,0.0,0.31
+create game testing software,skill,0.0182,0.0,0.31
+address problems critically,skill,0.2909,0.2,0.31
+computer vision,knowledge,0.0182,0.0,0.31
+perform copywriting,skill,0.0182,0.0,0.31
+Angular,knowledge,0.0182,0.0,0.31
+mechanics,knowledge,0.0182,0.0,0.31
+use CAM software,skill,0.0182,0.0,0.31
+WebCMS,knowledge,0.0182,0.0,0.31
+mathematics,knowledge,0.0182,0.0,0.31
+trigonometry,knowledge,0.0182,0.0,0.31
+define organisational standards,skill,0.0182,0.0,0.31
+assist multimedia operator,skill,0.0182,0.0,0.31
+corporate sustainability,knowledge,0.0182,0.0,0.31
+Octopus Deploy,knowledge,0.0182,0.0,0.31
+maintain relationship with customers,skill,0.0182,0.0,0.31
+proofread text,skill,0.0182,0.0,0.31
+advise client on technical possibilities,skill,0.0182,0.0,0.31
+study website behaviour patterns,skill,0.0182,0.0,0.31
+apply conflict management,skill,0.0182,0.0,0.31
+create concept of digital game,skill,0.0182,0.0,0.31
+Codenvy,knowledge,0.0182,0.0,0.31
+use computer-aided engineering systems,skill,0.0182,0.0,0.31
+mathematical physics,knowledge,0.0182,0.0,0.31
+develop virtual game engine,skill,0.0182,0.0,0.31
+demonstrate functionality of video games,skill,0.0182,0.0,0.31
+advise on environmental remediation,skill,0.0182,0.0,0.31
+advise on safety improvements,skill,0.0182,0.0,0.31
+online moderation techniques,knowledge,0.0182,0.0,0.31
+tend lathe,skill,0.0182,0.0,0.31
+execute email marketing,skill,0.0182,0.0,0.31
+develop professional network,skill,0.0182,0.0,0.31
+field-programmable gate arrays,knowledge,0.0182,0.0,0.31
+battery management systems,knowledge,0.0182,0.0,0.31
+Solidity,knowledge,0.0182,0.0,0.31
+monitor ICT research,skill,0.0182,0.0,0.31
+design digital call to action,skill,0.0182,0.0,0.31
+mobile marketing,knowledge,0.0182,0.0,0.31
+develop food scanner devices,skill,0.0182,0.0,0.31
+lathe machine parts,knowledge,0.0182,0.0,0.31
+unstructured data,knowledge,0.2182,0.15,0.293
+ICT project management methodologies,knowledge,0.4182,0.3,0.291
+N1QL,knowledge,0.2909,0.4,-0.278
+LINQ,knowledge,0.2909,0.4,-0.278
+SPARQL,knowledge,0.2909,0.4,-0.278
+software anomalies,knowledge,0.3455,0.25,0.276
+Java (computer programming),knowledge,0.4727,0.35,0.268
+PHP,knowledge,0.4727,0.35,0.268
+perform data cleansing,skill,0.1455,0.1,0.265
+manage data,skill,0.1455,0.1,0.265
+keep up with the latest information systems solutions,skill,0.1455,0.1,0.265
+ICT system programming,knowledge,0.2727,0.2,0.255
+Perl,knowledge,0.4,0.3,0.251
+embedded systems,knowledge,0.1455,0.2,-0.246
+AJAX,knowledge,0.4545,0.35,0.232
+cognitive psychology,knowledge,0.1091,0.15,-0.229
+design for organisational complexity,skill,0.2,0.15,0.223
+use query languages,skill,0.2,0.15,0.223
+LDAP,knowledge,0.2727,0.35,-0.215
+MDX,knowledge,0.2727,0.35,-0.215
+XQuery,knowledge,0.2727,0.35,-0.215
+give live presentation,skill,0.0727,0.05,0.205
+ICT architectural frameworks,knowledge,0.0727,0.05,0.205
+WordPress,knowledge,0.0727,0.05,0.205
+define integration strategy,skill,0.0727,0.05,0.205
+deploy ICT systems,skill,0.0727,0.05,0.205
+IBM WebSphere,knowledge,0.0727,0.05,0.205
+manage staff,skill,0.0727,0.1,-0.201
+attend to ICT systems quality,skill,0.0727,0.1,-0.201
+protect ICT devices,skill,0.0727,0.1,-0.201
+apply reverse engineering,skill,0.0727,0.1,-0.201
+improve business processes,skill,0.0727,0.1,-0.201
+manage ICT legacy implication,skill,0.0727,0.1,-0.201
+perform project management,skill,0.2364,0.3,-0.201
+develop creative ideas,skill,0.2545,0.2,0.197
+service-oriented modelling,knowledge,0.1273,0.1,0.167
+integrate ICT data,skill,0.1273,0.1,0.167
+conduct ICT code review,skill,0.1273,0.1,0.167
+CoffeeScript,knowledge,0.2909,0.35,-0.16
+provide ICT consulting advice,skill,0.2909,0.35,-0.16
+Erlang,knowledge,0.2909,0.35,-0.16
+Smalltalk (computer programming),knowledge,0.2909,0.35,-0.16
+ASP.NET,knowledge,0.4182,0.35,0.157
+Scala,knowledge,0.4182,0.35,0.157
+Ruby (computer programming),knowledge,0.4182,0.35,0.157
+provide cost benefit analysis reports,skill,0.1636,0.2,-0.157
+Python (computer programming),knowledge,0.4727,0.4,0.15
+design process,skill,0.1818,0.15,0.148
+develop with cloud services,skill,0.1818,0.15,0.148
+optimise choice of ICT solution,skill,0.1818,0.15,0.148
+manage ICT change request process,skill,0.0364,0.05,-0.147
+project management,knowledge,0.0364,0.05,-0.147
+troubleshoot,skill,0.0364,0.05,-0.147
+conduct impact evaluation of ICT processes on business,skill,0.0364,0.05,-0.147
+copyright legislation,knowledge,0.0364,0.05,-0.147
+web programming,knowledge,0.2545,0.3,-0.139
+integrate system components,skill,0.3455,0.4,-0.129
+perform data mining,skill,0.1273,0.15,-0.121
+manage changes in ICT system,skill,0.1273,0.15,-0.121
+define technology strategy,skill,0.1273,0.15,-0.121
+Scratch (computer programming),knowledge,0.4,0.35,0.118
+R,knowledge,0.4,0.35,0.118
+Lisp,knowledge,0.4,0.35,0.118
+C#,knowledge,0.4,0.35,0.118
+OpenEdge Advanced Business Language,knowledge,0.4,0.35,0.118
+Assembly (computer programming),knowledge,0.4,0.35,0.118
+Pascal (computer programming),knowledge,0.4,0.35,0.118
+MATLAB,knowledge,0.4,0.35,0.118
+Swift (computer programming),knowledge,0.4,0.35,0.118
+Common Lisp,knowledge,0.4,0.35,0.118
+Groovy,knowledge,0.4,0.35,0.118
+TypeScript,knowledge,0.4,0.35,0.118
+ML (computer programming),knowledge,0.4,0.35,0.118
+Prolog (computer programming),knowledge,0.4,0.35,0.118
+Objective-C,knowledge,0.4,0.35,0.118
+SAP R3,knowledge,0.4,0.35,0.118
+SAS language,knowledge,0.4,0.35,0.118
+Visual Basic,knowledge,0.4,0.35,0.118
+Haskell,knowledge,0.4,0.35,0.118
+COBOL,knowledge,0.4,0.35,0.118
+use an application-specific interface,skill,0.6182,0.55,0.108
+collect customer feedback on applications,skill,0.3091,0.35,-0.108
+use markup languages,skill,0.2727,0.3,-0.081
+systems development life-cycle,knowledge,0.4364,0.4,0.078
+VBScript,knowledge,0.3818,0.35,0.077
+APL,knowledge,0.3818,0.35,0.077
+create data models,skill,0.1818,0.2,-0.076
+data science,knowledge,0.1818,0.2,-0.076
+system design,knowledge,0.1818,0.2,-0.076
+data models,knowledge,0.1818,0.2,-0.076
+build business relationships,skill,0.3273,0.3,0.075
+legal requirements of ICT products,knowledge,0.2727,0.25,0.073
+digital systems,knowledge,0.4182,0.45,-0.066
+ensure compliance with legal requirements,skill,0.0909,0.1,-0.063
+ICT accessibility standards,knowledge,0.0909,0.1,-0.063
+manage ICT data architecture,skill,0.0909,0.1,-0.063
+provide user documentation,skill,0.0909,0.1,-0.063
+monitor technology trends,skill,0.1091,0.1,0.059
+analyse business processes,skill,0.1091,0.1,0.059
+principles of artificial intelligence,knowledge,0.1091,0.1,0.059
+define technical requirements,skill,0.5636,0.6,-0.058
+SQL,knowledge,0.0545,0.05,0.044
+ICT network simulation,knowledge,0.0545,0.05,0.044
+Vagrant,knowledge,0.0545,0.05,0.044
+defence standard procedures,knowledge,0.0545,0.05,0.044
+hardware platforms,knowledge,0.0545,0.05,0.044
+mobile device software frameworks,knowledge,0.0545,0.05,0.044
+Ajax Framework,knowledge,0.0545,0.05,0.044
+control objectives for information and related technology,knowledge,0.0545,0.05,0.044
+C++,knowledge,0.4182,0.4,0.04
+computer programming,knowledge,0.7273,0.7,0.036
+Microsoft Visual C++,knowledge,0.3636,0.35,0.034
+ABAP,knowledge,0.3636,0.35,0.034
+execute software tests,skill,0.2909,0.3,-0.026
+information architecture,knowledge,0.1455,0.15,-0.023
+software components libraries,knowledge,0.1455,0.15,-0.023
+implement cloud security and compliance,skill,0.1455,0.15,-0.023
+ICT system integration,knowledge,0.2,0.2,0.0
+automate cloud tasks,skill,0.2,0.2,0.0

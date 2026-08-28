@@ -1,0 +1,45 @@
+{
+  "0_retrieved": 175,
+  "1_after_exact_dedup": 167,
+  "2_after_near_dedup": 154,
+  "3_after_min_content": 154,
+  "4_after_oos_screen": 77,
+  "4_oos_breakdown": {
+    "243/122 sales & marketing": 36,
+    "241/331/121 finance, HR, admin": 17,
+    "422/524 clerical & service": 12,
+    "133/122 ICT & project management": 7,
+    "351 ICT technicians": 4,
+    "other ISCO major groups": 1
+  },
+  "5_after_ict_evidence": 53,
+  "5_scope_basis": {
+    "body+title": 23,
+    "title": 22,
+    "body": 8
+  },
+  "6_both_labellers_committed": 11,
+  "6_agreed": 10,
+  "6_disagreed": 1,
+  "6_title_only": 36,
+  "6_body_only": 2,
+  "6_neither": 4,
+  "7_cohens_kappa": 0.8136,
+  "7_percent_agreement": 0.9091,
+  "7_labelled": 47,
+  "7_class_balance": {
+    "252": 24,
+    "251": 23
+  },
+  "8_final_rows": 53,
+  "9_three_class": {
+    "n": 124,
+    "balance": {
+      "OOS": 77,
+      "252": 24,
+      "251": 23
+    },
+    "majority_rate": 0.6209677419354839,
+    "employers": 30
+  }
+}

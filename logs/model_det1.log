@@ -1,0 +1,157 @@
+dataset          : 49 in-scope postings
+labelled         : 44  {'251': 24, '252': 20}
+employers        : 21
+corroborated by B: 9
+label provenance : {'title_label_body_abstained': 34, 'title_label_body_agreed': 9, 'title_label_body_disagreed': 1}
+
+ESCO gazetteer rule (the labelling rule itself, scored on its own labels): acc=1.000 MCC=1.000
+  -- this is near-perfect by construction and is reported only to make the circularity explicit
+
+==============================================================================
+E1  Repeated grouped cross-validation
+==============================================================================
+  repeat 1/5 done (StratifiedGroupKFold(employer))
+  repeat 2/5 done (StratifiedGroupKFold(employer))
+  repeat 3/5 done (StratifiedGroupKFold(employer))
+  repeat 4/5 done (StratifiedGroupKFold(employer))
+  repeat 5/5 done (StratifiedGroupKFold(employer))
+
+  pooled out-of-fold results (sorted by MCC)
+  view        model         acc  bal.acc  macroF1    MCC          MCC 95% CI
+  title       linsvm      0.795    0.790    0.792  0.586  [+0.355, +0.780]
+  title       logreg      0.777    0.765    0.768  0.557  [+0.326, +0.772]
+  body_svd    logreg      0.718    0.713    0.714  0.429  [+0.182, +0.665]
+  body        logreg      0.714    0.709    0.710  0.421  [+0.169, +0.661]
+  body        linsvm      0.709    0.707    0.707  0.413  [+0.164, +0.642]
+  body_svd    linsvm      0.709    0.707    0.707  0.413  [+0.164, +0.642]
+  title+esco  linsvm      0.691    0.695    0.691  0.389  [+0.133, +0.629]
+  all         linsvm      0.682    0.683    0.681  0.365  [+0.122, +0.599]
+  title+esco  logreg      0.673    0.675    0.672  0.349  [+0.080, +0.593]
+  all         logreg      0.668    0.670    0.668  0.339  [+0.068, +0.581]
+  spans       logreg      0.627    0.635    0.627  0.272  [+0.024, +0.513]
+  title       xgboost     0.636    0.619    0.613  0.259  [+0.009, +0.512]
+  body_svd    xgboost     0.632    0.615    0.609  0.249  [+0.049, +0.444]
+  svd+esco    xgboost     0.632    0.617    0.613  0.249  [+0.037, +0.450]
+  spans       linsvm      0.623    0.624    0.622  0.247  [-0.006, +0.492]
+  body        xgboost     0.614    0.596    0.588  0.209  [-0.000, +0.418]
+  spans+esco  linsvm      0.600    0.598    0.598  0.196  [-0.077, +0.439]
+  spans+esco  logreg      0.595    0.596    0.594  0.191  [-0.080, +0.445]
+  title+esco  xgboost     0.600    0.593    0.592  0.187  [-0.077, +0.445]
+  body+esco   xgboost     0.600    0.582    0.572  0.179  [-0.038, +0.394]
+  svd+esco    linsvm      0.591    0.589    0.589  0.178  [-0.079, +0.416]
+  body+esco   linsvm      0.591    0.589    0.589  0.178  [-0.079, +0.416]
+  body+esco   logreg      0.586    0.586    0.585  0.171  [-0.103, +0.427]
+  svd+esco    logreg      0.586    0.586    0.585  0.171  [-0.103, +0.427]
+  all         xgboost     0.591    0.573    0.565  0.159  [-0.040, +0.359]
+  spans       xgboost     0.577    0.577    0.576  0.154  [-0.103, +0.391]
+  esco        linsvm      0.568    0.568    0.567  0.136  [-0.113, +0.376]
+  esco        xgboost     0.559    0.555    0.555  0.110  [-0.126, +0.363]
+  spans+esco  xgboost     0.555    0.552    0.552  0.103  [-0.155, +0.346]
+  esco        logreg      0.541    0.544    0.541  0.088  [-0.180, +0.352]
+  title       majority    0.545    0.500    0.353  0.000  [+0.000, +0.000]
+
+==============================================================================
+E2  Label-validity checks
+==============================================================================
+  (a) leakage negative control
+      title view (label source visible) : acc=0.636 MCC=0.259
+      body+esco  (title masked)         : acc=0.600 MCC=0.179
+      inflation attributable to leakage : +0.036 accuracy, +0.080 MCC
+
+  (b) corroborated subset (title label supported by ESCO skill evidence)
+      only 9 rows / 2 class(es) — not evaluated
+
+==============================================================================
+E3  Abstention: accuracy as a function of coverage
+==============================================================================
+  coverage 100%  n=220   accuracy=0.600  (abstain below confidence 0.003)
+  coverage  95%  n=209   accuracy=0.603  (abstain below confidence 0.053)
+  coverage  90%  n=198   accuracy=0.611  (abstain below confidence 0.117)
+  coverage  80%  n=176   accuracy=0.614  (abstain below confidence 0.205)
+  coverage  70%  n=154   accuracy=0.623  (abstain below confidence 0.309)
+  coverage  60%  n=132   accuracy=0.629  (abstain below confidence 0.419)
+  coverage  50%  n=110   accuracy=0.655  (abstain below confidence 0.523)
+
+==============================================================================
+E4  Feature importance (body+esco)
+==============================================================================
+  0.0774  ->251  body::close
+  0.0590  ->252  body::email
+  0.0525  ->251  body::people
+  0.0524  ->252  body::identify
+  0.0506  ->251  body::shape
+  0.0462  ->252  body::quality
+  0.0442  ->252  body::simple
+  0.0366  ->252  body::better
+  0.0302  ->252  body::qualified
+  0.0289  ->252  body::initiatives
+  0.0289  ->252  body::law
+  0.0284  ->252  body::documentation
+  0.0266  ->251  body::diverse
+  0.0238  ->252  body::project
+  0.0205  ->252  body::analytical
+  0.0200  ->251  body::tech
+  0.0180  ->252  body::decisions
+  0.0166  ->252  body::partners
+  0.0160  ->252  body::accuracy
+  0.0149  ->252  body::strong
+  0.0143  ->252  body::years experience
+  0.0122  ->251  body::platform
+  0.0116  ->252  body::analyze
+  0.0110  ->251  body::microsoft
+  0.0107  ->252  body::personal
+
+==============================================================================
+E5  Statistical power
+==============================================================================
+  n=18   accuracy=0.700 (sd 0.156)
+  n=26   accuracy=0.685 (sd 0.051)
+  n=35   accuracy=0.669 (sd 0.056)
+  n=44   accuracy=0.668 (sd 0.053)
+
+  majority-class rate on this corpus: 0.545
+  n required to show accuracy exceeds the majority rate (two-sided, alpha=0.05, power=0.80):
+    accuracy 0.60  ->  n = 1290
+    accuracy 0.62  ->  n = 686
+    accuracy 0.65  ->  n = 345
+    accuracy 0.70  ->  n = 154
+    accuracy 0.75  ->  n = 85
+    accuracy 0.80  ->  n = 53
+    accuracy 0.85  ->  n = 35
+    accuracy 0.90  ->  n = 24
+
+==============================================================================
+Leakage-free view x model grid  (EXPLORATORY — does not set the headline)
+==============================================================================
+  view        model         acc  bal.acc     MCC  features          MCC 95% CI
+  body_svd    logreg      0.718    0.713   0.429            [+0.182, +0.665]
+  body        logreg      0.714    0.709   0.421            [+0.169, +0.661]
+  body        linsvm      0.709    0.707   0.413            [+0.164, +0.642]
+  body_svd    linsvm      0.709    0.707   0.413            [+0.164, +0.642]
+  spans       logreg      0.627    0.635   0.272            [+0.024, +0.513]
+  body_svd    xgboost     0.632    0.615   0.249            [+0.049, +0.444]
+  svd+esco    xgboost     0.632    0.617   0.249            [+0.037, +0.450]
+  spans       linsvm      0.623    0.624   0.247            [-0.006, +0.492]
+  body        xgboost     0.614    0.596   0.209            [-0.000, +0.418]
+  spans+esco  linsvm      0.600    0.598   0.196            [-0.077, +0.439]
+  spans+esco  logreg      0.595    0.596   0.191            [-0.080, +0.445]
+  body+esco   xgboost     0.600    0.582   0.179            [-0.038, +0.394]
+  svd+esco    linsvm      0.591    0.589   0.178            [-0.079, +0.416]
+  body+esco   linsvm      0.591    0.589   0.178            [-0.079, +0.416]
+  body+esco   logreg      0.586    0.586   0.171            [-0.103, +0.427]
+  svd+esco    logreg      0.586    0.586   0.171            [-0.103, +0.427]
+  spans       xgboost     0.577    0.577   0.154            [-0.103, +0.391]
+  esco        linsvm      0.568    0.568   0.136            [-0.113, +0.376]
+  esco        xgboost     0.559    0.555   0.110            [-0.126, +0.363]
+  spans+esco  xgboost     0.555    0.552   0.103            [-0.155, +0.346]
+  esco        logreg      0.541    0.544   0.088            [-0.180, +0.352]
+
+  best leakage-free: body_svd/logreg MCC=0.429 [+0.182, +0.665]
+  MCC interval excludes zero: YES
+  NOTE: exploratory. The headline remains body+esco/xgboost as pre-registered.
+
+confusion matrix (body+esco, xgboost, pooled OOF):
+[[94 26]
+ [62 38]]
+
+results -> K:\Users\User\Downloads\CSRP Proj\results

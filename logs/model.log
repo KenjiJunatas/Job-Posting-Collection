@@ -1,0 +1,112 @@
+dataset          : 50 in-scope postings
+labelled         : 45  {'251': 24, '252': 21}
+employers        : 22
+corroborated by B: 9
+label provenance : {'title_label_body_abstained': 35, 'title_label_body_agreed': 9, 'title_label_body_disagreed': 1}
+
+ESCO gazetteer rule (the labelling rule itself, scored on its own labels): acc=1.000 MCC=1.000
+  -- this is near-perfect by construction and is reported only to make the circularity explicit
+
+==============================================================================
+E1  Repeated grouped cross-validation
+==============================================================================
+  repeat 1/5 done (StratifiedGroupKFold(employer))
+  repeat 2/5 done (StratifiedGroupKFold(employer))
+  repeat 3/5 done (StratifiedGroupKFold(employer))
+  repeat 4/5 done (StratifiedGroupKFold(employer))
+  repeat 5/5 done (StratifiedGroupKFold(employer))
+
+  pooled out-of-fold results (sorted by MCC)
+  view        model         acc  bal.acc  macroF1    MCC          MCC 95% CI
+  title       linsvm      0.782    0.780    0.780  0.562  [+0.448, +0.664]
+  title       logreg      0.773    0.768    0.769  0.546  [+0.431, +0.647]
+  body        logreg      0.707    0.711    0.707  0.424  [+0.306, +0.539]
+  body        linsvm      0.689    0.694    0.689  0.390  [+0.269, +0.509]
+  title       xgboost     0.662    0.651    0.647  0.322  [+0.198, +0.445]
+  all         logreg      0.649    0.652    0.649  0.304  [+0.179, +0.425]
+  all         linsvm      0.644    0.649    0.644  0.301  [+0.168, +0.425]
+  title+esco  logreg      0.640    0.645    0.640  0.291  [+0.162, +0.417]
+  title+esco  linsvm      0.631    0.636    0.631  0.275  [+0.145, +0.396]
+  title+esco  xgboost     0.596    0.588    0.586  0.181  [+0.052, +0.310]
+  body+esco   linsvm      0.582    0.585    0.582  0.169  [+0.034, +0.298]
+  esco        xgboost     0.582    0.578    0.578  0.157  [+0.018, +0.278]
+  body+esco   logreg      0.569    0.569    0.568  0.138  [+0.011, +0.265]
+  body        xgboost     0.556    0.548    0.545  0.098  [-0.032, +0.236]
+  esco        logreg      0.533    0.535    0.533  0.069  [-0.068, +0.196]
+  all         xgboost     0.533    0.526    0.524  0.054  [-0.079, +0.184]
+  body+esco   xgboost     0.533    0.524    0.520  0.051  [-0.081, +0.191]
+  esco        linsvm      0.507    0.510    0.507  0.019  [-0.115, +0.156]
+  title       majority    0.533    0.500    0.348  0.000  [+0.000, +0.000]
+
+==============================================================================
+E2  Label-validity checks
+==============================================================================
+  (a) leakage negative control
+      title view (label source visible) : acc=0.662 MCC=0.322
+      body+esco  (title masked)         : acc=0.533 MCC=0.051
+      inflation attributable to leakage : +0.129 accuracy, +0.272 MCC
+
+  (b) corroborated subset (title label supported by ESCO skill evidence)
+      only 9 rows / 2 class(es) — not evaluated
+
+==============================================================================
+E3  Abstention: accuracy as a function of coverage
+==============================================================================
+  coverage 100%  n=225   accuracy=0.533  (abstain below confidence 0.001)
+  coverage  95%  n=214   accuracy=0.542  (abstain below confidence 0.035)
+  coverage  90%  n=202   accuracy=0.540  (abstain below confidence 0.072)
+  coverage  80%  n=180   accuracy=0.544  (abstain below confidence 0.150)
+  coverage  70%  n=158   accuracy=0.532  (abstain below confidence 0.243)
+  coverage  60%  n=135   accuracy=0.548  (abstain below confidence 0.341)
+  coverage  50%  n=112   accuracy=0.562  (abstain below confidence 0.454)
+
+==============================================================================
+E4  Feature importance (body+esco)
+==============================================================================
+  0.0557  ->252  body::appropriate
+  0.0412  ->252  body::professional
+  0.0387  ->252  body::law
+  0.0351  ->251  body::fastest
+  0.0335  ->251  body::great
+  0.0323  ->251  body::microsoft
+  0.0312  ->251  body::good
+  0.0296  ->252  body::field
+  0.0281  ->252  body::documentation
+  0.0262  ->252  body::leader
+  0.0255  ->252  body::leadership
+  0.0240  ->252  body::identify
+  0.0232  ->252  body::qualified
+  0.0229  ->252  body::schedule
+  0.0218  ->252  body::years experience
+  0.0213  ->251  body::close
+  0.0212  ->251  body::shape
+  0.0211  ->252  body::email
+  0.0211  ->252  body::accuracy
+  0.0205  ->252  body::employer
+  0.0201  ->251  body::platform
+  0.0179  ->252  body::ensuring
+  0.0172  ->252  body::analytical
+  0.0167  ->251  body::cloud
+  0.0146  ->252  body::standards
+
+==============================================================================
+E5  Statistical power
+==============================================================================
+  n=18   accuracy=0.456 (sd 0.082)
+  n=27   accuracy=0.667 (sd 0.078)
+  n=36   accuracy=0.628 (sd 0.094)
+  n=45   accuracy=0.680 (sd 0.023)
+
+  majority-class rate on this corpus: 0.533
+  n required to show accuracy exceeds the majority rate (two-sided, alpha=0.05, power=0.80):
+    accuracy 0.70  ->  n = 133
+    accuracy 0.75  ->  n = 76
+    accuracy 0.80  ->  n = 48
+    accuracy 0.85  ->  n = 33
+    accuracy 0.90  ->  n = 23
+
+confusion matrix (body+esco, xgboost, pooled OOF):
+[[79 41]
+ [64 41]]
+
+results -> K:\Users\User\Downloads\CSRP Proj\results

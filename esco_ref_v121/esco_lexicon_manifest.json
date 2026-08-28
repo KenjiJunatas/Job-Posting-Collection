@@ -1,0 +1,12 @@
+{
+  "esco_version": "v1.2.1",
+  "retrieved": "2026-08-26",
+  "n_skills": 881,
+  "n_surface_forms": 4361,
+  "n_alternative_labels": 3480,
+  "occupations_walked": {
+    "251": 55,
+    "252": 20
+  },
+  "licence": "Commission Decision 2011/833/EU (CC BY 4.0)"
+}

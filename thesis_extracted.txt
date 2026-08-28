@@ -1,0 +1,534 @@
+
+
+
+
+In Partial Fulfillment of the Requirements for the Degree Bachelor of Science in Computer Science
+
+
+
+
+Chuyat, Sunshine B.
+Hines, Sophia Nicole C.
+Junatas, Jamir Kenji L.
+Rellora, Ivan Paul A.
+
+
+
+
+
+
+
+Adamson University
+College of Computing and Information Technology
+Computer Science Department
+
+
+May 17, 2026
+
+
+
+
+Chapter I.
+THE PROBLEM AND ITS BACKGROUND
+Project Context
+
+The Philippine Information Technology and Business Process Management (IT-BPM) sector remains one of the country’s major employment-generating and export-oriented industries. It supports a broad range of digital and business service functions, including software development, application support, customer experience management, data services, information technology support, cybersecurity, infrastructure management, finance and accounting services, and knowledge process outsourcing. As digital transformation and artificial intelligence continue to reshape the global service economy, the nature of work within the Philippine IT-BPM sector is also changing. Employers increasingly require workers who possess technical skills, digital competencies, analytical thinking, and adaptability to new technologies [1], [2].
+Artificial intelligence and automation have intensified the need to understand the occupational structure and skill requirements of the IT-BPM labor market. Recent studies on artificial intelligence and the Philippine labor market emphasize that technological transformation may affect workers differently depending on their occupations, tasks, education, and exposure to digital tools [2]. In the IT-BPM sector, this transformation does not simply eliminate work; it also changes the types of roles, skills, and competencies demanded by employers. For this reason, data-driven analysis of job vacancies can provide useful insights into how the labor market is evolving and what types of ICT professional roles are currently being demanded.
+Online job postings have become an important source of labor-market data because they contain timely and detailed descriptions of employer needs. Unlike traditional labor-market statistics, which are often published periodically and at aggregated levels, online job postings reflect current employer demand at the level of actual vacancies. These postings commonly include job titles, required skills, responsibilities, qualifications, tools, technologies, work arrangements, and employment locations. Prior literature has shown that online job postings can be transformed into labor-market intelligence when collected and processed through systematic methods such as source selection, data extraction, cleansing, normalization, deduplication, natural language processing, and machine learning [3], [4].
+However, using online job postings for labor-market analysis also presents several challenges. Job postings are usually written in unstructured or semi-structured text. Employers may use different job titles for similar roles, combine several responsibilities into one vacancy, or describe technical requirements using inconsistent terms. For example, job postings labeled as “Software Engineer,” “Application Developer,” “Backend Developer,” “Frontend Developer,” “Systems Analyst,” or “Full Stack Developer” may refer to related software-oriented work. Similarly, postings labeled as “Database Administrator,” “Network Engineer,” “Systems Administrator,” “Infrastructure Engineer,” or “Cloud Infrastructure Specialist” may involve database, network, systems, or infrastructure-related professional work. Without a standardized classification approach, it becomes difficult to compare postings, analyze demand, and determine which job titles and skills belong to specific occupational groups.
+Occupational classification systems address this problem by organizing jobs into standardized categories based on their main tasks, duties, and skill requirements. In the Philippine context, the Philippine Standard Occupational Classification (PSOC) serves as the official national occupational classification and is based on the International Standard Classification of Occupations 2008 (ISCO-08), with adaptations for Philippine labor-market conditions [5]. ISCO-08 provides an internationally recognized structure for classifying occupations according to skill level and skill specialization [6]. Within ISCO-08, the Information and Communications Technology Professionals group includes occupational groups such as 251 Software and Applications Developers and Analysts and 252 Database and Network Professionals [6].
+The European Skills, Competences, Qualifications and Occupations (ESCO) framework complements ISCO-08 by linking occupations with skills, competences, and knowledge concepts [7]. ESCO is relevant to computational job-market analysis because it provides structured vocabularies for both occupational concepts and skill concepts. ESCO’s occupation pillar is built on ISCO-08, where ISCO-08 provides the upper levels of the hierarchy and ESCO occupations are located at more detailed levels. Each ESCO occupation is mapped to exactly one ISCO-08 code, making it possible to connect detailed occupation profiles with standardized occupational groups [7]. This structure is useful for the present study because the target occupational labels are based on ISCO-level groups, while the skill features can be informed by ESCO’s skills, competences, and knowledge pillar.
+This study focuses on two selected ICT occupational groups represented within the ESCO/ISCO hierarchy: 251 Software and Applications Developers and Analysts and 252 Database and Network Professionals. These two groups were selected because they are official ICT professional groups that are relevant to Philippine IT-BPM online job postings. Group 251 includes occupations primarily related to software development, application development, systems analysis, web and multimedia development, programming, and software-oriented professional work. Group 252 includes occupations primarily related to database design and administration, systems administration, computer networks, infrastructure environments, and related database or network professional work [6].
+Classifying Philippine IT-BPM online job postings into these two occupational groups is important for several reasons. First, it can help clarify the distinction between software-oriented and database/network-oriented ICT professional roles. Second, it can identify which job title terms and skill features are associated with each occupational group. Third, it can support academic institutions in aligning computing curricula with labor-market signals. Fourth, it can provide a localized baseline for future studies on skills intelligence, occupational mapping, and data-driven workforce analysis in the Philippine IT-BPM sector.
+Machine learning provides a practical approach to this classification problem. Supervised learning can be used to train a model that learns from labeled job postings and predicts whether a new posting belongs to Group 251 or Group 252. In this study, XGBoost is adopted as the primary classification algorithm. XGBoost is a scalable gradient-boosted tree method that has demonstrated strong performance in supervised learning tasks, especially on structured and tabular datasets [8]. It can model nonlinear relationships, handle feature interactions, and provide feature importance outputs that support model interpretability. These characteristics make XGBoost suitable for a classification task that uses job title features and ESCO-based skill features.
+This study therefore proposes an XGBoost-based binary classification framework for Philippine IT-BPM online job postings. By combining taxonomy-based labeling, ESCO-informed skill feature extraction, text preprocessing, and supervised machine learning, the study aims to contribute a technically grounded and locally relevant approach to classifying ICT professional job postings into ESCO/ISCO occupational groups 251 and 252.
+
+Purpose and Description
+
+This study aims to develop a machine-learning-based framework for classifying Philippine IT-BPM online job postings into two selected ESCO/ISCO ICT occupational groups: 251 Software and Applications Developers and Analysts and 252 Database and Network Professionals. The proposed framework will use job title features and ESCO-based skill features as model inputs, while XGBoost will serve as the primary binary classification algorithm.
+The study begins with the collection of publicly accessible Philippine IT-BPM online job postings from bounded and documented sources. These sources may include public company career pages, applicant tracking system-powered job pages, and structured job-board endpoints where publicly available access is allowed. The collected fields will include job title, company name, job location, posting date or retrieval date, job description, responsibilities or duties, qualifications or requirements, skills-related text, and source URL. These fields are necessary for dataset documentation, deduplication, labeling, preprocessing, feature extraction, and model development.
+After data collection, the job postings will undergo text preprocessing. This includes removing duplicate postings, cleaning irrelevant characters, lowercasing text, tokenizing text, removing unnecessary stop words, normalizing job title terms, and standardizing skills-related expressions. Job title and skill-related text will then be transformed into numerical features. Term Frequency-Inverse Document Frequency (TF-IDF) may be used to represent job title and skill text, while ESCO-based skill indicators will be created by matching relevant terms with ESCO skill, competence, and knowledge concepts.
+The target labels will be created using a taxonomy-based labeling scheme. Job postings whose dominant work function involves software development, application development, systems analysis, web development, programming, or related software-oriented professional work will be labeled under Group 251. Job postings whose dominant work function involves database administration, network administration, systems administration, infrastructure management, or related database and network professional work will be labeled under Group 252. Job postings that cannot be confidently mapped to either group will be excluded from the final labeled dataset to preserve classification validity.
+The XGBoost binary classification model will be trained using the extracted job title and ESCO-based skill features. The model will learn patterns that distinguish postings belonging to Group 251 from those belonging to Group 252. Its performance will be evaluated using accuracy, precision, recall, F1-score, and confusion matrix analysis. In addition, feature importance analysis will be used to identify which job title terms and ESCO-based skill features contribute most to the classification decision.
+The intended outcome of this study is a baseline framework that demonstrates how Philippine IT-BPM online job postings can be classified into selected official ICT occupational groups using interpretable data science methods. The study is not intended to replace official occupational coding or expert labor-market classification. Instead, it aims to provide a reproducible and localized machine learning approach that can support occupational analysis, skills intelligence, and future research on Philippine IT-BPM labor-market data.
+
+Statement of the Problem
+
+This study addresses the problem of how Philippine IT-BPM online job postings can be systematically classified into selected official ICT occupational groups represented within the ESCO/ISCO hierarchy using job title features, ESCO-based skill features, and supervised machine learning.
+
+Specifically, this study seeks to answer the following questions:
+What job title terms and ESCO-based skill features can be extracted from publicly accessible Philippine IT-BPM online job postings? 
+How can Philippine IT-BPM online job postings be mapped to selected ESCO/ISCO ICT occupational groups, specifically 251 Software and Applications Developers and Analysts and 252 Database and Network Professionals, using a taxonomy-based labeling approach? 
+How can an XGBoost binary classification model be developed using job title and ESCO-based skill features to classify Philippine IT-BPM online job postings into the selected ESCO/ISCO ICT occupational groups? 
+How well does the XGBoost model perform in terms of accuracy, precision, recall, F1-score, and confusion matrix analysis? 
+What job title terms and ESCO-based skill features appear most important in distinguishing between Group 251 and Group 252 job postings?
+
+Objectives of the Study
+
+General Objective
+The general objective of this study is to develop an XGBoost-based binary classification model that classifies Philippine IT-BPM online job postings into selected ESCO/ISCO ICT occupational groups, specifically 251 Software and Applications Developers and Analysts and 252 Database and Network Professionals, using job title and ESCO-based skill features.
+Specific Objectives
+Specifically, this study aims:
+To collect a bounded dataset of publicly accessible Philippine IT-BPM online job postings that can be mapped to selected ICT professional occupational groups. 
+To preprocess job titles and job-posting text and extract relevant job title and ESCO-based skill features using natural language processing techniques. 
+To develop a taxonomy-based labeling scheme based on selected ESCO/ISCO ICT occupational groups, specifically 251 Software and Applications Developers and Analysts and 252 Database and Network Professionals. 
+To train and test an XGBoost binary classification model for classifying job postings into the selected ESCO/ISCO ICT occupational groups. 
+To evaluate the model using accuracy, precision, recall, F1-score, and confusion matrix analysis. 
+To identify the most important job title and ESCO-based skill features associated with each selected ESCO/ISCO ICT occupational group.
+
+
+1.5 Significance of the Study
+
+This study is significant to students, job seekers, academic institutions, labor-market researchers, workforce development stakeholders, and future computing researchers.
+For students and job seekers, the study may provide a clearer understanding of how Philippine IT-BPM job postings can be grouped into official ICT occupational categories. By identifying job title terms and ESCO-based skill features associated with Group 251 and Group 252, the study can help students and early-career professionals better understand the distinction between software-oriented roles and database or network-oriented roles. This can support career planning, skills development, and job-search preparation.
+For academic institutions, the study may support curriculum review and alignment with labor-market signals. Computing programs need to remain responsive to changing employer requirements, especially in fields such as software development, database management, networking, cloud infrastructure, and systems administration. The findings may provide evidence on which skills and job title patterns frequently appear in Philippine IT-BPM postings, helping academic institutions evaluate whether course offerings and learning outcomes remain aligned with occupational demand.
+For labor-market researchers, the study may provide a localized example of how online job postings can be transformed into structured occupational information. Labor-market intelligence often requires converting unstructured vacancy text into standardized categories and measurable indicators. This study contributes to that process by demonstrating a taxonomy-based classification approach using ESCO/ISCO occupational groups and ESCO-based skill features.
+For IT-BPM stakeholders and workforce development organizations, the study may provide insight into the skills and job-title patterns that distinguish selected ICT professional roles. Although the scope is limited to two occupational groups, the framework can serve as a starting point for broader job-market analytics involving other ICT occupations, non-ICT roles, or more detailed occupational classifications.
+From a computing perspective, the study contributes to the application of natural language processing, feature extraction, taxonomy-based labeling, supervised machine learning, and model interpretability in a real-world data science problem. The use of XGBoost allows the study to balance predictive performance with interpretability, while the use of ESCO/ISCO strengthens the standardization of occupational labels and skill features.
+The study is also aligned with selected United Nations Sustainable Development Goals. It supports SDG 4, Quality Education, by producing findings that may help align computing education with labor-market needs. It supports SDG 8, Decent Work and Economic Growth, by contributing to skills intelligence and occupational understanding in the Philippine IT-BPM sector. It supports SDG 9, Industry, Innovation, and Infrastructure, by applying data science and machine learning methods to support labor-market analysis and workforce development.
+
+
+1.6 Scope and Limitation
+This study will focus on publicly accessible Philippine IT-BPM online job postings that can be mapped to two selected ESCO/ISCO ICT occupational groups: 251 Software and Applications Developers and Analysts and 252 Database and Network Professionals. The study will use job title features and ESCO-based skill features as the primary inputs for binary classification.
+The dataset will be limited to job postings collected from selected public online sources within a defined sampling period. These sources may include company career pages, applicant tracking system-powered pages, and structured job-board endpoints where access is publicly available and ethically permissible. The study will not collect private recruitment data, restricted platform data, applicant information, or personally identifiable information from job seekers.
+The collected fields will be limited to job-posting information such as job title, company name, job location, posting date or retrieval date, job description, responsibilities or duties, qualifications or requirements, skills-related text, and source URL. Company name, job location, posting date, retrieval date, and source URL will primarily be used for documentation, deduplication, traceability, and contextual analysis. These fields will not be used as predictive features unless explicitly justified during experimentation.
+The classification scope is limited to two ICT professional occupational groups. Job postings outside these two groups, such as general customer service, business-process operations, sales, finance, human resources, and non-ICT administrative roles, will be excluded from the final labeled dataset. ICT postings that are primarily classified under other occupational groups, such as ICT user support technician, helpdesk support, service desk support, customer technical support, and other technician-level roles, will also be excluded unless their dominant work function clearly corresponds to Group 251 or Group 252.
+The study will focus on job title and ESCO-based skill features rather than full semantic modeling of all job-posting content. Responsibilities and qualifications may be used to support labeling and skill extraction, but the final model is intended as a baseline classification framework rather than a complete replacement for expert occupational coding.
+The study will use XGBoost as the primary classification algorithm. It will not exhaustively compare all possible machine learning, deep learning, or large language model approaches. While transformer-based language models may offer strong performance in text classification, they often require larger datasets, greater computational resources, and more complex preprocessing and tuning. XGBoost is selected because it is computationally efficient, suitable for structured feature vectors, and capable of producing interpretable feature importance outputs.
+The study may be limited by the quality and consistency of online job postings. Some postings may contain incomplete descriptions, vague responsibilities, overlapping occupational functions, or inconsistent skill terms. To reduce this limitation, a labeling codebook will be developed, and ambiguous postings will be reviewed based on dominant work function. However, some degree of classification uncertainty may remain.
+
+1.7 Conceptual Framework
+
+The conceptual framework of this study follows a data science pipeline for taxonomy-based occupational classification. It begins with the collection of publicly accessible Philippine IT-BPM online job postings and ends with the classification of each valid posting into one of two ESCO/ISCO ICT occupational groups.
+The first component is data collection. Publicly accessible job postings will be collected from selected online sources. The collected data will include job title, company name, location, posting date or retrieval date, job description, responsibilities or duties, qualifications or requirements, skills-related text, and source URL.
+The second component is data preprocessing. Raw job-posting data will be cleaned, duplicates will be removed, and relevant text fields will be standardized. Job title and skills-related text will be normalized through lowercasing, tokenization, removal of unnecessary characters, and standardization of common technical terms.
+The third component is taxonomy-based labeling. Each job posting will be assigned to either Group 251 or Group 252 based on the dominant occupational function. A labeling codebook will guide the mapping process. Group 251 will represent software and applications developers and analysts, while Group 252 will represent database and network professionals.
+The fourth component is feature extraction. Job title terms and skills-related text will be converted into numerical features. TF-IDF will be used to represent relevant text terms, while ESCO-based skill indicators will be generated through skill-term matching and taxonomy-informed feature construction.
+The fifth component is model development. An XGBoost binary classifier will be trained using the extracted features and corresponding occupational group labels. The model will learn patterns that distinguish Group 251 postings from Group 252 postings.
+The sixth component is model evaluation and interpretation. The trained model will be evaluated using accuracy, precision, recall, F1-score, and confusion matrix analysis. Feature importance will also be analyzed to determine which job title terms and ESCO-based skill features contribute most to the classification result.
+1.8 Operational Definition of Terms
+
+Binary Classification — A supervised machine learning task in which each data instance is assigned to one of two possible classes. In this study, the two classes are ESCO/ISCO Group 251 and Group 252.
+Confusion Matrix — A table used to evaluate classification performance by showing correct and incorrect predictions for each class.
+Database and Network Professionals — The ICT occupational group identified as ISCO-08 Group 252. In this study, it refers to job postings primarily involving database design, database administration, network administration, systems administration, infrastructure management, and related professional functions.
+ESCO — The European Skills, Competences, Qualifications and Occupations framework. In this study, ESCO is used as a structured reference for occupation and skill concepts.
+ESCO-Based Skill Features — Machine-readable features derived from skill, competence, and knowledge concepts associated with ESCO. In this study, these features support the classification of job postings into Group 251 or Group 252.
+Feature Extraction — The process of converting raw job title and skills-related text into structured variables that can be used by a machine learning model.
+F1-Score — A classification metric that combines precision and recall into a single measure. It is useful when a balance between false positives and false negatives is needed.
+Information Technology and Business Process Management (IT-BPM) — A sector that includes information technology services, business process outsourcing, knowledge process outsourcing, software services, and related digital service functions.
+ISCO-08 — The International Standard Classification of Occupations 2008. In this study, ISCO-08 provides the occupational group structure for labels 251 and 252.
+Job Posting — An online vacancy advertisement containing information about a job role, including title, duties, qualifications, and required skills.
+Job Title Features — Terms or patterns extracted from job titles and converted into model input variables.
+Natural Language Processing — A field of computing that enables the processing and analysis of human language text. In this study, NLP techniques are used to clean and transform job-posting text.
+Occupational Classification — The process of assigning jobs or job postings to standardized occupational groups based on their main tasks and duties.
+Precision — A classification metric that measures how many job postings predicted under a specific occupational group were correctly classified.
+Recall — A classification metric that measures how many actual job postings from a specific occupational group were correctly identified by the model.
+Software and Applications Developers and Analysts — The ICT occupational group identified as ISCO-08 Group 251. In this study, it refers to job postings primarily involving software development, application development, systems analysis, programming, web development, and related professional functions.
+Term Frequency-Inverse Document Frequency (TF-IDF) — A text representation technique that assigns weight to terms based on their frequency in a document and their relative rarity across the dataset.
+XGBoost — Extreme Gradient Boosting, a scalable gradient-boosted decision tree algorithm used in this study for binary classification of job postings.
+
+
+Chapter II.
+REVIEW OF RELATED LITERATURE AND STUDIES
+2.1 Online Job Postings as Labor-Market Intelligence
+Online job postings have become an important source of labor-market intelligence because they provide timely and detailed information on employer demand. These postings usually contain job titles, job descriptions, responsibilities, qualifications, technical tools, required competencies, salary indicators, work arrangements, and location details. Unlike conventional labor statistics, which are often released periodically and at aggregated levels, online job postings provide vacancy-level information that can be analyzed to understand current occupational and skills demand.
+Tzimas et al. [3] presented a comprehensive methodology for transforming online job postings into labor-market intelligence. Their study emphasized that online job postings must undergo systematic processing before they can generate useful insights. Their proposed process includes data source selection, data extraction, data cleansing, normalization, deduplication, and information extraction using natural language processing and machine learning. This is relevant to the present study because the proposed framework also begins with raw online job postings and converts them into structured occupational and skill features for classification.
+Rahhal et al. [4] surveyed data science applications and techniques for job-market analysis. Their study discussed how online job data can support tasks such as skills extraction, job recommendation, salary analysis, occupational classification, and labor-market forecasting. They emphasized that job-market analysis is an interdisciplinary area involving data mining, natural language processing, machine learning, and labor-market research. The present study builds on this direction by applying data science techniques to classify Philippine IT-BPM online job postings into selected ICT occupational groups.
+Kureková et al. [9] examined the methodological value of online vacancies and web surveys for labor-market analysis. They argued that online vacancy data can provide useful and timely insights, but researchers must be careful about source bias, representativeness, and data quality. Online postings may not represent the entire labor market, and some industries or employers may be more likely to advertise online than others. This limitation is relevant to the present study because the dataset will be limited to publicly accessible Philippine IT-BPM postings from selected sources. Therefore, the study does not claim to represent the entire Philippine labor market but instead focuses on a bounded and documented dataset.
+The use of online job postings is also valuable for workforce development and curriculum alignment. Job postings contain employer-specified skills and tools, allowing researchers to examine whether educational programs reflect current labor-market needs. In computing-related fields, this is particularly important because technologies, frameworks, programming languages, platforms, and infrastructure tools evolve quickly. By analyzing job title and skill features from Philippine IT-BPM postings, the present study may provide evidence on the kinds of skills associated with software development, database administration, network administration, and systems-related professional work.
+Despite their usefulness, online job postings present several technical challenges. They are often unstructured, inconsistent, duplicated across platforms, and written with varying levels of detail. Employers may use different titles for similar roles or use broad titles that do not clearly indicate the occupational group. For example, the title “Systems Engineer” may refer to software systems design in one company and infrastructure administration in another. Similarly, “Technology Analyst” may involve software development, systems support, data analysis, or infrastructure monitoring depending on the posting. This complexity justifies the need for a taxonomy-based labeling codebook and a machine learning model that uses both job title and skill features.
+The present study applies online job-posting analysis to a specific Philippine IT-BPM classification problem. Rather than attempting to classify all job postings across all industries, it focuses on two ICT professional groups: Group 251 and Group 252. This bounded scope allows for a more defensible labeling process and a clearer evaluation of model performance.
+
+2.2 Occupational Taxonomies: ISCO, PSOC, and ESCO
+Occupational taxonomies are standardized classification systems that organize jobs based on their main tasks, duties, and required skills. They are important in labor-market analysis because job titles alone are often ambiguous. Different employers may use different job titles for similar work, while the same job title may refer to different responsibilities across organizations. Standard occupational classifications reduce this ambiguity by providing consistent categories for comparing jobs and labor-market demand.
+The International Standard Classification of Occupations 2008 (ISCO-08), developed by the International Labour Organization, is a widely used framework for classifying occupations [6]. ISCO-08 organizes occupations into a hierarchical structure based on skill level and skill specialization. Within this structure, ICT professional occupations include Group 251, Software and Applications Developers and Analysts, and Group 252, Database and Network Professionals. Group 251 includes software developers, systems analysts, applications programmers, web and multimedia developers, and related software-oriented professional roles. Group 252 includes database designers and administrators, systems administrators, computer network professionals, and related infrastructure-oriented roles [6].
+In the Philippine context, the Philippine Standard Occupational Classification (PSOC) is the official occupational classification used for national statistical purposes [5]. It is based on ISCO-08 but adapted to Philippine labor-market conditions. PSOC is important because it reflects the official local classification framework. However, the present study uses the ESCO/ISCO hierarchy because ESCO provides a richer skills and knowledge structure that can support computational feature extraction.
+The European Skills, Competences, Qualifications and Occupations framework, or ESCO, expands occupational classification by linking occupations with relevant skills, competences, and knowledge concepts [7]. ESCO is useful in computational job-market analysis because it provides structured terms that can be mapped to job-posting text. Its occupation pillar is linked to ISCO-08, making it possible to connect detailed ESCO occupations with standardized ISCO occupational groups. This is directly relevant to the present study because the target labels are based on Groups 251 and 252, while ESCO-based skill concepts support feature extraction.
+Chiarello et al. [10] studied whether ESCO is aligned with Industry 4.0 skills using a text mining approach. Their study emphasized that occupational and skills classifications must be examined in relation to technological change. This is important because ICT job postings often include emerging terms related to cloud computing, automation, artificial intelligence, cybersecurity, DevOps, data platforms, and software frameworks. The present study recognizes this issue by using ESCO as a structured reference while still empirically extracting job title and skill features from actual job postings.
+Zhang et al. [11] introduced ESCOXLM-R, a multilingual taxonomy-driven model for the job market domain. Their study used ESCO concepts to support domain-specific language modeling for job-market tasks. This demonstrates that ESCO can be used not only as a reference taxonomy but also as a resource for computational modeling. The present study applies this principle in a more bounded way by using ESCO-based skills to guide feature construction rather than pretraining a language model.
+Rosenberger et al. [12] developed CareerBERT, a model that matches resumes to ESCO jobs in a shared embedding space. Their work shows the usefulness of ESCO in aligning labor-market text with occupational concepts. Although the present study does not perform resume matching, it similarly uses ESCO as a structured basis for interpreting job-market text.
+Overall, ISCO and ESCO provide complementary value to the present study. ISCO-08 provides the standardized occupational group labels, while ESCO provides structured skill and knowledge concepts that can support feature extraction. This combination allows the study to classify job postings into recognized occupational groups while still capturing skills-related information from vacancy text.
+2.3 Natural Language Processing and Machine Learning for Job-Posting Classification
+Job-posting classification is a natural language processing and machine learning task that involves assigning job advertisements to predefined categories. These categories may represent occupations, job families, industries, skill levels, or functional areas. Since job postings are usually written in natural language, they must be cleaned, processed, and transformed into numerical features before they can be used by machine learning models.
+Senger et al. [13] provided a survey of deep learning-based computational job-market analysis, focusing on skill extraction and classification from job postings. Their study emphasized that computational job-market analysis includes several core tasks, such as skill extraction, occupation classification, and job-title classification. They also noted the need for clearer terminology, better dataset documentation, and more consistent annotation practices. This is relevant to the present study because the reliability of the model depends not only on the algorithm but also on the quality of the dataset, labeling scheme, and feature definitions.
+Zhang et al. [11] demonstrated that taxonomy-driven pretraining can improve performance in multilingual job-market NLP tasks. Their ESCOXLM-R model used ESCO concepts to improve language representation in the job-market domain. This supports the idea that occupational taxonomies can strengthen computational job-market analysis. The present study adopts a related principle by using ESCO-based skill indicators to construct meaningful features for classification.
+Kavas et al. [14] examined job posting classification using multilingual embeddings and large language models. Their work focused on aligning job postings written in Italian and Spanish with English job titles in the ESCO taxonomy. They observed that classification can be difficult when skills overlap and occupational definitions are similar. This finding is relevant to the present study because Group 251 and Group 252 may also contain overlapping technical skills. For example, software developers may use databases, while database and network professionals may write scripts or automation code. This overlap reinforces the need to classify postings based on dominant occupational function rather than isolated keywords.
+Gonzalez-Garcia et al. [15] studied the classification of job offers into job positions using ONET and BERT language models. Their research shows that occupational databases and language models can support automated job-offer classification. The use of ONET in their study is comparable to the use of ESCO/ISCO in the present study because both involve standardized occupational references. However, the present study differs by focusing specifically on Philippine IT-BPM job postings and using XGBoost rather than BERT-based language models.
+Machine learning approaches to job-posting classification require careful feature engineering. Text features may be extracted from job titles, descriptions, responsibilities, qualifications, and skills sections. TF-IDF is commonly used to represent text by assigning weights to terms based on their importance within a document and across the dataset. In the present study, TF-IDF can be used to represent job title terms and skill-related text. ESCO-based skill indicators can also be added to provide taxonomy-informed features.
+A major challenge in job-posting classification is ambiguity. Some roles combine multiple occupational functions. For example, a “DevOps Engineer” may involve software deployment, infrastructure automation, cloud administration, and systems monitoring. A “Data Engineer” may involve programming, databases, pipeline development, and cloud platforms. A “Systems Engineer” may refer to either software systems analysis or infrastructure administration depending on the job description. These cases show that job title alone may not be sufficient. The present study therefore uses job title, responsibilities, qualifications, and skills-related text during labeling, while using job title and ESCO-based skill features for model training.
+The present study contributes to this body of work by applying a bounded and interpretable job-posting classification method. Instead of using complex deep learning or large language models, it uses XGBoost with structured text and skill features. This makes the study more feasible within a thesis timeline while still preserving technical rigor and interpretability.
+
+2.4 XGBoost for Supervised Binary Classification
+XGBoost, or Extreme Gradient Boosting, is a scalable tree boosting system introduced by Chen and Guestrin [8]. It is widely used in supervised machine learning because of its high predictive performance, computational efficiency, and ability to handle structured datasets. XGBoost builds an ensemble of decision trees in sequence, where each new tree attempts to improve upon the errors of the previous trees. It also incorporates regularization techniques that reduce overfitting and improve generalization.
+One of the strengths of XGBoost is its ability to model nonlinear relationships and feature interactions. In the context of this study, job postings will be represented as structured feature vectors composed of job title terms, TF-IDF values, and ESCO-based skill indicators. These features may interact in complex ways. For example, the term “developer” may indicate Group 251, but when combined with terms such as “database,” “SQL,” and “administrator,” the classification may require additional context. XGBoost can learn such interactions more effectively than simpler models that assume a purely linear relationship among features.
+Another advantage of XGBoost is its suitability for datasets where interpretability is important. The algorithm can provide feature importance outputs that show which variables contributed most to classification decisions. In this study, feature importance is relevant because one of the objectives is to identify the most important job title terms and ESCO-based skill features associated with each occupational group. This allows the study to go beyond prediction and provide interpretable findings about the labor-market patterns reflected in the dataset.
+XGBoost is also practical for bounded research projects. Transformer-based models may provide stronger semantic understanding, but they often require larger datasets, more computing resources, and more complex tuning. In contrast, XGBoost can perform well on structured and engineered features, especially when the dataset is moderate in size and the research requires explainability. For this reason, XGBoost is appropriate for a thesis project that aims to develop a defensible baseline classification framework.
+However, XGBoost also has limitations. It does not inherently understand language semantics. Its performance depends heavily on the quality of preprocessing, labeling, and feature extraction. If important context is not captured in the feature set, the model may misclassify ambiguous postings. For example, a posting that contains both programming and infrastructure terms may require careful interpretation of the dominant work function. This limitation supports the need for a strong labeling codebook, careful preprocessing, and confusion matrix analysis.
+The present study adopts XGBoost because it balances predictive performance, computational feasibility, and interpretability. It is suitable for binary classification using job title and ESCO-based skill features, and its feature importance outputs can help explain the distinction between Group 251 and Group 252 postings.
+
+2.5 ESCO-Based Skill Features for ICT Occupational Classification
+Skills are central to the analysis of ICT job postings because they provide more specific information than job titles alone. In ICT roles, skill requirements may include programming languages, software frameworks, database systems, cloud platforms, network tools, operating systems, cybersecurity concepts, development methodologies, and infrastructure technologies. These skill requirements can help distinguish software-oriented roles from database and network-oriented roles.
+ESCO provides a structured vocabulary of skills, competences, and knowledge concepts linked to occupations [7]. In this study, ESCO-based skill features will be used to support classification between Group 251 and Group 252. These features will be derived by identifying skill terms in the job postings and aligning them with relevant ESCO skill concepts. This approach allows the study to combine raw job-posting text with standardized skill information.
+For Group 251, Software and Applications Developers and Analysts, expected skill indicators may include programming, software development, application design, systems analysis, debugging, software testing, web development, API development, frontend development, backend development, and database use in the context of application development. Common tools or terms may include programming languages, development frameworks, version control systems, testing tools, and software design concepts.
+For Group 252, Database and Network Professionals, expected skill indicators may include database administration, database design, query optimization, network configuration, systems administration, server management, cloud infrastructure, operating systems, network security, backup and recovery, and infrastructure monitoring. Common tools or terms may include database management systems, network protocols, cloud platforms, server operating systems, monitoring tools, and infrastructure automation tools.
+The distinction between Group 251 and Group 252 is not always simple. Many modern ICT roles involve overlapping skills. Software developers may use databases, cloud services, and deployment tools. Database and network professionals may write scripts, use automation, and configure cloud-based infrastructure. Because of this overlap, the study must avoid classifying postings based only on the presence of isolated keywords. Instead, the labeling process will consider the dominant occupational function described in the job title, responsibilities, qualifications, and required skills.
+ESCO-based skill features strengthen the classification process by providing a structured reference for skills. Employers may use different wording for similar skills, but ESCO can help organize these expressions into standardized concepts. For example, database-related terms such as “SQL,” “relational database,” “database administration,” and “query optimization” may support database-related classification. Software-related terms such as “application development,” “API,” “debugging,” “programming,” and “software testing” may support software-oriented classification.
+The present study uses ESCO-based skills as predictive features, not as the final occupational labels. The final labels are Group 251 and Group 252. Skills serve as supporting signals that help the machine learning model distinguish between the two groups. This distinction is important because occupational classification should primarily be based on the main tasks and duties of the job, while skills provide supporting evidence.
+
+2.6 Synthesis of the Review of Related Literature
+The reviewed literature shows that online job postings are valuable sources of labor-market intelligence because they provide timely and detailed information about employer demand, occupational requirements, and skills trends. However, online postings are not automatically ready for analysis. They must undergo systematic collection, cleaning, normalization, deduplication, and information extraction before they can support reliable labor-market analysis [3], [4], [9]. This supports the present study’s use of a bounded data collection process and structured preprocessing pipeline.
+The literature also shows that occupational taxonomies such as ISCO and ESCO are useful for standardizing job-market analysis. ISCO-08 provides an internationally recognized occupational structure, while ESCO extends this structure by linking occupations to skills, competences, and knowledge concepts [6], [7]. Prior studies have used ESCO in multilingual job classification, skills extraction, job-market NLP, and job recommendation tasks [11]–[14]. This supports the present study’s use of ESCO/ISCO as the basis for occupational grouping and skill feature extraction.
+Studies on job-posting classification show that machine learning and NLP can support automated classification of job advertisements. Recent research has increasingly explored deep learning, multilingual embeddings, and large language models for job-market classification [11], [13]–[15]. These methods are powerful but may require large datasets and substantial computing resources. The present study addresses a more bounded classification problem using XGBoost, which is computationally efficient, interpretable, and suitable for structured feature vectors.
+The reviewed studies also highlight the importance of labeling quality and feature definition. Job postings often contain ambiguous or overlapping occupational functions, especially in ICT roles. Therefore, classification should not rely solely on job titles. Responsibilities, duties, qualifications, and skill requirements must be considered during labeling. This supports the development of a taxonomy-based labeling codebook for distinguishing Group 251 from Group 252.
+Overall, the research gap addressed by the present study is the lack of a localized and bounded machine-learning framework for classifying Philippine IT-BPM online job postings into selected ESCO/ISCO ICT occupational groups using job title and ESCO-based skill features. Existing literature supports the use of online job postings, occupational taxonomies, NLP, and supervised learning, but there remains a need to apply these methods to the Philippine IT-BPM context. By focusing on Group 251 and Group 252, the study provides a practical baseline for future research on occupational classification, skills intelligence, and labor-market analytics in the Philippines.
+
+
+Chapter III.
+METHODOLOGY
+3.1 Research Design
+
+This study will use a quantitative, applied data science research design focused on supervised binary text classification. The research is quantitative because it will collect, preprocess, encode, model, and evaluate job-posting data using measurable variables and statistical performance metrics. It is applied because it addresses a real-world labor-market classification problem involving Philippine IT-BPM online job postings. It is also computational because it involves natural language processing, feature extraction, machine learning model development, performance evaluation, and feature importance analysis.
+The primary objective of the methodology is to develop an XGBoost-based binary classification model that can classify Philippine IT-BPM online job postings into two selected ESCO/ISCO ICT occupational groups: 251 Software and Applications Developers and Analysts and 252 Database and Network Professionals. The study will use job title features and ESCO-based skill features as input variables. The target label will be the occupational group assigned through a taxonomy-based labeling process.
+The research design follows a supervised learning pipeline. First, job postings will be collected from publicly accessible online sources. Second, the collected postings will be cleaned and organized into a structured dataset. Third, job postings will be labeled according to the selected ESCO/ISCO occupational groups using a labeling codebook. Fourth, job title and skills-related text will be transformed into machine-readable features. Fifth, the dataset will be split into training and testing subsets. Sixth, an XGBoost binary classification model will be trained on the training set and evaluated on the test set. Finally, the results will be analyzed using classification metrics, confusion matrix analysis, and feature importance interpretation.
+The study adopts XGBoost because it is suitable for structured feature vectors, can model nonlinear relationships, performs well in supervised learning tasks, and provides interpretable feature importance outputs [8]. This makes it appropriate for a classification task where the goal is not only to predict occupational labels but also to identify which job title and skill features are useful in distinguishing the two groups.
+
+
+3.2 Data Collection Methods 
+
+3.2.1 Data Sources
+The dataset will consist of publicly accessible Philippine IT-BPM online job postings collected within a defined sampling period. The study will follow a bounded hybrid collection strategy. Automated collection will prioritize public company career pages and applicant tracking system-powered job pages with documented public job-posting access. Where available, the study may use API-based, feed-based, or structured endpoint-based collection from ATS-supported job boards such as Ashby, Greenhouse, Lever, and SmartRecruiters.
+For sources without stable structured endpoints, only publicly visible job-posting information will be collected. Bounded manual verification and encoding may be used to complete relevant fields and improve dataset quality. The study will avoid private pages, restricted platforms, login-protected content, personal applicant data, and any information not publicly intended for job vacancy viewing.
+The data sources will be selected based on the following criteria:
+The source must contain publicly accessible job postings. 
+The source must include Philippine-based IT-BPM or ICT-related roles. 
+The job posting must contain sufficient information for occupational mapping, such as job title, responsibilities, qualifications, or skills. 
+The source must allow reasonable documentation of posting origin through a source URL or retrieval reference. 
+The posting must be relevant to either software/application development and analysis or database/network professional work. 
+3.2.2 Collected Data Fields
+The collected dataset will include the following fields:
+Job Title — The title of the posted role. This will be used as a primary source for job title feature extraction and as supporting evidence for occupational labeling. 
+Company Name — The name of the employer or recruiting organization. This will be retained for documentation and deduplication but will not be used as a predictive feature unless justified. 
+Job Location — The location stated in the posting, such as Metro Manila, Cebu, Philippines, remote, hybrid, or other location indicators. This will be used for context and documentation. 
+Posting Date or Retrieval Date — The date when the posting was published, if available, or the date when the posting was retrieved. This will support dataset documentation and reproducibility. 
+Job Description — The general description of the role. This may be used to support manual labeling and skills extraction. 
+Responsibilities or Duties — The specific tasks expected from the role. This will be important for determining the dominant occupational function of the posting. 
+Qualifications or Requirements — The educational, experience, certification, and competency requirements stated in the posting. These may support skills extraction and occupational interpretation. 
+Skills-Related Text — The technical skills, tools, platforms, frameworks, programming languages, databases, or systems mentioned in the posting. This will be used for ESCO-based skill feature extraction. 
+Source URL — The public link to the original job posting. This will support traceability, verification, and dataset documentation. 
+3.2.3 Inclusion Criteria
+A job posting will be included in the dataset if it satisfies the following conditions:
+The posting is publicly accessible online. 
+The posting is related to the Philippine IT-BPM or ICT labor market. 
+The posting contains enough textual information for occupational classification. 
+The posting can be mapped to either ESCO/ISCO Group 251 or Group 252 based on dominant work function. 
+The posting includes job title and skills-related text that can support feature extraction. 
+3.2.4 Exclusion Criteria
+A job posting will be excluded if it satisfies any of the following conditions:
+The posting is not publicly accessible. 
+The posting does not relate to the Philippine IT-BPM or ICT labor market. 
+The posting lacks sufficient job title, responsibility, qualification, or skill information. 
+The posting belongs to an occupational group outside the selected scope. 
+The posting primarily refers to customer service, business-process operations, sales, finance, human resources, administrative, or non-ICT roles. 
+The posting primarily refers to ICT technician or support roles such as helpdesk support, service desk support, ICT user support technician, or customer technical support, unless the dominant function clearly aligns with Group 251 or Group 252. 
+The posting is a duplicate or near-duplicate of another posting already included in the dataset. 
+The posting cannot be confidently mapped to either Group 251 or Group 252.
+
+
+3.3 Taxonomy-Based Labeling Scheme
+
+The study will develop a taxonomy-based labeling codebook to guide the classification of job postings into Group 251 or Group 252. The labeling scheme will be based on the occupational definitions and grouping logic of ISCO-08 and the ESCO/ISCO hierarchy.
+3.3.1 Target Class 1: Group 251 — Software and Applications Developers and Analysts
+Job postings will be labeled as Group 251 if their dominant work function involves software development, application development, systems analysis, web development, programming, software design, software testing, or related software-oriented professional work.
+Inclusion indicators may include the following:
+Software development or application development as a primary responsibility. 
+Programming, coding, debugging, or software maintenance as a core duty. 
+Systems analysis, requirements analysis, software design, or application architecture. 
+Web development, frontend development, backend development, or full-stack development. 
+Development of APIs, enterprise applications, mobile applications, or web applications. 
+Software testing, quality assurance automation, or application performance improvement when tied to software development work. 
+Common job title indicators may include:
+Software Developer 
+Software Engineer 
+Application Developer 
+Applications Programmer 
+Systems Analyst 
+Web Developer 
+Frontend Developer 
+Backend Developer 
+Full Stack Developer 
+Mobile Application Developer 
+Java Developer 
+Python Developer 
+.NET Developer 
+API Developer 
+Software QA Automation Engineer, if primarily focused on automated software testing and development workflows 
+Potential skill indicators may include:
+Programming languages such as Java, Python, JavaScript, C#, PHP, or similar languages 
+Application frameworks such as React, Angular, Vue, Spring, .NET, Laravel, Django, or similar frameworks 
+API development 
+Software design 
+Debugging 
+Version control 
+Unit testing 
+Agile software development 
+Web application development 
+Systems analysis 
+3.3.2 Target Class 2: Group 252 — Database and Network Professionals
+Job postings will be labeled as Group 252 if their dominant work function involves database design, database administration, systems administration, network administration, infrastructure management, server management, cloud infrastructure, or related database and network professional work.
+Inclusion indicators may include the following:
+Database administration or database design as a primary responsibility. 
+Network design, network configuration, or network administration as a core duty. 
+Systems administration, server administration, or infrastructure maintenance. 
+Cloud infrastructure administration or infrastructure operations. 
+Backup, recovery, monitoring, performance tuning, or security administration related to databases, networks, or systems. 
+Management of enterprise infrastructure, operating systems, servers, or network environments. 
+Common job title indicators may include:
+Database Administrator 
+Database Engineer 
+Database Developer, if primarily focused on database design and administration 
+Network Engineer 
+Network Administrator 
+Systems Administrator 
+Systems Engineer, if primarily focused on infrastructure or systems administration 
+Infrastructure Engineer 
+Cloud Infrastructure Engineer 
+Cloud Administrator 
+Server Administrator 
+Network Security Engineer, if primarily focused on network infrastructure 
+Potential skill indicators may include:
+SQL and database management systems 
+Database administration 
+Database design 
+Backup and recovery 
+Query optimization 
+Network configuration 
+Routing and switching 
+Firewalls and network security 
+Server administration 
+Linux or Windows Server administration 
+Cloud infrastructure 
+Infrastructure monitoring 
+Virtualization 
+Systems administration 
+3.3.3 Handling Ambiguous Postings
+Some postings may contain overlapping terms from both occupational groups. For example, a software developer may use SQL and cloud platforms, while a database or network professional may write scripts or use automation tools. Therefore, labels will not be assigned based on isolated keywords alone.
+Ambiguous postings will be reviewed using the following decision rules:
+The final label will be based on the dominant work function, not isolated technical terms. 
+Job title will serve as an initial signal but will not be the only basis for labeling. 
+Responsibilities and duties will be prioritized when job title and skills are ambiguous. 
+Skills will be used as supporting evidence to determine the occupational function. 
+If the posting primarily involves building, designing, coding, testing, or maintaining software applications, it will be labeled Group 251. 
+If the posting primarily involves administering, configuring, maintaining, securing, or optimizing databases, networks, servers, or infrastructure, it will be labeled Group 252. 
+If the posting cannot be confidently assigned to either group, it will be excluded from the final labeled dataset. 
+3.3.4 Labeling Codebook Structure
+The labeling codebook will contain the following fields:
+Occupational group code 
+Official occupational group title 
+General description 
+Inclusion criteria 
+Exclusion criteria 
+Common job title indicators 
+ESCO-based skill indicators 
+Examples of accepted postings 
+Examples of excluded postings 
+Notes for ambiguous cases 
+The codebook will improve labeling consistency and make the classification process more transparent and reproducible.
+
+
+3.4 System Architecture
+
+Figure 3.4 – System Architecture
+The proposed system architecture follows a machine learning pipeline for occupational classification of online job postings. The architecture consists of six major layers as shown in Figure 3.4: data acquisition, data storage and documentation, preprocessing, labeling and feature extraction, model training and evaluation, and output interpretation.
+3.4.1 Data Acquisition Layer
+This layer collects publicly accessible Philippine IT-BPM online job postings from selected sources. Depending on source availability, the study may use Python-based tools such as Requests, BeautifulSoup, Scrapy, or structured endpoint retrieval. Manual encoding may be used for sources where automated extraction is not feasible or where verification is needed.
+The output of this layer is a raw job-posting dataset containing job title, company, location, posting or retrieval date, description, responsibilities, qualifications, skills-related text, and source URL.
+3.4.2 Data Storage and Documentation Layer
+This layer organizes the collected postings into a structured dataset. The dataset may be stored in CSV, Excel, or database format. Each row will represent one job posting, and each column will represent a data field. Documentation will include the source, date retrieved, inclusion status, exclusion reason if applicable, and notes for ambiguous cases.
+This layer supports transparency and reproducibility.
+3.4.3 Data Preprocessing Layer
+This layer cleans and prepares the job-posting text. It includes duplicate removal, removal of irrelevant symbols, lowercasing, tokenization, stop-word removal, standardization of technical terms, and separation of relevant fields such as job title and skills-related text.
+The output of this layer is a cleaned dataset ready for labeling and feature extraction.
+3.4.4 Labeling and Feature Extraction Layer
+This layer has two functions. First, it assigns each valid posting to Group 251 or Group 252 using the taxonomy-based labeling codebook. Second, it converts job title and skill text into numerical features.
+Text features may be created using TF-IDF. ESCO-based skill indicators may be created by matching terms from the job posting with selected ESCO skill, competence, and knowledge concepts relevant to the two occupational groups.
+The output of this layer is a labeled feature matrix.
+3.4.5 Model Training and Evaluation Layer
+This layer trains the XGBoost binary classification model. The dataset will be split into training and testing subsets using a stratified 80/20 split. Stratification will be applied to preserve the distribution of Group 251 and Group 252 labels across both subsets. If hyperparameter tuning is performed, cross-validation will be applied only on the training data to avoid test set leakage.
+The model will be evaluated using accuracy, precision, recall, F1-score, and confusion matrix analysis.
+3.4.6 Output Interpretation Layer
+This layer analyzes the classification results and feature importance outputs. The confusion matrix will show which occupational group is more frequently misclassified. Feature importance analysis will identify job title terms and ESCO-based skill indicators that contributed most to classification decisions.
+The final outputs will include a trained XGBoost classifier, a performance evaluation report, a taxonomy-based labeling codebook, and a list of important features distinguishing Group 251 and Group 252.
+
+
+3.5 Data Preprocessing
+
+Data preprocessing is necessary to convert raw job-posting text into a clean and structured format suitable for machine learning. Since online postings may contain inconsistent formatting, repeated text, symbols, HTML remnants, and varying terminology, preprocessing will be performed before feature extraction and model training.
+3.5.1 Deduplication
+Duplicate and near-duplicate postings will be removed. Duplicate postings may occur when the same vacancy appears on multiple pages, is reposted by the same employer, or is copied across platforms. Deduplication will be based on combinations of job title, company name, location, job description, and source URL.
+If two postings have the same job title and company but different descriptions or dates, they will be reviewed manually before removal. If they refer to different openings, both may be retained. If they refer to the same vacancy, only one record will be retained.
+3.5.2 Text Cleaning
+Text cleaning will remove unnecessary symbols, formatting artifacts, extra spaces, HTML tags, bullet characters, and irrelevant characters. URLs and email addresses inside job descriptions may be removed unless they are needed for traceability. Special characters used in programming languages, such as C++, C#, .NET, and Node.js, will be handled carefully so that technical meaning is not lost.
+3.5.3 Lowercasing
+Text will be converted to lowercase to reduce variation between terms. For example, “Python,” “PYTHON,” and “python” will be treated consistently. However, special handling may be applied to technical terms where capitalization affects meaning, such as “R” as a programming language or “SQL” as a database query language.
+3.5.4 Tokenization
+Job title and skills-related text will be tokenized into words or phrases. Tokenization allows the text to be converted into features. For technical job postings, phrase-level tokenization may also be useful because terms such as “software engineer,” “database administrator,” “network security,” “systems analyst,” “machine learning,” and “cloud infrastructure” carry more meaning as phrases than as isolated words.
+3.5.5 Stop-Word Removal
+Common stop words may be removed when they do not contribute to classification. Examples include “the,” “and,” “of,” “for,” and “to.” However, stop-word removal will be applied carefully because some terms may be meaningful in technical phrases. For example, “front end” and “back end” must be preserved as meaningful job-related expressions.
+3.5.6 Normalization of Technical Terms
+Technical terms may appear in different forms across job postings. The study may normalize selected terms to improve consistency. For example:
+“Java Script” may be normalized to “JavaScript.” 
+“Node JS” and “Node.js” may be normalized to “Node.js.” 
+“MS SQL,” “MSSQL,” and “Microsoft SQL Server” may be grouped under a database-related term. 
+“SysAdmin” may be normalized to “systems administrator.” 
+“DBA” may be normalized to “database administrator.” 
+Normalization will be documented to ensure transparency.
+3.5.7 Handling Missing Values
+Some job postings may lack certain fields such as posting date, location, or structured skills list. Missing values in documentation fields may be marked as “not available.” However, postings that lack sufficient job title, responsibility, qualification, or skills-related information for labeling will be excluded.
+Missing values in non-predictive fields will not necessarily result in removal. Missing values in fields needed for labeling or feature extraction will be reviewed case by case.
+
+3.6 Feature Extraction
+
+Feature extraction will convert preprocessed job-posting text into numerical variables that can be used by the XGBoost classifier. The study will focus on two main feature groups: job title features and ESCO-based skill features.
+3.6.1 Job Title Features
+Job title features will be extracted from the cleaned job title field. Job titles are important because they often provide strong indicators of occupational group. For example, “Software Developer” may indicate Group 251, while “Network Administrator” may indicate Group 252.
+Job title text may be represented using TF-IDF. This will allow the model to assign weight to job title terms based on their importance in the dataset. Unigrams and bigrams may be used to capture both single terms and meaningful phrases. For example:
+Unigrams: software, developer, database, network, administrator 
+Bigrams: software developer, systems analyst, database administrator, network engineer 
+Job title features will help the model learn which terms are strongly associated with Group 251 or Group 252.
+3.6.2 ESCO-Based Skill Features
+ESCO-based skill features will be constructed by identifying skill-related terms from job descriptions, responsibilities, qualifications, and skills sections. These terms will be compared against selected ESCO skill, competence, and knowledge concepts relevant to Group 251 and Group 252.
+The skill feature extraction process may include:
+Creating a preliminary list of relevant ESCO skills and knowledge concepts. 
+Matching job-posting text against ESCO skill terms and alternative terms. 
+Creating binary indicators for the presence or absence of selected skill concepts. 
+Creating frequency-based indicators when a skill appears multiple times. 
+Grouping related skills into broader categories where appropriate. 
+For Group 251, skill indicators may include software development, programming, application design, systems analysis, debugging, software testing, web development, API development, and related concepts.
+For Group 252, skill indicators may include database administration, database design, network administration, systems administration, server management, cloud infrastructure, backup and recovery, network security, and related concepts.
+3.6.3 Combined Feature Matrix
+The final feature matrix will combine job title TF-IDF features and ESCO-based skill indicators. Each row will represent one job posting, while each column will represent a feature. The target variable will be the occupational group label: Group 251 or Group 252.
+The combined feature matrix will serve as the input to the XGBoost classifier.
+3.7 Model Training and Evaluation
+3.7.1 Data Splitting
+The labeled dataset will be divided into training and testing subsets using a stratified 80/20 split. Eighty percent of the dataset will be used for training, while twenty percent will be reserved for testing. Stratification will be applied to preserve the proportion of Group 251 and Group 252 postings in both subsets.
+The test set will not be used during training or hyperparameter tuning. It will only be used for final evaluation to estimate how the model performs on unseen data.
+3.7.2 XGBoost Binary Classifier
+The model will use XGBoost as the primary supervised learning algorithm. XGBoost will receive the combined feature matrix as input and produce a binary prediction: Group 251 or Group 252.
+The initial model may use baseline hyperparameters before tuning. Potential hyperparameters include:
+Number of estimators 
+Maximum tree depth 
+Learning rate 
+Subsample ratio 
+Column sample ratio 
+Minimum child weight 
+Gamma 
+Regularization parameters 
+Hyperparameter tuning may be performed using cross-validation on the training set. This process will help identify parameter settings that improve generalization while avoiding overfitting.
+3.7.3 Evaluation Metrics
+The model will be evaluated using the following metrics:
+Accuracy — Accuracy measures the overall proportion of correctly classified job postings. It is calculated as the number of correct predictions divided by the total number of predictions.
+Precision — Precision measures how many postings predicted as a specific group are actually correct. In this study, precision can show how reliable the model’s predictions are for Group 251 and Group 252.
+Recall — Recall measures how many actual postings from a specific group are correctly identified by the model. It is useful for determining whether the model misses many postings from a particular group.
+F1-Score — F1-score is the harmonic mean of precision and recall. It provides a balanced measure when both false positives and false negatives are important.
+Confusion Matrix — The confusion matrix will show how many Group 251 postings were correctly or incorrectly classified and how many Group 252 postings were correctly or incorrectly classified. It will help identify which occupational group is more frequently confused by the model.
+If class imbalance is observed, the study may report both class-level and weighted-average precision, recall, and F1-score. This will provide a more complete view of model performance.
+3.7.4 Feature Importance Analysis
+After model training, feature importance outputs from XGBoost will be examined. This analysis will identify which job title terms and ESCO-based skill indicators contributed most to classification.
+Feature importance may be interpreted using gain, weight, or cover, depending on the XGBoost implementation. Gain may be prioritized because it indicates how much a feature improves the model’s splits. The most important features will be reviewed and discussed in relation to the two occupational groups.
+For example, features such as “software developer,” “application development,” “programming,” or “API” may be expected to contribute to Group 251 classification. Features such as “database administrator,” “network engineer,” “systems administration,” or “infrastructure” may be expected to contribute to Group 252 classification. However, the final interpretation will depend on the actual trained model results.
+3.8 Model Validation and Error Analysis
+Model validation will focus on determining whether the trained classifier performs reliably on unseen job postings. The test set will provide an estimate of generalization performance. If cross-validation is used, it will be applied only to the training data.
+Error analysis will be conducted by reviewing misclassified postings in the confusion matrix. The purpose of error analysis is to understand why the model confused one occupational group with the other. Possible reasons for misclassification may include:
+Ambiguous job titles 
+Overlapping software and infrastructure responsibilities 
+Insufficient job description details 
+Skill terms shared by both groups 
+Incorrect or inconsistent labeling 
+Weak or missing ESCO-based skill matches 
+Overreliance on isolated keywords 
+The error analysis will help determine whether improvements are needed in preprocessing, labeling, or feature extraction. It may also reveal limitations in the occupational boundary between Group 251 and Group 252.
+
+
+3.9 Ethical Considerations
+The study will only collect publicly accessible job-posting data. It will not collect personal applicant information, private recruitment data, login-protected content, or restricted employer information. The source URL and retrieval date will be retained for documentation and traceability.
+The study will use the collected job postings for academic and research purposes only. Company names may be retained in the dataset for deduplication and documentation, but they will not be used as predictive features unless explicitly justified. The study will focus on occupational and skills analysis rather than evaluating or ranking specific companies.
+The model will be developed as a research tool and not as an official employment decision-making system. It will not be used to screen applicants, rank candidates, or make hiring decisions. The study will also acknowledge that machine learning models may reflect biases present in the collected data. For this reason, the results will be interpreted as findings from a bounded dataset rather than as definitive conclusions about the entire Philippine IT-BPM labor market.
+3.10 Expected Outputs
+The expected outputs of this study are:
+A cleaned and structured dataset of Philippine IT-BPM online job postings with extracted job title and ESCO-based skill features. 
+A taxonomy-based labeling codebook for two selected ESCO/ISCO ICT occupational groups: 251 Software and Applications Developers and Analysts and 252 Database and Network Professionals. 
+An XGBoost-based binary classification model that assigns job postings to either Group 251 or Group 252. 
+A performance evaluation report using accuracy, precision, recall, F1-score, and confusion matrix analysis. 
+A feature importance analysis identifying the most important job title terms and ESCO-based skill features associated with each selected occupational group. 
+A baseline framework that may be reused or extended in future Philippine IT-BPM job-posting classification and skills intelligence studies. 
+3.11 Tools and Technologies
+The study may use the following tools and technologies:
+Python — Main programming language for data collection, preprocessing, feature extraction, model training, and evaluation. 
+Pandas — Data manipulation and dataset organization. 
+NumPy — Numerical processing. 
+Requests or Scrapy — Automated retrieval of publicly accessible job-posting data, where permitted. 
+BeautifulSoup — Parsing of publicly available HTML job-posting pages, where applicable. 
+Scikit-learn — Text feature extraction, train-test splitting, evaluation metrics, and preprocessing utilities. 
+XGBoost Library — Training and evaluation of the XGBoost binary classification model. 
+Jupyter Notebook or Google Colab — Experimental development and documentation of model training. 
+Excel or CSV — Storage and manual review of collected postings and labeling decisions. 
+ESCO Reference Data — Reference source for occupation and skill concepts. 
+3.12 Summary of Methodology
+This study will follow a structured data science methodology for binary classification of Philippine IT-BPM online job postings. Publicly accessible job postings will be collected from bounded sources and organized into a structured dataset. The postings will be cleaned, deduplicated, and preprocessed. A taxonomy-based labeling codebook will be used to assign valid postings to either ESCO/ISCO Group 251 or Group 252. Job title features and ESCO-based skill features will be extracted and converted into numerical form. An XGBoost classifier will be trained using a stratified train-test split and evaluated using accuracy, precision, recall, F1-score, and confusion matrix analysis. Feature importance outputs will be examined to identify the job title terms and skill features that contribute most to the classification. The final result will be a baseline, interpretable, and localized framework for classifying Philippine IT-BPM online job postings into selected ICT occupational groups.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+REFERENCES
+[1] P. L. U, M. G. R. Agner, G. A. Mabbagu, and N. C. Pesa, AI in the Philippine Information Technology and Business Process Management Sector. Tokyo, Japan: Asian Productivity Organization, 2025.
+[2] M. Cucio and T. Hennig, “Artificial Intelligence and the Philippine Labor Market: Mapping Occupational Exposure and Complementarity,” International Monetary Fund, Washington, DC, USA, IMF Working Paper WP/25/43, Feb. 2025, doi: 10.5089/9798229001977.001.
+[3] G. Tzimas, N. Zotos, E. Mourelatos, K. C. Giotopoulos, and P. Zervas, “From Data to Insight: Transforming Online Job Postings into Labor-Market Intelligence,” Information, vol. 15, no. 8, Art. no. 496, 2024, doi: 10.3390/info15080496.
+[4] I. Rahhal, I. Kassou, and M. Ghogho, “Data Science for Job Market Analysis: A Survey on Applications and Techniques,” Expert Systems with Applications, vol. 251, Art. no. 124101, 2024, doi: 10.1016/j.eswa.2024.124101.
+[5] Philippine Statistics Authority, “Philippine Standard Occupational Classification,” PSA, 2025. Accessed: May 9, 2026. [Online]. Available: https://psa.gov.ph/classification/psoc
+[6] International Labour Office, International Standard Classification of Occupations: ISCO-08, Volume 1: Structure, Group Definitions and Correspondence Tables. Geneva, Switzerland: International Labour Office, 2012.
+[7] European Commission, “Occupations,” European Skills, Competences, Qualifications and Occupations. Accessed: May 9, 2026. [Online]. Available: https://esco.ec.europa.eu/en/classification/occupation_main
+[8] T. Chen and C. Guestrin, “XGBoost: A Scalable Tree Boosting System,” in Proc. 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining, San Francisco, CA, USA, 2016, pp. 785–794, doi: 10.1145/2939672.2939785.
+[9] L. M. Kureková, M. Beblavý, and A. Thum-Thysen, “Using online vacancies and web surveys to analyse the labour market: A methodological inquiry,” IZA Journal of Labor Economics, vol. 4, Art. no. 18, 2015, doi: 10.1186/s40172-015-0034-4.
+[10] F. Chiarello, G. Fantoni, T. Hogarth, V. Giordano, L. Baltina, and I. Spada, “Towards ESCO 4.0 — Is the European classification of skills in line with Industry 4.0? A text mining approach,” Technological Forecasting and Social Change, vol. 173, Art. no. 121177, 2021, doi: 10.1016/j.techfore.2021.121177.
+[11] M. Zhang, R. van der Goot, and B. Plank, “ESCOXLM-R: Multilingual Taxonomy-driven Pre-training for the Job Market Domain,” in Proc. 61st Annual Meeting of the Association for Computational Linguistics, Toronto, ON, Canada, 2023, pp. 11871–11890, doi: 10.18653/v1/2023.acl-long.662.
+[12] J. Rosenberger, L. Wolfrum, S. Weinzierl, M. Kraus, and P. Zschech, “CareerBERT: Matching resumes to ESCO jobs in a shared embedding space for generic job recommendations,” Expert Systems with Applications, vol. 275, Art. no. 127043, 2025, doi: 10.1016/j.eswa.2025.127043.
+[13] E. Senger, M. Zhang, R. van der Goot, and B. Plank, “Deep Learning-based Computational Job Market Analysis: A Survey on Skill Extraction and Classification from Job Postings,” in Proc. 1st Workshop on Natural Language Processing for Human Resources (NLP4HR 2024), St. Julian’s, Malta, 2024, pp. 1–15, doi: 10.18653/v1/2024.nlp4hr-1.1.
+[14] H. Kavas, M. Serra-Vidal, and L. Wanner, “Enhancing Job Posting Classification with Multilingual Embeddings and Large Language Models,” in Proc. 10th Italian Conference on Computational Linguistics (CLiC-it 2024), Pisa, Italy, 2024, pp. 440–450.
+[15] L. Gonzalez-Garcia, M. Sicilia, and E. García-Barriocanal, “Classification of Job Offers into Job Positions Using O*NET and BERT Language Models,” Computers, Materials & Continua, vol. 86, no. 2, pp. 1747–1764, 2026, doi: 10.32604/cmc.2025.070813.

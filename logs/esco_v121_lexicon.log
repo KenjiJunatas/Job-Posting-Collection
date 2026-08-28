@@ -1,0 +1,16 @@
+ESCO version v1.2.1 -> esco_ref_v121
+ISCO 251: 55 occupations
+ISCO 252: 20 occupations
+
+retrieving alternative labels for 881 skills (~5.0 min)
+  100/881 skills, 458 surface forms
+  200/881 skills, 985 surface forms
+  300/881 skills, 1473 surface forms
+  400/881 skills, 1886 surface forms
+  500/881 skills, 2401 surface forms
+  600/881 skills, 3033 surface forms
+  700/881 skills, 3481 surface forms
+  800/881 skills, 3968 surface forms
+
+881 skills -> 4361 surface forms (3480 alternative labels, 881 preferred)
+-> esco_ref_v121\esco_skill_lexicon.csv

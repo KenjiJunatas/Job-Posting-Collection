@@ -1,0 +1,82 @@
+{
+  "jobs.solarwinds.com": {
+    "host": "jobs.solarwinds.com",
+    "robots_status": "200",
+    "outcome": "ok",
+    "content_signal": "",
+    "ai_train_declined": false,
+    "blocked": false,
+    "reason": "",
+    "checked_utc": "2026-08-26T10:22:51+00:00"
+  },
+  "www.five9.com": {
+    "host": "www.five9.com",
+    "robots_status": "200",
+    "outcome": "ok",
+    "content_signal": "",
+    "ai_train_declined": false,
+    "blocked": false,
+    "reason": "",
+    "checked_utc": "2026-08-26T10:22:51+00:00"
+  },
+  "www.netskope.com": {
+    "host": "www.netskope.com",
+    "robots_status": "200",
+    "outcome": "ok",
+    "content_signal": "",
+    "ai_train_declined": false,
+    "blocked": false,
+    "reason": "",
+    "checked_utc": "2026-08-26T10:22:51+00:00"
+  },
+  "www.okta.com": {
+    "host": "www.okta.com",
+    "robots_status": "200",
+    "outcome": "ok",
+    "content_signal": "",
+    "ai_train_declined": false,
+    "blocked": false,
+    "reason": "",
+    "checked_utc": "2026-08-26T10:22:51+00:00"
+  },
+  "www.payoneer.com": {
+    "host": "www.payoneer.com",
+    "robots_status": "200",
+    "outcome": "ok",
+    "content_signal": "search=yes,ai-train=no,use=reference",
+    "ai_train_declined": true,
+    "blocked": true,
+    "reason": "Content-Signal declines ai-train: search=yes,ai-train=no,use=reference",
+    "checked_utc": "2026-08-26T10:22:51+00:00"
+  },
+  "www.riotgames.com": {
+    "host": "www.riotgames.com",
+    "robots_status": "200",
+    "outcome": "ok",
+    "content_signal": "",
+    "ai_train_declined": false,
+    "blocked": false,
+    "reason": "",
+    "checked_utc": "2026-08-26T10:22:52+00:00"
+  },
+  "www.thunes.com": {
+    "host": "www.thunes.com",
+    "robots_status": "HTTP 302",
+    "outcome": "refused",
+    "content_signal": "",
+    "ai_train_declined": false,
+    "blocked": true,
+    "reason": "robots.txt refused (HTTP 302) \u2014 policy cannot be established",
+    "checked_utc": "2026-08-26T10:22:56+00:00"
+  },
+  "www.workato.com": {
+    "host": "www.workato.com",
+    "robots_status": "200",
+    "outcome": "ok",
+    "content_signal": "",
+    "ai_train_declined": false,
+    "blocked": false,
+    "reason": "",
+    "checked_utc": "2026-08-26T10:22:57+00:00"
+  }
+}
