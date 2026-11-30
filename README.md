@@ -1,6 +1,6 @@
 # Philippine IT-BPM Job Postings → ESCO/ISCO 251 vs 252
 
-Undergraduate thesis project, BS Computer Science, Adamson University.
+Undergraduate capstone test, BS Computer Science, Adamson University.
 
 Classifies Philippine IT-BPM online job postings into ISCO-08 unit groups
 **251** (Software and Applications Developers and Analysts) and **252**
